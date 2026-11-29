@@ -1,0 +1,133 @@
+{
+  "id": "steam",
+  "name": {
+    "ru": "Паровой век",
+    "en": "Steam Age"
+  },
+  "world": {
+    "ru": "Карбония",
+    "en": "Carbonia"
+  },
+  "period": {
+    "ru": "1770–1870",
+    "en": "1770–1870"
+  },
+  "currency": {
+    "symbol": "₮",
+    "ru": "талер",
+    "en": "thaler"
+  },
+  "eras": {
+    "era_1": {
+      "ru": "Эра каналов",
+      "en": "Canal Era"
+    },
+    "era_2": {
+      "ru": "Эра рельсов",
+      "en": "Rail Era"
+    }
+  },
+  "links": {
+    "link_1": {
+      "ru": "канал",
+      "en": "canal",
+      "plural_ru": "каналы",
+      "vehicle_ru": "баржа",
+      "vehicle_en": "barge"
+    },
+    "link_2": {
+      "ru": "железная дорога",
+      "en": "railway",
+      "plural_ru": "железные дороги",
+      "vehicle_ru": "паровоз",
+      "vehicle_en": "locomotive"
+    }
+  },
+  "industries": {
+    "industry_a": {
+      "ru": "Прядильня",
+      "en": "Spinning Mill"
+    },
+    "industry_b": {
+      "ru": "Мастерская",
+      "en": "Workshop"
+    },
+    "industry_c": {
+      "ru": "Гончарня",
+      "en": "Pottery"
+    },
+    "industry_d": {
+      "ru": "Шахта",
+      "en": "Coal Mine"
+    },
+    "industry_e": {
+      "ru": "Литейная",
+      "en": "Foundry"
+    },
+    "industry_f": {
+      "ru": "Пивоварня",
+      "en": "Brewery"
+    }
+  },
+  "resources": {
+    "res_1": {
+      "ru": "уголь",
+      "en": "coal",
+      "gen_ru": "угля"
+    },
+    "res_2": {
+      "ru": "железо",
+      "en": "iron",
+      "gen_ru": "железа"
+    },
+    "res_3": {
+      "ru": "пиво",
+      "en": "beer",
+      "gen_ru": "пива"
+    }
+  },
+  "merchant": {
+    "ru": "купец",
+    "en": "merchant",
+    "any": {
+      "ru": "любой товар",
+      "en": "any goods"
+    },
+    "empty": {
+      "ru": "пусто",
+      "en": "empty"
+    },
+    "place": {
+      "ru": "порт",
+      "en": "port"
+    }
+  },
+  "wildCards": {
+    "city": {
+      "ru": "любой город",
+      "en": "any city"
+    },
+    "industry": {
+      "ru": "любая отрасль",
+      "en": "any industry"
+    }
+  },
+  "playerColors": [
+    "#E0A33A",
+    "#B8343A",
+    "#8B5FBF",
+    "#2FA8A0"
+  ],
+  "palette": {
+    "background": "#15110F",
+    "accent": "#E0A33A",
+    "link_1": "#4F8FD6",
+    "link_2": "#2B2B2B"
+  },
+  "rules": {
+    "distributedMarkets": false,
+    "floodRemovesLink": false,
+    "res3ForAllLinks": false,
+    "dragonBurnsCity": false
+  }
+}

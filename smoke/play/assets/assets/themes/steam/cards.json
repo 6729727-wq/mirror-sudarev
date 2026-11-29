@@ -1,0 +1,178 @@
+{
+  "theme": "steam",
+  "_comment": "Колода. minPlayers — при каком числе игроков карта в колоде. Джокеры лежат отдельно двумя стопками по 4.",
+  "cityCards": [
+    {
+      "city": "emberhall",
+      "count": 3,
+      "minPlayers": 2
+    },
+    {
+      "city": "wheelford",
+      "count": 3,
+      "minPlayers": 2
+    },
+    {
+      "city": "copperly",
+      "count": 1,
+      "minPlayers": 2
+    },
+    {
+      "city": "loomhollow",
+      "count": 1,
+      "minPlayers": 2
+    },
+    {
+      "city": "sootwick",
+      "count": 3,
+      "minPlayers": 2
+    },
+    {
+      "city": "anvildale",
+      "count": 3,
+      "minPlayers": 2
+    },
+    {
+      "city": "coalhaven",
+      "count": 2,
+      "minPlayers": 2
+    },
+    {
+      "city": "smokesend",
+      "count": 1,
+      "minPlayers": 2
+    },
+    {
+      "city": "ashmoor",
+      "count": 1,
+      "minPlayers": 2
+    },
+    {
+      "city": "hopfield",
+      "count": 2,
+      "minPlayers": 2
+    },
+    {
+      "city": "clayford",
+      "count": 2,
+      "minPlayers": 2
+    },
+    {
+      "city": "saltmere",
+      "count": 2,
+      "minPlayers": 2
+    },
+    {
+      "city": "spindleton",
+      "count": 2,
+      "minPlayers": 2
+    },
+    {
+      "city": "caskbridge",
+      "count": 1,
+      "minPlayers": 2
+    },
+    {
+      "city": "highmoor",
+      "count": 3,
+      "minPlayers": 3
+    },
+    {
+      "city": "quarrytop",
+      "count": 2,
+      "minPlayers": 3
+    },
+    {
+      "city": "thornhill",
+      "count": 2,
+      "minPlayers": 3
+    },
+    {
+      "city": "kilnmoor",
+      "count": 1,
+      "minPlayers": 3
+    },
+    {
+      "city": "kilnmoor",
+      "count": 1,
+      "minPlayers": 4
+    },
+    {
+      "city": "lakehurst",
+      "count": 3,
+      "minPlayers": 4
+    },
+    {
+      "city": "mistmere",
+      "count": 2,
+      "minPlayers": 4
+    }
+  ],
+  "industryCards": [
+    {
+      "industries": [
+        "industry_e"
+      ],
+      "count": 4,
+      "minPlayers": 2
+    },
+    {
+      "industries": [
+        "industry_d"
+      ],
+      "count": 2,
+      "minPlayers": 2
+    },
+    {
+      "industries": [
+        "industry_d"
+      ],
+      "count": 1,
+      "minPlayers": 4
+    },
+    {
+      "industries": [
+        "industry_c"
+      ],
+      "count": 2,
+      "minPlayers": 2
+    },
+    {
+      "industries": [
+        "industry_c"
+      ],
+      "count": 1,
+      "minPlayers": 4
+    },
+    {
+      "industries": [
+        "industry_f"
+      ],
+      "count": 5,
+      "minPlayers": 2
+    },
+    {
+      "industries": [
+        "industry_a",
+        "industry_b"
+      ],
+      "count": 6,
+      "minPlayers": 3
+    },
+    {
+      "industries": [
+        "industry_a",
+        "industry_b"
+      ],
+      "count": 2,
+      "minPlayers": 4
+    }
+  ],
+  "wildCity": 4,
+  "wildIndustry": 4,
+  "deckSize": {
+    "2": 40,
+    "3": 54,
+    "4": 64
+  }
+}

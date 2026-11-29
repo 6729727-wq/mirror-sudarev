@@ -1,0 +1,503 @@
+{
+  "_comment": "Плитки предприятий одного игрока (45), тема-независимо. industry_a..c — товарные (продаются купцу за res_3), industry_d — добывает res_1 (нужно соединение), industry_e — res_2 (соединение не нужно), industry_f — res_3. cost — деньги; res_1/res_2 — нужно при постройке; res_3 — нужно для продажи; cubes — кубиков при постройке; cubesByEra — по эре (industry_f); vp — очки за перевёрнутую; income — делений дохода; links — значков связи; eras — когда можно строить; develop — снимается ли Развитием.",
+  "tiles": [
+    {
+      "industry": "industry_a",
+      "level": 1,
+      "count": 3,
+      "cost": 12,
+      "vp": 5,
+      "income": 5,
+      "links": 1,
+      "eras": [
+        1
+      ],
+      "develop": true,
+      "res_1": 0,
+      "res_2": 0,
+      "res_3": 1
+    },
+    {
+      "industry": "industry_a",
+      "level": 2,
+      "count": 2,
+      "cost": 14,
+      "vp": 5,
+      "income": 4,
+      "links": 2,
+      "eras": [
+        1,
+        2
+      ],
+      "develop": true,
+      "res_1": 1,
+      "res_2": 0,
+      "res_3": 1
+    },
+    {
+      "industry": "industry_a",
+      "level": 3,
+      "count": 3,
+      "cost": 16,
+      "vp": 9,
+      "income": 3,
+      "links": 1,
+      "eras": [
+        1,
+        2
+      ],
+      "develop": true,
+      "res_1": 1,
+      "res_2": 1,
+      "res_3": 1
+    },
+    {
+      "industry": "industry_a",
+      "level": 4,
+      "count": 3,
+      "cost": 18,
+      "vp": 12,
+      "income": 2,
+      "links": 1,
+      "eras": [
+        1,
+        2
+      ],
+      "develop": true,
+      "res_1": 1,
+      "res_2": 1,
+      "res_3": 1
+    },
+    {
+      "industry": "industry_b",
+      "level": 1,
+      "count": 1,
+      "cost": 8,
+      "vp": 3,
+      "income": 5,
+      "links": 2,
+      "eras": [
+        1
+      ],
+      "develop": true,
+      "res_1": 1,
+      "res_2": 0,
+      "res_3": 1
+    },
+    {
+      "industry": "industry_b",
+      "level": 2,
+      "count": 2,
+      "cost": 10,
+      "vp": 5,
+      "income": 1,
+      "links": 1,
+      "eras": [
+        1,
+        2
+      ],
+      "develop": true,
+      "res_1": 0,
+      "res_2": 1,
+      "res_3": 1
+    },
+    {
+      "industry": "industry_b",
+      "level": 3,
+      "count": 1,
+      "cost": 12,
+      "vp": 4,
+      "income": 4,
+      "links": 0,
+      "eras": [
+        1,
+        2
+      ],
+      "develop": true,
+      "res_1": 2,
+      "res_2": 0,
+      "res_3": 0
+    },
+    {
+      "industry": "industry_b",
+      "level": 4,
+      "count": 1,
+      "cost": 8,
+      "vp": 3,
+      "income": 6,
+      "links": 1,
+      "eras": [
+        1,
+        2
+      ],
+      "develop": true,
+      "res_1": 0,
+      "res_2": 1,
+      "res_3": 1
+    },
+    {
+      "industry": "industry_b",
+      "level": 5,
+      "count": 2,
+      "cost": 16,
+      "vp": 8,
+      "income": 2,
+      "links": 2,
+      "eras": [
+        1,
+        2
+      ],
+      "develop": true,
+      "res_1": 1,
+      "res_2": 0,
+      "res_3": 2
+    },
+    {
+      "industry": "industry_b",
+      "level": 6,
+      "count": 1,
+      "cost": 20,
+      "vp": 7,
+      "income": 6,
+      "links": 1,
+      "eras": [
+        1,
+        2
+      ],
+      "develop": true,
+      "res_1": 0,
+      "res_2": 0,
+      "res_3": 1
+    },
+    {
+      "industry": "industry_b",
+      "level": 7,
+      "count": 1,
+      "cost": 16,
+      "vp": 9,
+      "income": 4,
+      "links": 0,
+      "eras": [
+        1,
+        2
+      ],
+      "develop": true,
+      "res_1": 1,
+      "res_2": 1,
+      "res_3": 0
+    },
+    {
+      "industry": "industry_b",
+      "level": 8,
+      "count": 2,
+      "cost": 20,
+      "vp": 11,
+      "income": 1,
+      "links": 1,
+      "eras": [
+        1,
+        2
+      ],
+      "develop": true,
+      "res_1": 0,
+      "res_2": 2,
+      "res_3": 1
+    },
+    {
+      "industry": "industry_c",
+      "level": 1,
+      "count": 1,
+      "cost": 17,
+      "vp": 10,
+      "income": 5,
+      "links": 1,
+      "eras": [
+        1,
+        2
+      ],
+      "develop": false,
+      "res_1": 0,
+      "res_2": 1,
+      "res_3": 1
+    },
+    {
+      "industry": "industry_c",
+      "level": 2,
+      "count": 1,
+      "cost": 0,
+      "vp": 1,
+      "income": 1,
+      "links": 1,
+      "eras": [
+        1,
+        2
+      ],
+      "develop": true,
+      "res_1": 1,
+      "res_2": 0,
+      "res_3": 1
+    },
+    {
+      "industry": "industry_c",
+      "level": 3,
+      "count": 1,
+      "cost": 22,
+      "vp": 11,
+      "income": 5,
+      "links": 1,
+      "eras": [
+        1,
+        2
+      ],
+      "develop": false,
+      "res_1": 2,
+      "res_2": 0,
+      "res_3": 2
+    },
+    {
+      "industry": "industry_c",
+      "level": 4,
+      "count": 1,
+      "cost": 0,
+      "vp": 1,
+      "income": 1,
+      "links": 1,
+      "eras": [
+        1,
+        2
+      ],
+      "develop": true,
+      "res_1": 1,
+      "res_2": 0,
+      "res_3": 1
+    },
+    {
+      "industry": "industry_c",
+      "level": 5,
+      "count": 1,
+      "cost": 24,
+      "vp": 20,
+      "income": 5,
+      "links": 1,
+      "eras": [
+        2
+      ],
+      "develop": true,
+      "res_1": 2,
+      "res_2": 0,
+      "res_3": 2
+    },
+    {
+      "industry": "industry_d",
+      "level": 1,
+      "count": 1,
+      "cost": 5,
+      "cubes": 2,
+      "vp": 1,
+      "income": 4,
+      "links": 2,
+      "eras": [
+        1
+      ],
+      "develop": true,
+      "res_1": 0,
+      "res_2": 0
+    },
+    {
+      "industry": "industry_d",
+      "level": 2,
+      "count": 2,
+      "cost": 7,
+      "cubes": 3,
+      "vp": 2,
+      "income": 7,
+      "links": 1,
+      "eras": [
+        1,
+        2
+      ],
+      "develop": true,
+      "res_1": 0,
+      "res_2": 0
+    },
+    {
+      "industry": "industry_d",
+      "level": 3,
+      "count": 2,
+      "cost": 8,
+      "cubes": 4,
+      "vp": 3,
+      "income": 6,
+      "links": 1,
+      "eras": [
+        1,
+        2
+      ],
+      "develop": true,
+      "res_1": 0,
+      "res_2": 1
+    },
+    {
+      "industry": "industry_d",
+      "level": 4,
+      "count": 2,
+      "cost": 10,
+      "cubes": 5,
+      "vp": 4,
+      "income": 5,
+      "links": 1,
+      "eras": [
+        1,
+        2
+      ],
+      "develop": true,
+      "res_1": 0,
+      "res_2": 1
+    },
+    {
+      "industry": "industry_e",
+      "level": 1,
+      "count": 1,
+      "cost": 5,
+      "cubes": 4,
+      "vp": 3,
+      "income": 3,
+      "links": 1,
+      "eras": [
+        1
+      ],
+      "develop": true,
+      "res_1": 1,
+      "res_2": 0
+    },
+    {
+      "industry": "industry_e",
+      "level": 2,
+      "count": 1,
+      "cost": 7,
+      "cubes": 4,
+      "vp": 5,
+      "income": 3,
+      "links": 1,
+      "eras": [
+        1,
+        2
+      ],
+      "develop": true,
+      "res_1": 1,
+      "res_2": 0
+    },
+    {
+      "industry": "industry_e",
+      "level": 3,
+      "count": 1,
+      "cost": 9,
+      "cubes": 5,
+      "vp": 7,
+      "income": 2,
+      "links": 1,
+      "eras": [
+        1,
+        2
+      ],
+      "develop": true,
+      "res_1": 1,
+      "res_2": 0
+    },
+    {
+      "industry": "industry_e",
+      "level": 4,
+      "count": 1,
+      "cost": 12,
+      "cubes": 6,
+      "vp": 9,
+      "income": 1,
+      "links": 1,
+      "eras": [
+        1,
+        2
+      ],
+      "develop": true,
+      "res_1": 1,
+      "res_2": 0
+    },
+    {
+      "industry": "industry_f",
+      "level": 1,
+      "count": 2,
+      "cost": 5,
+      "cubesByEra": [
+        1,
+        2
+      ],
+      "vp": 4,
+      "income": 4,
+      "links": 2,
+      "eras": [
+        1
+      ],
+      "develop": true,
+      "res_1": 0,
+      "res_2": 1
+    },
+    {
+      "industry": "industry_f",
+      "level": 2,
+      "count": 2,
+      "cost": 7,
+      "cubesByEra": [
+        1,
+        2
+      ],
+      "vp": 5,
+      "income": 5,
+      "links": 2,
+      "eras": [
+        1,
+        2
+      ],
+      "develop": true,
+      "res_1": 0,
+      "res_2": 1
+    },
+    {
+      "industry": "industry_f",
+      "level": 3,
+      "count": 2,
+      "cost": 9,
+      "cubesByEra": [
+        1,
+        2
+      ],
+      "vp": 7,
+      "income": 5,
+      "links": 2,
+      "eras": [
+        1,
+        2
+      ],
+      "develop": true,
+      "res_1": 0,
+      "res_2": 1
+    },
+    {
+      "industry": "industry_f",
+      "level": 4,
+      "count": 1,
+      "cost": 9,
+      "cubesByEra": [
+        1,
+        2
+      ],
+      "vp": 10,
+      "income": 5,
+      "links": 2,
+      "eras": [
+        2
+      ],
+      "develop": true,
+      "res_1": 0,
+      "res_2": 1
+    }
+  ]
+}

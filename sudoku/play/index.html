@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <base href="/sudoku/play/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#072b41">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Quiet Numbers: головоломки">
+  <meta name="robots" content="noindex">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+  <title>Quiet Numbers: головоломки — Sudarev</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #072b41; overscroll-behavior: none; }
+    #splash { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
+      font: 600 18px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #fff; transition: opacity .35s; z-index: 9; }
+    #splash img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 12px 40px #0008; }
+    #splash .bar { width: 150px; height: 4px; border-radius: 2px; background: #ffffff26; overflow: hidden; }
+    #splash .bar i { display: block; height: 100%; width: 40%; border-radius: 2px; background: #046dc6; animation: run 1.1s ease-in-out infinite; }
+    @keyframes run { from { transform: translateX(-100%); } to { transform: translateX(260%); } }
+  </style>
+</head>
+<body>
+  <div id="splash"><img src="icons/Icon-192.png" alt=""><div>Quiet Numbers: головоломки</div><div class="bar"><i></i></div></div>
+  <!-- Вход по ключу доступа (пакет passkeys из sudarev_account) в web-версии выключен: без этой заглушки игра не стартует. -->
+  <script>window.PasskeyAuthenticator = window.PasskeyAuthenticator || { init: function () {}, hasPasskeySupport: function () { return false; },
+    isUserVerifyingPlatformAuthenticatorAvailable: function () { return Promise.resolve(false); }, isConditionalMediationAvailable: function () { return Promise.resolve(false); },
+    register: function () { return Promise.reject(new Error('passkeys: web off')); }, login: function () { return Promise.reject(new Error('passkeys: web off')); }, cancelCurrentAuthenticatorOperation: function () {} };</script>
+  <script>addEventListener('flutter-first-frame', function () { var s = document.getElementById('splash'); if (!s) return; s.style.opacity = 0; setTimeout(function () { s.remove(); }, 400); });</script>
+  <script src="/play-demo.js" data-boot="flutter_bootstrap.js"></script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"e3fbd587cf2b4a2ead8cbba831b381c9","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>

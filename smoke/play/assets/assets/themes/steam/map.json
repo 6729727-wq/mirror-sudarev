@@ -1,0 +1,855 @@
+{
+  "theme": "steam",
+  "regions": [
+    {
+      "id": "capital",
+      "ru": "Столичный край",
+      "en": "Capital Reach",
+      "color": "#7a5c9e",
+      "minPlayers": 2
+    },
+    {
+      "id": "black",
+      "ru": "Чёрный край",
+      "en": "Black Reach",
+      "color": "#6b4a2b",
+      "minPlayers": 2
+    },
+    {
+      "id": "river",
+      "ru": "Речной край",
+      "en": "Riverlands",
+      "color": "#9b3b2e",
+      "minPlayers": 2
+    },
+    {
+      "id": "hills",
+      "ru": "Северные холмы",
+      "en": "Northern Hills",
+      "color": "#3b5f8f",
+      "minPlayers": 3
+    },
+    {
+      "id": "lakes",
+      "ru": "Озёрный край",
+      "en": "Lakeland",
+      "color": "#2f8f84",
+      "minPlayers": 4
+    }
+  ],
+  "cities": [
+    {
+      "id": "emberhall",
+      "ru": "Эмберхолл",
+      "en": "Emberhall",
+      "region": "capital",
+      "x": 49.5,
+      "y": 49.1,
+      "slots": [
+        [
+          "industry_b",
+          "industry_a"
+        ],
+        [
+          "industry_b"
+        ],
+        [
+          "industry_e"
+        ],
+        [
+          "industry_b",
+          "industry_f"
+        ]
+      ]
+    },
+    {
+      "id": "wheelford",
+      "ru": "Колесница",
+      "en": "Wheelford",
+      "region": "capital",
+      "x": 70.9,
+      "y": 45,
+      "slots": [
+        [
+          "industry_b",
+          "industry_d"
+        ],
+        [
+          "industry_e",
+          "industry_b"
+        ],
+        [
+          "industry_c"
+        ]
+      ]
+    },
+    {
+      "id": "copperly",
+      "ru": "Медянка",
+      "en": "Copperly",
+      "region": "capital",
+      "x": 64.1,
+      "y": 61.9,
+      "slots": [
+        [
+          "industry_e"
+        ],
+        [
+          "industry_a",
+          "industry_b"
+        ]
+      ]
+    },
+    {
+      "id": "loomhollow",
+      "ru": "Ткацкий Яр",
+      "en": "Loomhollow",
+      "region": "capital",
+      "x": 47.1,
+      "y": 68,
+      "slots": [
+        [
+          "industry_a",
+          "industry_f"
+        ],
+        [
+          "industry_a"
+        ]
+      ]
+    },
+    {
+      "id": "sootwick",
+      "ru": "Сажевик",
+      "en": "Sootwick",
+      "region": "black",
+      "x": 28.4,
+      "y": 46.3,
+      "slots": [
+        [
+          "industry_d"
+        ],
+        [
+          "industry_d",
+          "industry_b"
+        ],
+        [
+          "industry_e"
+        ]
+      ]
+    },
+    {
+      "id": "coalhaven",
+      "ru": "Углеград",
+      "en": "Coalhaven",
+      "region": "black",
+      "x": 31,
+      "y": 20.9,
+      "slots": [
+        [
+          "industry_d"
+        ],
+        [
+          "industry_a",
+          "industry_d"
+        ]
+      ]
+    },
+    {
+      "id": "anvildale",
+      "ru": "Кузнечный Дол",
+      "en": "Anvildale",
+      "region": "black",
+      "x": 25.9,
+      "y": 59.0,
+      "slots": [
+        [
+          "industry_e",
+          "industry_f"
+        ],
+        [
+          "industry_e"
+        ],
+        [
+          "industry_d"
+        ]
+      ]
+    },
+    {
+      "id": "smokesend",
+      "ru": "Дымница",
+      "en": "Smokesend",
+      "region": "black",
+      "x": 29.4,
+      "y": 71.7,
+      "slots": [
+        [
+          "industry_b",
+          "industry_d"
+        ],
+        [
+          "industry_b"
+        ]
+      ]
+    },
+    {
+      "id": "ashmoor",
+      "ru": "Пепелище",
+      "en": "Ashmoor",
+      "region": "black",
+      "x": 47,
+      "y": 32,
+      "slots": [
+        [
+          "industry_d",
+          "industry_a"
+        ],
+        [
+          "industry_d",
+          "industry_a"
+        ]
+      ]
+    },
+    {
+      "id": "hopfield",
+      "ru": "Хмелёвка",
+      "en": "Hopfield",
+      "region": "river",
+      "x": 31.1,
+      "y": 84.3,
+      "slots": [
+        [
+          "industry_f"
+        ],
+        [
+          "industry_b",
+          "industry_f"
+        ]
+      ]
+    },
+    {
+      "id": "clayford",
+      "ru": "Глиняный Брод",
+      "en": "Clayford",
+      "region": "river",
+      "x": 71.5,
+      "y": 76.2,
+      "slots": [
+        [
+          "industry_c"
+        ],
+        [
+          "industry_b",
+          "industry_f"
+        ]
+      ]
+    },
+    {
+      "id": "saltmere",
+      "ru": "Солоница",
+      "en": "Saltmere",
+      "region": "river",
+      "x": 80.4,
+      "y": 63.4,
+      "slots": [
+        [
+          "industry_b",
+          "industry_d"
+        ],
+        [
+          "industry_f"
+        ]
+      ]
+    },
+    {
+      "id": "spindleton",
+      "ru": "Пряжино",
+      "en": "Spindleton",
+      "region": "river",
+      "x": 52.5,
+      "y": 83.1,
+      "slots": [
+        [
+          "industry_a"
+        ],
+        [
+          "industry_a",
+          "industry_d"
+        ]
+      ]
+    },
+    {
+      "id": "caskbridge",
+      "ru": "Бочарово",
+      "en": "Caskbridge",
+      "region": "river",
+      "x": 31.4,
+      "y": 97,
+      "slots": [
+        [
+          "industry_b",
+          "industry_f"
+        ],
+        [
+          "industry_a",
+          "industry_d"
+        ]
+      ]
+    },
+    {
+      "id": "highmoor",
+      "ru": "Верховье",
+      "en": "Highmoor",
+      "region": "hills",
+      "x": 50.1,
+      "y": 16.7,
+      "slots": [
+        [
+          "industry_a",
+          "industry_b"
+        ],
+        [
+          "industry_c",
+          "industry_e"
+        ],
+        [
+          "industry_b"
+        ]
+      ]
+    },
+    {
+      "id": "quarrytop",
+      "ru": "Камнеломня",
+      "en": "Quarrytop",
+      "region": "hills",
+      "x": 67.9,
+      "y": 16.6,
+      "slots": [
+        [
+          "industry_b"
+        ],
+        [
+          "industry_a",
+          "industry_d"
+        ]
+      ]
+    },
+    {
+      "id": "thornhill",
+      "ru": "Хворостино",
+      "en": "Thornhill",
+      "region": "hills",
+      "x": 32.0,
+      "y": 8.2,
+      "slots": [
+        [
+          "industry_a",
+          "industry_d"
+        ],
+        [
+          "industry_b"
+        ]
+      ]
+    },
+    {
+      "id": "kilnmoor",
+      "ru": "Печища",
+      "en": "Kilnmoor",
+      "region": "hills",
+      "x": 71.6,
+      "y": 29.4,
+      "slots": [
+        [
+          "industry_c"
+        ],
+        [
+          "industry_b",
+          "industry_f"
+        ]
+      ]
+    },
+    {
+      "id": "lakehurst",
+      "ru": "Озёрск",
+      "en": "Lakehurst",
+      "region": "lakes",
+      "x": 89.6,
+      "y": 37.8,
+      "slots": [
+        [
+          "industry_a"
+        ],
+        [
+          "industry_a",
+          "industry_b"
+        ],
+        [
+          "industry_e"
+        ]
+      ]
+    },
+    {
+      "id": "mistmere",
+      "ru": "Туманец",
+      "en": "Mistmere",
+      "region": "lakes",
+      "x": 88.1,
+      "y": 50.6,
+      "slots": [
+        [
+          "industry_a",
+          "industry_b"
+        ],
+        [
+          "industry_d"
+        ]
+      ]
+    }
+  ],
+  "farms": [
+    {
+      "id": "farm_north",
+      "ru": "Северная ферма",
+      "en": "North Farm",
+      "x": 25,
+      "y": 33.6,
+      "slots": [
+        [
+          "industry_f"
+        ]
+      ]
+    },
+    {
+      "id": "farm_south",
+      "ru": "Южная ферма",
+      "en": "South Farm",
+      "x": 49.7,
+      "y": 95.9,
+      "slots": [
+        [
+          "industry_f"
+        ]
+      ]
+    }
+  ],
+  "ports": [
+    {
+      "id": "brinehaven",
+      "ru": "Солёная Гавань",
+      "en": "Brinehaven",
+      "x": 7.1,
+      "y": 60,
+      "slots": 1,
+      "minPlayers": 2,
+      "bonus": {
+        "type": "vp",
+        "amount": 4
+      }
+    },
+    {
+      "id": "rivermouth",
+      "ru": "Устье",
+      "en": "Rivermouth",
+      "x": 13.9,
+      "y": 88,
+      "slots": 2,
+      "minPlayers": 2,
+      "bonus": {
+        "type": "develop",
+        "amount": 1
+      }
+    },
+    {
+      "id": "amberquay",
+      "ru": "Янтарный Причал",
+      "en": "Amber Quay",
+      "x": 75,
+      "y": 95,
+      "slots": 2,
+      "minPlayers": 2,
+      "bonus": {
+        "type": "income",
+        "amount": 2
+      }
+    },
+    {
+      "id": "northgate",
+      "ru": "Северная Пристань",
+      "en": "Northgate Wharf",
+      "x": 50,
+      "y": 4,
+      "slots": 2,
+      "minPlayers": 3,
+      "bonus": {
+        "type": "money",
+        "amount": 5
+      }
+    },
+    {
+      "id": "eastlight",
+      "ru": "Восточный Маяк",
+      "en": "Eastlight",
+      "x": 91,
+      "y": 18,
+      "slots": 2,
+      "minPlayers": 4,
+      "bonus": {
+        "type": "vp",
+        "amount": 3
+      }
+    }
+  ],
+  "links": [
+    {
+      "id": 1,
+      "ends": [
+        "emberhall",
+        "wheelford"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 2,
+      "ends": [
+        "emberhall",
+        "copperly"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 3,
+      "ends": [
+        "emberhall",
+        "loomhollow"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 4,
+      "ends": [
+        "emberhall",
+        "sootwick"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 5,
+      "ends": [
+        "emberhall",
+        "ashmoor"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 6,
+      "ends": [
+        "emberhall",
+        "smokesend"
+      ],
+      "link_1": false,
+      "link_2": true
+    },
+    {
+      "id": 7,
+      "ends": [
+        "emberhall",
+        "hopfield"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 8,
+      "ends": [
+        "emberhall",
+        "clayford"
+      ],
+      "link_1": false,
+      "link_2": true
+    },
+    {
+      "id": 9,
+      "ends": [
+        "wheelford",
+        "saltmere"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 10,
+      "ends": [
+        "wheelford",
+        "kilnmoor"
+      ],
+      "link_1": false,
+      "link_2": true
+    },
+    {
+      "id": 11,
+      "ends": [
+        "wheelford",
+        "copperly"
+      ],
+      "link_1": false,
+      "link_2": true
+    },
+    {
+      "id": 12,
+      "ends": [
+        "copperly",
+        "clayford"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 13,
+      "ends": [
+        "loomhollow",
+        "amberquay"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 14,
+      "ends": [
+        "loomhollow",
+        "spindleton"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 15,
+      "ends": [
+        "loomhollow",
+        "hopfield"
+      ],
+      "link_1": true,
+      "link_2": false
+    },
+    {
+      "id": 16,
+      "ends": [
+        "sootwick",
+        "anvildale"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 17,
+      "ends": [
+        "sootwick",
+        "coalhaven"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 18,
+      "ends": [
+        "sootwick",
+        "smokesend"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 19,
+      "ends": [
+        "sootwick",
+        "farm_north"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 20,
+      "ends": [
+        "anvildale",
+        "brinehaven"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 21,
+      "ends": [
+        "anvildale",
+        "smokesend"
+      ],
+      "link_1": false,
+      "link_2": true
+    },
+    {
+      "id": 22,
+      "ends": [
+        "coalhaven",
+        "thornhill"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 23,
+      "ends": [
+        "coalhaven",
+        "ashmoor"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 24,
+      "ends": [
+        "ashmoor",
+        "thornhill"
+      ],
+      "link_1": false,
+      "link_2": true
+    },
+    {
+      "id": 25,
+      "ends": [
+        "ashmoor",
+        "highmoor"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 26,
+      "ends": [
+        "highmoor",
+        "northgate"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 27,
+      "ends": [
+        "highmoor",
+        "quarrytop"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 28,
+      "ends": [
+        "quarrytop",
+        "kilnmoor"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 29,
+      "ends": [
+        "quarrytop",
+        "mistmere"
+      ],
+      "link_1": false,
+      "link_2": true
+    },
+    {
+      "id": 30,
+      "ends": [
+        "kilnmoor",
+        "lakehurst"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 31,
+      "ends": [
+        "lakehurst",
+        "eastlight"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 32,
+      "ends": [
+        "lakehurst",
+        "mistmere"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 33,
+      "ends": [
+        "mistmere",
+        "saltmere"
+      ],
+      "link_1": false,
+      "link_2": true
+    },
+    {
+      "id": 34,
+      "ends": [
+        "saltmere",
+        "clayford"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 35,
+      "ends": [
+        "clayford",
+        "spindleton"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 36,
+      "ends": [
+        "spindleton",
+        "amberquay"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 37,
+      "ends": [
+        "spindleton",
+        "caskbridge",
+        "farm_south"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 38,
+      "ends": [
+        "caskbridge",
+        "rivermouth"
+      ],
+      "link_1": true,
+      "link_2": true
+    },
+    {
+      "id": 39,
+      "ends": [
+        "hopfield",
+        "rivermouth"
+      ],
+      "link_1": true,
+      "link_2": true
+    }
+  ]
+}

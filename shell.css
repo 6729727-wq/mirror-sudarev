@@ -1,0 +1,57 @@
+/* Общий каркас sudarev.app (шапка + подвал Маркета) для страниц со своим оформлением.
+   Вставляет scripts/site-shell.mjs после сборки. Всё ограничено классом .sx, чтобы не трогать дизайн страницы.
+   Цвета — единые токены (src/styles/tokens.css, --s-*): страница подключает их через ThemeBoot или site-shell.mjs. */
+.sx{--bg:var(--s-bg);--bg2:var(--s-surface);--ink:var(--s-text);--ink2:var(--s-muted);--line:var(--s-line);--line2:var(--s-line-soft);--nav:var(--s-nav-shell);--focus:var(--s-focus);--sl1:var(--s-logo-1);--sl2:var(--s-logo-2);--sl3:var(--s-logo-3);
+  font:400 14px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);text-align:left;letter-spacing:normal;text-transform:none;
+  box-sizing:border-box;margin:0;width:auto;max-width:none;float:none;transform:none;filter:none;opacity:1}
+.sx *,.sx *::before,.sx *::after{box-sizing:border-box}
+.sx a{color:inherit;text-decoration:none;background:none;border:0;box-shadow:none}
+.sx a:hover{text-decoration:underline}
+.sx :focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:6px}
+.sx .wrap{max-width:1120px;margin:0 auto;padding:0 22px;width:100%;display:block;background:none;border:0}
+.sx .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.sx svg{display:inline-block;max-width:none}
+/* шапка */
+header.s-nav.sx{position:relative;top:auto;left:auto;right:auto;z-index:50;display:block;height:auto;padding:0;background:var(--nav);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border:0;border-bottom:1px solid var(--line2);border-radius:0}
+header.s-nav.sx .wrap{display:flex;align-items:center;gap:22px;height:52px}
+.sx .s-logo{display:flex;align-items:center;flex:none;gap:0;color:var(--ink)}
+.sx .s-logo:hover{text-decoration:none}
+.sx .s-logo .bl-svg{display:block}
+.sx .s-logo .bl-lock .bl-svg{height:34px;width:auto;margin-left:-4px}
+.sx .s-logo .bl-mark{display:none}
+.sx nav{display:block;background:none;border:0;padding:0;margin:0;position:static}
+header.s-nav.sx nav{flex:1;min-width:0;overflow:hidden}
+.sx .s-links{display:flex;gap:18px;list-style:none;margin:0;padding:0;font-size:14px;overflow-x:auto;scrollbar-width:none}
+.sx .s-links::-webkit-scrollbar{display:none}
+.sx .s-links li{margin:0;padding:0;list-style:none;background:none}
+.sx .s-links li::before{content:none}
+.sx .s-links a{display:inline-block;padding:6px 0;color:var(--ink);opacity:.8;white-space:nowrap;font-weight:400}
+.sx .s-about{flex:none;display:inline-flex;align-items:center;gap:4px;min-height:32px;padding:4px 12px;border-radius:999px;border:1.5px solid var(--ink);color:var(--ink);font-size:13px;font-weight:600;white-space:nowrap}
+.sx .s-about:hover{text-decoration:none;background:var(--ink);color:var(--bg)}
+.sx .s-tg{flex:none;display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:4px 12px;border-radius:999px;background:var(--p-blue-54);color:var(--p-white);font-size:13px;font-weight:600;white-space:nowrap}
+.sx .s-tg:hover{text-decoration:none;filter:brightness(1.08)}
+.sx .s-tg span{display:inline-flex}
+.sx .s-tg svg{width:16px;height:16px;fill:currentColor}
+.sx .s-theme{flex:none;min-width:32px;min-height:32px;margin:0;padding:0 6px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;font-size:16px;line-height:1;cursor:pointer;box-shadow:none}
+.sx .s-lang{flex:none;width:auto;margin:0;font:inherit;font-size:13px;border:1px solid var(--line);background:var(--bg);min-height:32px;border-radius:8px;padding:4px 6px;color:var(--ink);box-shadow:none;appearance:auto;-webkit-appearance:menulist}
+@media (min-width:641px) and (max-width:1399px){.sx .s-tg .l{display:none}header.s-nav.sx .s-tg{padding:4px 8px;min-width:32px;justify-content:center}}
+@media (max-width:900px){header.s-nav.sx .wrap{flex-wrap:wrap;height:auto;min-height:52px;column-gap:10px;row-gap:0;padding-top:8px}header.s-nav.sx nav{order:10;flex:1 0 100%}header.s-nav.sx nav .s-links{gap:18px;height:40px;align-items:center}}
+@media (max-width:640px){
+  header.s-nav.sx .wrap{gap:10px;column-gap:10px}
+  .sx .s-logo .bl-lock .bl-svg{height:30px;margin-left:-2px}
+  header.s-nav.sx .s-about{margin-left:auto;padding:4px 10px}
+  .sx .s-tg .l{display:none}
+  .sx .s-tg{min-width:40px;min-height:40px;justify-content:center;padding:4px 8px}
+  .sx .s-theme{min-width:40px;min-height:40px;border-radius:10px}
+  .sx .s-lang{min-height:40px;border-radius:10px;font-size:14px;padding:4px 8px;max-width:112px}
+  header.s-nav.sx nav .s-links{height:44px}
+  .sx .s-links a{padding:10px 0}
+}
+/* подвал */
+footer.s-foot.sx{display:block;position:relative;z-index:5;clear:both;background:var(--bg2);color:var(--ink2);font-size:12px;padding:22px 0 36px;margin:0;border:0;border-top:1px solid var(--line2);border-radius:0}
+footer.s-foot.sx .wrap{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:space-between}
+footer.s-foot.sx a{display:inline-block;padding:4px 0;color:var(--ink2)}
+footer.s-foot.sx nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+footer.s-foot.sx a.made-by{font-weight:600;color:var(--ink);border-bottom:1px solid currentColor;padding:4px 0 2px}
+.sx .bl-fmark{display:inline-block;vertical-align:-4px;margin-right:6px}
+.sx .bl-fmark .bl-svg{width:18px;height:18px;display:block}

@@ -1,0 +1,143 @@
+{
+  "_comment": "Числа механики, тема-независимо. Названия эр, дорог, ресурсов и отраслей — в assets/themes/<id>/theme.json.",
+  "startMoney": 17,
+  "handSize": 8,
+  "startIncomePosition": 10,
+  "roadsPerPlayer": 14,
+  "roundsPerEra": {
+    "2": 10,
+    "3": 9,
+    "4": 8
+  },
+  "actionsPerTurn": 2,
+  "firstRoundActions": 1,
+  "loan": {
+    "money": 30,
+    "incomeLevels": 3,
+    "minLevel": -10
+  },
+  "scoutDiscards": 2,
+  "portLinkScore": 2,
+  "incomeTrack": {
+    "_comment": "Деления 0–99. Уровень по делению: 0–10 → −10…0; 11–30 → 1…10 (по 2); 31–60 → 11…20 (по 3); 61–96 → 21…29 (по 4); 97–99 → 30.",
+    "bands": [
+      {
+        "from": 0,
+        "to": 10,
+        "firstLevel": -10,
+        "perLevel": 1
+      },
+      {
+        "from": 11,
+        "to": 30,
+        "firstLevel": 1,
+        "perLevel": 2
+      },
+      {
+        "from": 31,
+        "to": 60,
+        "firstLevel": 11,
+        "perLevel": 3
+      },
+      {
+        "from": 61,
+        "to": 96,
+        "firstLevel": 21,
+        "perLevel": 4
+      },
+      {
+        "from": 97,
+        "to": 99,
+        "firstLevel": 30,
+        "perLevel": 3
+      }
+    ],
+    "maxLevel": 30
+  },
+  "intro": {
+    "vpPerMoney": 4,
+    "vpFromMoneyMax": 15,
+    "vpFromIncomeLevel": true,
+    "doubleCountLevel2Plus": true
+  },
+  "singleSlotsFirst": true,
+  "res_1Market": {
+    "prices": [
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4,
+      5,
+      5,
+      6,
+      6,
+      7,
+      7
+    ],
+    "startEmpty": 1,
+    "emptyPrice": 8
+  },
+  "res_2Market": {
+    "prices": [
+      1,
+      1,
+      2,
+      2,
+      3,
+      3,
+      4,
+      4,
+      5,
+      5
+    ],
+    "startEmpty": 2,
+    "emptyPrice": 6
+  },
+  "link_1": {
+    "cost": 3,
+    "res_1": 0
+  },
+  "link_2": {
+    "cost": 5,
+    "res_1": 1
+  },
+  "doubleLink_2": {
+    "cost": 15,
+    "res_1": 2,
+    "res_3": 1
+  },
+  "developRes2PerTile": 1,
+  "merchantTiles": {
+    "2": [
+      "any",
+      "industry_a",
+      "industry_b",
+      "empty",
+      "empty"
+    ],
+    "3": [
+      "any",
+      "industry_a",
+      "industry_b",
+      "empty",
+      "empty",
+      "industry_c",
+      "empty"
+    ],
+    "4": [
+      "any",
+      "industry_a",
+      "industry_b",
+      "empty",
+      "empty",
+      "industry_c",
+      "empty",
+      "industry_a",
+      "industry_b"
+    ]
+  }
+}

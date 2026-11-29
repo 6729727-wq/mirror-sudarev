@@ -1,0 +1,20 @@
+{
+ "name": "Эпоха стали: каналы и рельсы",
+ "short_name": "Эпоха стали: каналы и рельсы",
+ "start_url": ".",
+ "display": "standalone",
+ "background_color": "#38291a",
+ "theme_color": "#38291a",
+ "icons": [
+  {
+   "src": "icons/Icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/Icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
