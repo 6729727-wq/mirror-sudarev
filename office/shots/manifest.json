@@ -1,0 +1,832 @@
+{
+ "folio": [
+  {
+   "src": "/office/shots/folio/en-1.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 1032,
+   "en": "Start screen: recent documents and templates",
+   "ru": "Стартовый экран: недавние документы и шаблоны"
+  },
+  {
+   "src": "/office/shots/folio/ru-1.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 1032,
+   "en": "Start screen: recent documents and templates",
+   "ru": "Стартовый экран: недавние документы и шаблоны"
+  },
+  {
+   "src": "/office/shots/folio/en-2.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 1032,
+   "en": "Text documents with clean, familiar formatting",
+   "ru": "Текстовые документы с привычным оформлением"
+  },
+  {
+   "src": "/office/shots/folio/ru-2.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 1032,
+   "en": "Text documents with clean, familiar formatting",
+   "ru": "Текстовые документы с привычным оформлением"
+  },
+  {
+   "src": "/office/shots/folio/en-3.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 1032,
+   "en": "Spreadsheets with formulas in dark mode",
+   "ru": "Таблицы с формулами в тёмной теме"
+  },
+  {
+   "src": "/office/shots/folio/ru-3.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 1032,
+   "en": "Spreadsheets with formulas in dark mode",
+   "ru": "Таблицы с формулами в тёмной теме"
+  },
+  {
+   "src": "/office/shots/folio/en-4.webp",
+   "lang": "en",
+   "device": "phone",
+   "w": 900,
+   "h": 1957,
+   "en": "Folio on iPhone: all documents at hand",
+   "ru": "Folio на iPhone: все документы под рукой"
+  },
+  {
+   "src": "/office/shots/folio/ru-4.webp",
+   "lang": "ru",
+   "device": "phone",
+   "w": 900,
+   "h": 1957,
+   "en": "Folio on iPhone: all documents at hand",
+   "ru": "Folio на iPhone: все документы под рукой"
+  },
+  {
+   "src": "/office/shots/folio/en-5.webp",
+   "lang": "en",
+   "device": "phone",
+   "w": 900,
+   "h": 1957,
+   "en": "Edit documents on the go",
+   "ru": "Правка документов в дороге"
+  },
+  {
+   "src": "/office/shots/folio/ru-5.webp",
+   "lang": "ru",
+   "device": "phone",
+   "w": 900,
+   "h": 1957,
+   "en": "Edit documents on the go",
+   "ru": "Правка документов в дороге"
+  }
+ ],
+ "letterwick": [
+  {
+   "src": "/office/shots/letterwick/en-1.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 1000,
+   "en": "All mailboxes in one place, invitations added to the calendar in one click",
+   "ru": "Все ящики в одном месте, приглашения — в календарь одним нажатием"
+  },
+  {
+   "src": "/office/shots/letterwick/ru-1.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 1000,
+   "en": "All mailboxes in one place, invitations added to the calendar in one click",
+   "ru": "Все ящики в одном месте, приглашения — в календарь одним нажатием"
+  },
+  {
+   "src": "/office/shots/letterwick/en-2.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 1000,
+   "en": "Calm dark theme for long reading",
+   "ru": "Спокойная тёмная тема для долгого чтения"
+  },
+  {
+   "src": "/office/shots/letterwick/ru-2.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 1000,
+   "en": "Calm dark theme for long reading",
+   "ru": "Спокойная тёмная тема для долгого чтения"
+  },
+  {
+   "src": "/office/shots/letterwick/en-3.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 1000,
+   "en": "Built-in calendar with subscription for iPhone and Google",
+   "ru": "Встроенный календарь с подпиской для iPhone и Google"
+  },
+  {
+   "src": "/office/shots/letterwick/ru-3.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 1000,
+   "en": "Built-in calendar with subscription for iPhone and Google",
+   "ru": "Встроенный календарь с подпиской для iPhone и Google"
+  },
+  {
+   "src": "/office/shots/letterwick/en-4.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 1000,
+   "en": "Your colors, signature and quick replies",
+   "ru": "Свои цвета, подпись и быстрые ответы"
+  },
+  {
+   "src": "/office/shots/letterwick/ru-4.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 1000,
+   "en": "Your colors, signature and quick replies",
+   "ru": "Свои цвета, подпись и быстрые ответы"
+  },
+  {
+   "src": "/office/shots/letterwick/en-5.webp",
+   "lang": "en",
+   "device": "phone",
+   "w": 780,
+   "h": 1688,
+   "en": "Mail on the phone, same features",
+   "ru": "Почта на телефоне, те же возможности"
+  },
+  {
+   "src": "/office/shots/letterwick/ru-5.webp",
+   "lang": "ru",
+   "device": "phone",
+   "w": 780,
+   "h": 1688,
+   "en": "Mail on the phone, same features",
+   "ru": "Почта на телефоне, те же возможности"
+  }
+ ],
+ "filewick": [
+  {
+   "src": "/office/shots/filewick/en-1.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 921,
+   "en": "Two panels: files, clouds and archives side by side",
+   "ru": "Две панели: файлы, облака и архивы рядом"
+  },
+  {
+   "src": "/office/shots/filewick/ru-1.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 921,
+   "en": "Two panels: files, clouds and archives side by side",
+   "ru": "Две панели: файлы, облака и архивы рядом"
+  },
+  {
+   "src": "/office/shots/filewick/en-2.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 921,
+   "en": "Batch rename with live preview",
+   "ru": "Пакетное переименование с предпросмотром"
+  },
+  {
+   "src": "/office/shots/filewick/ru-2.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 921,
+   "en": "Batch rename with live preview",
+   "ru": "Пакетное переименование с предпросмотром"
+  },
+  {
+   "src": "/office/shots/filewick/en-3.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 921,
+   "en": "Clear choice when a file already exists",
+   "ru": "Понятный выбор, если файл уже есть"
+  },
+  {
+   "src": "/office/shots/filewick/ru-3.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 921,
+   "en": "Clear choice when a file already exists",
+   "ru": "Понятный выбор, если файл уже есть"
+  },
+  {
+   "src": "/office/shots/filewick/en-4.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 921,
+   "en": "Find duplicates and free up space",
+   "ru": "Поиск дубликатов и освобождение места"
+  },
+  {
+   "src": "/office/shots/filewick/ru-4.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 921,
+   "en": "Find duplicates and free up space",
+   "ru": "Поиск дубликатов и освобождение места"
+  },
+  {
+   "src": "/office/shots/filewick/en-5.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 921,
+   "en": "Compare two folders",
+   "ru": "Сравнение двух папок"
+  },
+  {
+   "src": "/office/shots/filewick/ru-5.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 921,
+   "en": "Compare two folders",
+   "ru": "Сравнение двух папок"
+  }
+ ],
+ "babelwick": [
+  {
+   "src": "/office/shots/babelwick/en-1.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 1031,
+   "en": "Telegram and Matrix chats with live translation",
+   "ru": "Чаты Telegram и Matrix с живым переводом"
+  },
+  {
+   "src": "/office/shots/babelwick/ru-1.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 1031,
+   "en": "Telegram and Matrix chats with live translation",
+   "ru": "Чаты Telegram и Matrix с живым переводом"
+  },
+  {
+   "src": "/office/shots/babelwick/en-2.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 1031,
+   "en": "Check the translation before sending",
+   "ru": "Проверка перевода перед отправкой"
+  },
+  {
+   "src": "/office/shots/babelwick/ru-2.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 1031,
+   "en": "Check the translation before sending",
+   "ru": "Проверка перевода перед отправкой"
+  },
+  {
+   "src": "/office/shots/babelwick/en-3.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 1031,
+   "en": "Replies, files and group chats",
+   "ru": "Ответы, файлы и групповые чаты"
+  },
+  {
+   "src": "/office/shots/babelwick/ru-3.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 1031,
+   "en": "Replies, files and group chats",
+   "ru": "Ответы, файлы и групповые чаты"
+  },
+  {
+   "src": "/office/shots/babelwick/en-4.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 1031,
+   "en": "Folders and archive for your chats",
+   "ru": "Папки и архив для чатов"
+  },
+  {
+   "src": "/office/shots/babelwick/ru-4.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 1031,
+   "en": "Folders and archive for your chats",
+   "ru": "Папки и архив для чатов"
+  }
+ ],
+ "layerwick": [
+  {
+   "src": "/office/shots/layerwick/en-1.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 988,
+   "en": "Photo editing with layers and text",
+   "ru": "Обработка фото со слоями и текстом"
+  },
+  {
+   "src": "/office/shots/layerwick/ru-1.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 988,
+   "en": "Photo editing with layers and text",
+   "ru": "Обработка фото со слоями и текстом"
+  },
+  {
+   "src": "/office/shots/layerwick/en-2.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 988,
+   "en": "Before and after in one view",
+   "ru": "До и после на одном экране"
+  },
+  {
+   "src": "/office/shots/layerwick/ru-2.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 988,
+   "en": "Before and after in one view",
+   "ru": "До и после на одном экране"
+  },
+  {
+   "src": "/office/shots/layerwick/en-3.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 988,
+   "en": "Remove the background in one click",
+   "ru": "Удаление фона одним нажатием"
+  },
+  {
+   "src": "/office/shots/layerwick/ru-3.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 988,
+   "en": "Remove the background in one click",
+   "ru": "Удаление фона одним нажатием"
+  },
+  {
+   "src": "/office/shots/layerwick/en-4.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 988,
+   "en": "Brush masks and area adjustments",
+   "ru": "Маски кистью и правка областей"
+  },
+  {
+   "src": "/office/shots/layerwick/ru-4.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 988,
+   "en": "Brush masks and area adjustments",
+   "ru": "Маски кистью и правка областей"
+  },
+  {
+   "src": "/office/shots/layerwick/en-5.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 988,
+   "en": "Gradient masks for sky and light",
+   "ru": "Градиентные маски для неба и света"
+  },
+  {
+   "src": "/office/shots/layerwick/ru-5.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 988,
+   "en": "Gradient masks for sky and light",
+   "ru": "Градиентные маски для неба и света"
+  }
+ ],
+ "viewwick": [
+  {
+   "src": "/office/shots/viewwick/en-1.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 1105,
+   "en": "Fast photo viewing on Mac",
+   "ru": "Быстрый просмотр фото на Mac"
+  },
+  {
+   "src": "/office/shots/viewwick/ru-1.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 1105,
+   "en": "Fast photo viewing on Mac",
+   "ru": "Быстрый просмотр фото на Mac"
+  },
+  {
+   "src": "/office/shots/viewwick/en-2.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 1105,
+   "en": "Compare two shots side by side",
+   "ru": "Сравнение двух снимков рядом"
+  },
+  {
+   "src": "/office/shots/viewwick/ru-2.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 1105,
+   "en": "Compare two shots side by side",
+   "ru": "Сравнение двух снимков рядом"
+  },
+  {
+   "src": "/office/shots/viewwick/en-3.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 1105,
+   "en": "Photo details at a glance",
+   "ru": "Сведения о снимке под рукой"
+  },
+  {
+   "src": "/office/shots/viewwick/ru-3.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 1105,
+   "en": "Photo details at a glance",
+   "ru": "Сведения о снимке под рукой"
+  },
+  {
+   "src": "/office/shots/viewwick/en-4.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 1105,
+   "en": "Grid of all photos in a folder",
+   "ru": "Сетка всех фото в папке"
+  },
+  {
+   "src": "/office/shots/viewwick/ru-4.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 1105,
+   "en": "Grid of all photos in a folder",
+   "ru": "Сетка всех фото в папке"
+  }
+ ],
+ "keepwick": [
+  {
+   "src": "/office/shots/keepwick/en-1.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 1265,
+   "en": "Backups to iCloud, Cloudflare R2 and GitHub",
+   "ru": "Резервные копии в iCloud, Cloudflare R2 и GitHub"
+  },
+  {
+   "src": "/office/shots/keepwick/ru-1.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 1265,
+   "en": "Backups to iCloud, Cloudflare R2 and GitHub",
+   "ru": "Резервные копии в iCloud, Cloudflare R2 и GitHub"
+  },
+  {
+   "src": "/office/shots/keepwick/en-2.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 1265,
+   "en": "Choose what to back up and how often",
+   "ru": "Что копировать и как часто"
+  },
+  {
+   "src": "/office/shots/keepwick/ru-2.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 1265,
+   "en": "Choose what to back up and how often",
+   "ru": "Что копировать и как часто"
+  },
+  {
+   "src": "/office/shots/keepwick/en-3.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 1265,
+   "en": "Ransomware protection and integrity checks",
+   "ru": "Защита от вирусов-шифровальщиков и проверка копий"
+  },
+  {
+   "src": "/office/shots/keepwick/ru-3.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 1265,
+   "en": "Ransomware protection and integrity checks",
+   "ru": "Защита от вирусов-шифровальщиков и проверка копий"
+  },
+  {
+   "src": "/office/shots/keepwick/en-4.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1600,
+   "h": 1265,
+   "en": "Schedule, Touch ID and appearance",
+   "ru": "Расписание, Touch ID и оформление"
+  },
+  {
+   "src": "/office/shots/keepwick/ru-4.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1600,
+   "h": 1265,
+   "en": "Schedule, Touch ID and appearance",
+   "ru": "Расписание, Touch ID и оформление"
+  }
+ ],
+ "cycle": [
+  {
+   "src": "/office/shots/cycle/en-1.webp",
+   "lang": "en",
+   "device": "phone",
+   "w": 900,
+   "h": 1955,
+   "en": "Fertile window and ovulation forecast",
+   "ru": "Фертильное окно и прогноз овуляции"
+  },
+  {
+   "src": "/office/shots/cycle/ru-1.webp",
+   "lang": "ru",
+   "device": "phone",
+   "w": 900,
+   "h": 1957,
+   "en": "Fertile window and ovulation forecast",
+   "ru": "Фертильное окно и прогноз овуляции"
+  },
+  {
+   "src": "/office/shots/cycle/en-2.webp",
+   "lang": "en",
+   "device": "phone",
+   "w": 900,
+   "h": 1955,
+   "en": "Period day and cycle at a glance",
+   "ru": "День месячных и цикл одним взглядом"
+  },
+  {
+   "src": "/office/shots/cycle/ru-2.webp",
+   "lang": "ru",
+   "device": "phone",
+   "w": 900,
+   "h": 1957,
+   "en": "Period day and cycle at a glance",
+   "ru": "День месячных и цикл одним взглядом"
+  },
+  {
+   "src": "/office/shots/cycle/en-3.webp",
+   "lang": "en",
+   "device": "phone",
+   "w": 900,
+   "h": 1955,
+   "en": "Log symptoms, mood and tests",
+   "ru": "Отметки симптомов, настроения и тестов"
+  },
+  {
+   "src": "/office/shots/cycle/ru-3.webp",
+   "lang": "ru",
+   "device": "phone",
+   "w": 900,
+   "h": 1957,
+   "en": "Log symptoms, mood and tests",
+   "ru": "Отметки симптомов, настроения и тестов"
+  },
+  {
+   "src": "/office/shots/cycle/en-4.webp",
+   "lang": "en",
+   "device": "phone",
+   "w": 900,
+   "h": 1955,
+   "en": "Gentle reminder when the period is late",
+   "ru": "Подсказка при задержке"
+  },
+  {
+   "src": "/office/shots/cycle/ru-4.webp",
+   "lang": "ru",
+   "device": "phone",
+   "w": 900,
+   "h": 1957,
+   "en": "Gentle reminder when the period is late",
+   "ru": "Подсказка при задержке"
+  },
+  {
+   "src": "/office/shots/cycle/en-5.webp",
+   "lang": "en",
+   "device": "phone",
+   "w": 900,
+   "h": 1955,
+   "en": "Next period forecast",
+   "ru": "Прогноз следующих месячных"
+  },
+  {
+   "src": "/office/shots/cycle/ru-5.webp",
+   "lang": "ru",
+   "device": "phone",
+   "w": 900,
+   "h": 1957,
+   "en": "Next period forecast",
+   "ru": "Прогноз следующих месячных"
+  }
+ ],
+ "beamwick": [
+  {
+   "src": "/office/shots/beamwick/en-1.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1080,
+   "h": 1230,
+   "en": "Send by AirDrop and see why a phone can't see your Mac",
+   "ru": "Отправка по AirDrop и ответ, почему телефон не видит Мак"
+  },
+  {
+   "src": "/office/shots/beamwick/ru-1.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1080,
+   "h": 1230,
+   "en": "Send by AirDrop and see why a phone can't see your Mac",
+   "ru": "Отправка по AirDrop и ответ, почему телефон не видит Мак"
+  },
+  {
+   "src": "/office/shots/beamwick/en-2.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1080,
+   "h": 1280,
+   "en": "Glass design, themes and the whole Sudarev Office collection",
+   "ru": "Стеклянное оформление, темы и вся коллекция Офиса Sudarev"
+  },
+  {
+   "src": "/office/shots/beamwick/ru-2.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1080,
+   "h": 1280,
+   "en": "Glass design, themes and the whole Sudarev Office collection",
+   "ru": "Стеклянное оформление, темы и вся коллекция Офиса Sudarev"
+  },
+  {
+   "src": "/office/shots/beamwick/en-3.webp",
+   "lang": "en",
+   "device": "mac",
+   "w": 1080,
+   "h": 1280,
+   "en": "Everything stays on your Mac",
+   "ru": "Всё остаётся на вашем Маке"
+  },
+  {
+   "src": "/office/shots/beamwick/ru-3.webp",
+   "lang": "ru",
+   "device": "mac",
+   "w": 1080,
+   "h": 1280,
+   "en": "Everything stays on your Mac",
+   "ru": "Всё остаётся на вашем Маке"
+  }
+ ],
+ "video-editor": [
+  {
+   "src": "/office/shots/video-editor/en-1.webp",
+   "lang": "en",
+   "device": "phone",
+   "w": 900,
+   "h": 1955,
+   "en": "Trim video without quality loss",
+   "ru": "Обрезка видео без потери качества"
+  },
+  {
+   "src": "/office/shots/video-editor/ru-1.webp",
+   "lang": "ru",
+   "device": "phone",
+   "w": 900,
+   "h": 1955,
+   "en": "Trim video without quality loss",
+   "ru": "Обрезка видео без потери качества"
+  },
+  {
+   "src": "/office/shots/video-editor/en-2.webp",
+   "lang": "en",
+   "device": "phone",
+   "w": 900,
+   "h": 1955,
+   "en": "Ready for Reels and Shorts",
+   "ru": "Готово для Reels и Shorts"
+  },
+  {
+   "src": "/office/shots/video-editor/ru-2.webp",
+   "lang": "ru",
+   "device": "phone",
+   "w": 900,
+   "h": 1955,
+   "en": "Ready for Reels and Shorts",
+   "ru": "Готово для Reels и Shorts"
+  },
+  {
+   "src": "/office/shots/video-editor/en-3.webp",
+   "lang": "en",
+   "device": "phone",
+   "w": 900,
+   "h": 1955,
+   "en": "Filters and color",
+   "ru": "Фильтры и цвет"
+  },
+  {
+   "src": "/office/shots/video-editor/ru-3.webp",
+   "lang": "ru",
+   "device": "phone",
+   "w": 900,
+   "h": 1955,
+   "en": "Filters and color",
+   "ru": "Фильтры и цвет"
+  },
+  {
+   "src": "/office/shots/video-editor/en-4.webp",
+   "lang": "en",
+   "device": "phone",
+   "w": 900,
+   "h": 1955,
+   "en": "Join clips into one",
+   "ru": "Склейка роликов в один"
+  },
+  {
+   "src": "/office/shots/video-editor/ru-4.webp",
+   "lang": "ru",
+   "device": "phone",
+   "w": 900,
+   "h": 1955,
+   "en": "Join clips into one",
+   "ru": "Склейка роликов в один"
+  },
+  {
+   "src": "/office/shots/video-editor/en-5.webp",
+   "lang": "en",
+   "device": "phone",
+   "w": 900,
+   "h": 1955,
+   "en": "Add music",
+   "ru": "Добавьте музыку"
+  },
+  {
+   "src": "/office/shots/video-editor/ru-5.webp",
+   "lang": "ru",
+   "device": "phone",
+   "w": 900,
+   "h": 1955,
+   "en": "Add music",
+   "ru": "Добавьте музыку"
+  }
+ ]
+}

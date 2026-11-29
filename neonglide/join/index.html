@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head><meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Neon Glide — join the race</title>
+<link rel="icon" href="/neonglide/icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main>
+  <a class="brand" href="/neonglide/"><img src="/neonglide/icon.png" alt="">Neon Glide</a>
+  <h1>You are invited to race in Neon Glide</h1>
+  <p>Open the game, tap “Online” → “With friends” → “Join” and enter this room code:</p>
+  <p style="font-size:2.4em;font-weight:800;letter-spacing:.15em" id="code">—</p>
+  <p class="muted">Вас позвали на гонку в Neon Glide: откройте игру, «Онлайн» → «С друзьями» → «Войти» и введите код комнаты.</p>
+  <p><a href="/neonglide/">About the game</a> · <a href="/neonglide/support/">Support</a> · <a href="/neonglide/privacy/">Privacy Policy</a></p>
+  <footer>Made by Sudarev · <a href="https://sudarev.app">sudarev.app</a></footer>
+</main>
+<script>
+(function () {
+  var code = (new URLSearchParams(location.search).get('room') || '').toUpperCase();
+  if (/^[A-Z0-9]{3,12}$/.test(code)) document.getElementById('code').textContent = code;
+})();
+</script>
+<main hidden>
+</main>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"e3fbd587cf2b4a2ead8cbba831b381c9","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
