@@ -1,0 +1,4 @@
+# SHA-256 файлов для скачивания с sudarev.app — сверить: shasum -a 256 <файл>
+f8d8fbad88ce6895f612dfe9114f33f9d28014fe57519202239fe2d9fb75f779  https://dl.sudarev.app/keepwick/Keepwick-0.5.0.dmg
+5ed74b85fea6edc88855569ec3eefb6190205ee0f65159835285879e4ab3ea77  https://sudarev.app/beamwick/Beamwick-1.1.0.dmg
+d5fd27773d4610660fd563e1875be5a3f4c767b743b45a5ce88bc0f0a29a7de0  https://sudarev.app/filewick/Filewick-5.0.0.dmg
