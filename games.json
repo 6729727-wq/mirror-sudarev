@@ -1,0 +1,3365 @@
+{
+ "version": 1,
+ "source": "https://sudarev.app/games/",
+ "hub": {
+  "en": "https://sudarev.app/games/",
+  "ru": "https://sudarev.app/games/ru/"
+ },
+ "test": "https://sudarev.app/test/",
+ "count": 85,
+ "games": [
+  {
+   "slug": "blastmaze",
+   "kind": "game",
+   "genre": "arcade",
+   "status": "play",
+   "name": {
+    "en": "Fusemaze",
+    "ru": "Fusemaze"
+   },
+   "tagline": {
+    "en": "A fast maze battle with fuse bombs: campaign, bosses, Wi‑Fi and online battles.",
+    "ru": "Быстрые бои в лабиринте с бомбами на фитиле: кампания, боссы, Wi‑Fi и онлайн."
+   },
+   "icon": "https://sudarev.app/apps/icons/blastmaze.png",
+   "page": {
+    "en": "https://sudarev.app/blastmaze/",
+    "ru": "https://sudarev.app/blastmaze/ru/"
+   },
+   "play": "https://sudarev.app/blastmaze/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#ff8c1c"
+  },
+  {
+   "slug": "quadrafall",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "play",
+   "name": {
+    "en": "Quadrafall",
+    "ru": "Quadrafall"
+   },
+   "tagline": {
+    "en": "Falling-block puzzle",
+    "ru": "Головоломка с падающими блоками"
+   },
+   "icon": "https://sudarev.app/apps/icons/quadrafall.png",
+   "page": {
+    "en": "https://sudarev.app/quadrafall/",
+    "ru": "https://sudarev.app/quadrafall/ru/"
+   },
+   "play": "https://sudarev.app/quadrafall/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "live",
+     "url": "https://play.google.com/store/apps/details?id=com.sudarev.quadrafall"
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#ffba1f"
+  },
+  {
+   "slug": "sudoku",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "play",
+   "name": {
+    "en": "Quiet Numbers",
+    "ru": "Тихие числа"
+   },
+   "tagline": {
+    "en": "Sudoku (7 levels), Sudoku School, photo sudoku, 15 Puzzle, Lights Out. No ads.",
+    "ru": "Судоку 7 уровней, школа, фото-судоку, пятнашки, огоньки, пары. Без рекламы."
+   },
+   "icon": "https://sudarev.app/apps/icons/sudoku.png",
+   "page": {
+    "en": "https://sudarev.app/sudoku/",
+    "ru": "https://sudarev.app/sudoku/ru/"
+   },
+   "play": "https://sudarev.app/sudoku/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#3D7BFF"
+  },
+  {
+   "slug": "mafia",
+   "kind": "game",
+   "genre": "party",
+   "status": "play",
+   "name": {
+    "en": "Town Sleeps",
+    "ru": "Город уснул"
+   },
+   "tagline": {
+    "en": "Mafia for 5–20 friends: the phones deal roles and run the night. No ads.",
+    "ru": "Мафия для 5–20 друзей: телефоны раздают роли и ведут ночь. Без рекламы."
+   },
+   "icon": "https://sudarev.app/apps/icons/mafia.png",
+   "page": {
+    "en": "https://sudarev.app/mafia/",
+    "ru": "https://sudarev.app/mafia/ru/"
+   },
+   "play": "https://sudarev.app/mafia/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#f0b04a"
+  },
+  {
+   "slug": "dragon",
+   "kind": "game",
+   "genre": "card",
+   "status": "play",
+   "name": {
+    "en": "Dragonwake",
+    "ru": "Пробуждение дракона"
+   },
+   "tagline": {
+    "en": "A fantasy card duel: bot with 4 levels, a 12-lair campaign, online play. No ads.",
+    "ru": "Карточная дуэль в мире фэнтези: бот 4 уровней, кампания, онлайн. Без рекламы."
+   },
+   "icon": "https://sudarev.app/apps/icons/dragon.png",
+   "page": {
+    "en": "https://sudarev.app/dragon/",
+    "ru": "https://sudarev.app/dragon/ru/"
+   },
+   "play": "https://sudarev.app/dragon/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#D99A3E"
+  },
+  {
+   "slug": "durak",
+   "kind": "game",
+   "genre": "card",
+   "status": "play",
+   "name": {
+    "en": "Durak: Trump Card",
+    "ru": "Козырный дурак"
+   },
+   "tagline": {
+    "en": "Throw-in, passing and 2v2 pairs. Neighbours with character, online play. No ads.",
+    "ru": "Подкидной, переводной и пары 2×2. Соседи с характером, игра онлайн. Без рекламы."
+   },
+   "icon": "https://sudarev.app/apps/icons/durak.png",
+   "page": {
+    "en": "https://sudarev.app/games/durak/",
+    "ru": "https://sudarev.app/games/durak/ru/"
+   },
+   "play": "https://sudarev.app/durak/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "live",
+     "url": "https://play.google.com/store/apps/details?id=com.sudarev.durak"
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#e09e4b"
+  },
+  {
+   "slug": "kosynka",
+   "kind": "game",
+   "genre": "card",
+   "status": "play",
+   "name": {
+    "en": "Klondike",
+    "ru": "Косынка"
+   },
+   "tagline": {
+    "en": "Classic Klondike solitaire: draw 1 or 3, daily deal.",
+    "ru": "Классическая «Косынка»: по 1 или 3 карты, раздача дня."
+   },
+   "icon": "https://sudarev.app/apps/icons/kosynka.png",
+   "page": {
+    "en": "https://sudarev.app/kosynka/",
+    "ru": "https://sudarev.app/kosynka/ru/"
+   },
+   "play": "https://sudarev.app/kosynka/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#f78c75"
+  },
+  {
+   "slug": "nardy",
+   "kind": "game",
+   "genre": "board",
+   "status": "play",
+   "name": {
+    "en": "Backgammon",
+    "ru": "Нарды"
+   },
+   "tagline": {
+    "en": "Long backgammon (nardy) vs. the computer: 3 bot levels, no ads, works offline.",
+    "ru": "Длинные нарды против компьютера: 3 уровня бота, без рекламы и без интернета."
+   },
+   "icon": "https://sudarev.app/apps/icons/nardy.png",
+   "page": {
+    "en": "https://sudarev.app/nardy/",
+    "ru": "https://sudarev.app/nardy/ru/"
+   },
+   "play": "https://sudarev.app/nardy/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "live",
+     "url": "https://play.google.com/store/apps/details?id=com.sudarev.nardy"
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#fddc81"
+  },
+  {
+   "slug": "pauk",
+   "kind": "game",
+   "genre": "card",
+   "status": "play",
+   "name": {
+    "en": "Spider",
+    "ru": "Паук"
+   },
+   "tagline": {
+    "en": "Spider solitaire with two decks: 1, 2 or 4 suits.",
+    "ru": "Пасьянс «Паук» на две колоды: 1, 2 или 4 масти."
+   },
+   "icon": "https://sudarev.app/apps/icons/pauk.png",
+   "page": {
+    "en": "https://sudarev.app/pauk/",
+    "ru": "https://sudarev.app/pauk/ru/"
+   },
+   "play": "https://sudarev.app/pauk/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#dfbe7b"
+  },
+  {
+   "slug": "freecell",
+   "kind": "game",
+   "genre": "card",
+   "status": "play",
+   "name": {
+    "en": "FreeCell",
+    "ru": "Свободная ячейка"
+   },
+   "tagline": {
+    "en": "FreeCell — the solitaire with every card in sight.",
+    "ru": "«Свободная ячейка» — пасьянс, где все карты видно."
+   },
+   "icon": "https://sudarev.app/apps/icons/freecell.png",
+   "page": {
+    "en": "https://sudarev.app/freecell/",
+    "ru": "https://sudarev.app/freecell/ru/"
+   },
+   "play": "https://sudarev.app/freecell/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#f6c162"
+  },
+  {
+   "slug": "kozel",
+   "kind": "game",
+   "genre": "card",
+   "status": "play",
+   "name": {
+    "en": "Goat",
+    "ru": "Козёл"
+   },
+   "tagline": {
+    "en": "Goat, the two-on-two trick game to 12 — with bots and friends.",
+    "ru": "«Козёл» пара на пару до 12 очков — с ботами трёх уровней и друзьями."
+   },
+   "icon": "https://sudarev.app/apps/icons/kozel.png",
+   "page": {
+    "en": "https://sudarev.app/kozel/",
+    "ru": "https://sudarev.app/kozel/ru/"
+   },
+   "play": "https://sudarev.app/kozel/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#ffd774"
+  },
+  {
+   "slug": "king",
+   "kind": "game",
+   "genre": "card",
+   "status": "play",
+   "name": {
+    "en": "King",
+    "ru": "Кинг"
+   },
+   "tagline": {
+    "en": "King: 11 deals, every player for themselves. Bots and friends.",
+    "ru": "«Кинг»: 11 сдач, каждый за себя. Боты трёх уровней и игра с друзьями."
+   },
+   "icon": "https://sudarev.app/apps/icons/king.png",
+   "page": {
+    "en": "https://sudarev.app/king/",
+    "ru": "https://sudarev.app/king/ru/"
+   },
+   "play": "https://sudarev.app/king/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "live",
+     "url": "https://play.google.com/store/apps/details?id=app.sudarev.king"
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#f37554"
+  },
+  {
+   "slug": "honeycomb",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "beta",
+   "name": {
+    "en": "Honeycomb Orders",
+    "ru": "Медовые соты"
+   },
+   "tagline": {
+    "en": "Sort honey stacks, fill jars and finish sweet orders. Calm hex puzzle.",
+    "ru": "Сортируйте медовые стопки, наполняйте банки и выполняйте сладкие заказы. Спокойная головоломка на шестиугольниках."
+   },
+   "icon": "https://sudarev.app/apps/icons/honeycomb.png",
+   "page": {
+    "en": "https://sudarev.app/honeycomb/",
+    "ru": "https://sudarev.app/honeycomb/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "android",
+     "state": "live",
+     "url": "https://play.google.com/store/apps/details?id=app.sudarev.honeycomb"
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#e8c478"
+  },
+  {
+   "slug": "bura",
+   "kind": "game",
+   "genre": "card",
+   "status": "play",
+   "name": {
+    "en": "Bura",
+    "ru": "Бура"
+   },
+   "tagline": {
+    "en": "Bura, one on one to 7 points — against a bot or a friend.",
+    "ru": "«Бура» один на один до 7 очков — против бота или с другом."
+   },
+   "icon": "https://sudarev.app/apps/icons/bura.png",
+   "page": {
+    "en": "https://sudarev.app/bura/",
+    "ru": "https://sudarev.app/bura/ru/"
+   },
+   "play": "https://sudarev.app/bura/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#fbe28c"
+  },
+  {
+   "slug": "devyatka",
+   "kind": "game",
+   "genre": "card",
+   "status": "play",
+   "name": {
+    "en": "Nines",
+    "ru": "Девятка"
+   },
+   "tagline": {
+    "en": "Nines: build rows from the nines — first one out wins.",
+    "ru": "«Девятка»: ряды от девяток, кто первый сбросит карты — выиграл."
+   },
+   "icon": "https://sudarev.app/apps/icons/devyatka.png",
+   "page": {
+    "en": "https://sudarev.app/devyatka/",
+    "ru": "https://sudarev.app/devyatka/ru/"
+   },
+   "play": "https://sudarev.app/devyatka/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#f5d673"
+  },
+  {
+   "slug": "stoodin",
+   "kind": "game",
+   "genre": "card",
+   "status": "play",
+   "name": {
+    "en": "101",
+    "ru": "101"
+   },
+   "tagline": {
+    "en": "101: whoever reaches 101 first loses. 2 to 6 players.",
+    "ru": "«101»: кто первым наберёт 101 — проиграл. От 2 до 6 игроков."
+   },
+   "icon": "https://sudarev.app/apps/icons/stoodin.png",
+   "page": {
+    "en": "https://sudarev.app/stoodin/",
+    "ru": "https://sudarev.app/stoodin/ru/"
+   },
+   "play": "https://sudarev.app/stoodin/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#ff951f"
+  },
+  {
+   "slug": "veryu",
+   "kind": "game",
+   "genre": "card",
+   "status": "play",
+   "name": {
+    "en": "Bluff",
+    "ru": "Верю — не верю"
+   },
+   "tagline": {
+    "en": "Bluff: the card bluffing game for 3 to 6 players.",
+    "ru": "«Верю — не верю»: карточный блеф на 3–6 игроков."
+   },
+   "icon": "https://sudarev.app/apps/icons/veryu.png",
+   "page": {
+    "en": "https://sudarev.app/veryu/",
+    "ru": "https://sudarev.app/veryu/ru/"
+   },
+   "play": "https://sudarev.app/veryu/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#efc57c"
+  },
+  {
+   "slug": "chervy",
+   "kind": "game",
+   "genre": "card",
+   "status": "play",
+   "name": {
+    "en": "Hearts",
+    "ru": "Червы"
+   },
+   "tagline": {
+    "en": "Hearts: avoid hearts and the queen of spades. Four players.",
+    "ru": "«Червы»: не берите червей и даму пик. Четыре игрока."
+   },
+   "icon": "https://sudarev.app/apps/icons/chervy.png",
+   "page": {
+    "en": "https://sudarev.app/chervy/",
+    "ru": "https://sudarev.app/chervy/ru/"
+   },
+   "play": "https://sudarev.app/chervy/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#f55c53"
+  },
+  {
+   "slug": "preferans",
+   "kind": "game",
+   "genre": "card",
+   "status": "play",
+   "name": {
+    "en": "Preference",
+    "ru": "Преферанс"
+   },
+   "tagline": {
+    "en": "Preference, Sochi rules, pool of 10: bots and friends.",
+    "ru": "Преферанс-сочинка, пуля до 10: боты трёх уровней и друзья."
+   },
+   "icon": "https://sudarev.app/apps/icons/preferans.png",
+   "page": {
+    "en": "https://sudarev.app/preferans/",
+    "ru": "https://sudarev.app/preferans/ru/"
+   },
+   "play": "https://sudarev.app/preferans/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#ffdf7d"
+  },
+  {
+   "slug": "tysyacha",
+   "kind": "game",
+   "genre": "card",
+   "status": "play",
+   "name": {
+    "en": "Thousand",
+    "ru": "Тысяча"
+   },
+   "tagline": {
+    "en": "Thousand for three, up to 1000: with bots and friends.",
+    "ru": "«Тысяча» на троих до 1000 очков: с ботами и друзьями."
+   },
+   "icon": "https://sudarev.app/apps/icons/tysyacha.png",
+   "page": {
+    "en": "https://sudarev.app/tysyacha/",
+    "ru": "https://sudarev.app/tysyacha/ru/"
+   },
+   "play": "https://sudarev.app/tysyacha/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "live",
+     "url": "https://play.google.com/store/apps/details?id=app.sudarev.tysyacha"
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#f7c676"
+  },
+  {
+   "slug": "rasklad",
+   "kind": "game",
+   "genre": "card",
+   "status": "play",
+   "name": {
+    "en": "Balagan",
+    "ru": "Балаган"
+   },
+   "tagline": {
+    "en": "Jester poker at a folk fair: build hands, hire Jesters, outwit the Fair Masters.",
+    "ru": "Покер шутов на ярмарке: собирайте комбинации, нанимайте Шутов, обыгрывайте Хозяев."
+   },
+   "icon": "https://sudarev.app/apps/icons/rasklad.png",
+   "page": {
+    "en": "https://sudarev.app/rasklad/",
+    "ru": "https://sudarev.app/rasklad/ru/"
+   },
+   "play": "https://sudarev.app/rasklad/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#fddb8f"
+  },
+  {
+   "slug": "shpil",
+   "kind": "game",
+   "genre": "card",
+   "status": "play",
+   "name": {
+    "en": "Yaga's Tower",
+    "ru": "Башня Яги"
+   },
+   "tagline": {
+    "en": "A card roguelike: climb 15 floors of Yaga's Tower to Baba Yaga.",
+    "ru": "Карточный рогалик: поднимитесь на 15 этажей башни Яги к Бабе-яге."
+   },
+   "icon": "https://sudarev.app/apps/icons/shpil.png",
+   "page": {
+    "en": "https://sudarev.app/shpil/",
+    "ru": "https://sudarev.app/shpil/ru/"
+   },
+   "play": "https://sudarev.app/shpil/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "live",
+     "url": "https://play.google.com/store/apps/details?id=com.sudarev.shpil"
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#d8ad3d"
+  },
+  {
+   "slug": "elemyth",
+   "kind": "game",
+   "genre": "card",
+   "status": "play",
+   "name": {
+    "en": "Elemyth",
+    "ru": "Elemyth"
+   },
+   "tagline": {
+    "en": "Elemyth — a card duel of five elements against a bot.",
+    "ru": "Elemyth — карточная дуэль пяти стихий против бота."
+   },
+   "icon": "https://sudarev.app/apps/icons/elemyth.png",
+   "page": {
+    "en": "https://sudarev.app/elemyth/",
+    "ru": "https://sudarev.app/elemyth/ru/"
+   },
+   "play": "https://sudarev.app/elemyth/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "live",
+     "url": "https://play.google.com/store/apps/details?id=com.sudarev.elemyth"
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#ed6a1c"
+  },
+  {
+   "slug": "thricetold",
+   "kind": "game",
+   "genre": "card",
+   "status": "play",
+   "name": {
+    "en": "Two of Three",
+    "ru": "Две из трёх"
+   },
+   "tagline": {
+    "en": "3-minute card duels from Russian folk tales: tell a tale at an outpost. No ads.",
+    "ru": "Карточные дуэли на 3 минуты по русским сказкам. Собери сказку. Без рекламы."
+   },
+   "icon": "https://sudarev.app/apps/icons/thricetold.png",
+   "page": {
+    "en": "https://sudarev.app/thricetold/",
+    "ru": "https://sudarev.app/thricetold/ru/"
+   },
+   "play": "https://sudarev.app/thricetold/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "live",
+     "url": "https://play.google.com/store/apps/details?id=com.sudarev.thricetold"
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#e16f27"
+  },
+  {
+   "slug": "kosti",
+   "kind": "game",
+   "genre": "dice",
+   "status": "play",
+   "name": {
+    "en": "Dice Poker",
+    "ru": "Покер на костях"
+   },
+   "tagline": {
+    "en": "Dice Poker: five dice, two rerolls, first to three rounds.",
+    "ru": "Покер на костях: пять кубиков, две перебросок, до трёх побед."
+   },
+   "icon": "https://sudarev.app/apps/icons/kosti.png",
+   "page": {
+    "en": "https://sudarev.app/kosti/",
+    "ru": "https://sudarev.app/kosti/ru/"
+   },
+   "play": "https://sudarev.app/kosti/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#aa7827"
+  },
+  {
+   "slug": "domino",
+   "kind": "game",
+   "genre": "board",
+   "status": "play",
+   "name": {
+    "en": "Dominoes",
+    "ru": "Домино"
+   },
+   "tagline": {
+    "en": "Draw dominoes against a bot with three levels.",
+    "ru": "Домино с базаром против бота трёх уровней."
+   },
+   "icon": "https://sudarev.app/apps/icons/domino.png",
+   "page": {
+    "en": "https://sudarev.app/domino/",
+    "ru": "https://sudarev.app/domino/ru/"
+   },
+   "play": "https://sudarev.app/domino/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#eece9c"
+  },
+  {
+   "slug": "morskoy",
+   "kind": "game",
+   "genre": "board",
+   "status": "play",
+   "name": {
+    "en": "Blind Fleet",
+    "ru": "Слепой флот"
+   },
+   "tagline": {
+    "en": "Fleet grid, 10×10, against a three-level bot.",
+    "ru": "Слепой флот: морской бой 10×10 против бота трёх уровней."
+   },
+   "icon": "https://sudarev.app/apps/icons/morskoy.png",
+   "page": {
+    "en": "https://sudarev.app/morskoy/",
+    "ru": "https://sudarev.app/morskoy/ru/"
+   },
+   "play": "https://sudarev.app/morskoy/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "live",
+     "url": "https://play.google.com/store/apps/details?id=com.sudarev.morskoy"
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#fdca67"
+  },
+  {
+   "slug": "shashki",
+   "kind": "game",
+   "genre": "board",
+   "status": "play",
+   "name": {
+    "en": "Checkers",
+    "ru": "Шашки"
+   },
+   "tagline": {
+    "en": "Russian draughts against a bot with three levels.",
+    "ru": "Русские шашки против бота трёх уровней."
+   },
+   "icon": "https://sudarev.app/apps/icons/shashki.png",
+   "page": {
+    "en": "https://sudarev.app/shashki/",
+    "ru": "https://sudarev.app/shashki/ru/"
+   },
+   "play": "https://sudarev.app/shashki/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "live",
+     "url": "https://play.google.com/store/apps/details?id=com.sudarev.shashki"
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#fcc787"
+  },
+  {
+   "slug": "blocks",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "soon",
+   "name": {
+    "en": "Clear Rows",
+    "ru": "Собери ряд"
+   },
+   "tagline": {
+    "en": "An 8×8 puzzle: place pieces and clear lines.",
+    "ru": "Головоломка 8×8: расставляйте фигуры и собирайте линии."
+   },
+   "icon": "https://sudarev.app/apps/icons/blocks.png",
+   "page": {
+    "en": "https://sudarev.app/blocks/",
+    "ru": "https://sudarev.app/blocks/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#ffdf55"
+  },
+  {
+   "slug": "snake",
+   "kind": "game",
+   "genre": "arcade",
+   "status": "play",
+   "name": {
+    "en": "Dragon Snake",
+    "ru": "Змей"
+   },
+   "tagline": {
+    "en": "Snake as a dragon: four elements, three-headed Gorynych, six modes and a duel. Free, no ads.",
+    "ru": "«Змей» про драконов: четыре стихии, трёхглавый Горыныч, шесть режимов и дуэль. Бесплатно, без рекламы."
+   },
+   "icon": "https://sudarev.app/apps/icons/snake.png",
+   "page": {
+    "en": "https://sudarev.app/snake/",
+    "ru": "https://sudarev.app/snake/ru/"
+   },
+   "play": "https://sudarev.app/snake/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#E8B54A"
+  },
+  {
+   "slug": "rowzy",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "soon",
+   "name": {
+    "en": "Rowzy",
+    "ru": "Rowzy"
+   },
+   "tagline": {
+    "en": "Block puzzle with 300 goal levels, four modes and online duels on identical pieces. No ads.",
+    "ru": "Блок-пазл: 300 уровней с целями, четыре режима и онлайн-дуэли на одинаковых фигурах. Без рекламы."
+   },
+   "icon": "https://sudarev.app/apps/icons/rowzy.png",
+   "page": {
+    "en": "https://sudarev.app/rowzy/",
+    "ru": "https://sudarev.app/rowzy/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#9B7BFF"
+  },
+  {
+   "slug": "shakhmaty",
+   "kind": "game",
+   "genre": "board",
+   "status": "play",
+   "name": {
+    "en": "Fair Chess",
+    "ru": "Шахматы с форой"
+   },
+   "tagline": {
+    "en": "Handicap, 960 and a bot with 10 levels",
+    "ru": "Фора, 960 и бот 10 уровней"
+   },
+   "icon": "https://sudarev.app/apps/icons/shakhmaty.png",
+   "page": {
+    "en": "https://sudarev.app/shakhmaty/",
+    "ru": "https://sudarev.app/shakhmaty/ru/"
+   },
+   "play": "https://sudarev.app/shakhmaty/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "live",
+     "url": "https://apps.apple.com/app/id6826546744"
+    },
+    {
+     "kind": "android",
+     "state": "live",
+     "url": "https://play.google.com/store/apps/details?id=app.sudarev.shakhmaty"
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#f3c162"
+  },
+  {
+   "slug": "cards",
+   "kind": "game",
+   "genre": "card",
+   "status": "play",
+   "name": {
+    "en": "Card Games",
+    "ru": "Карточные игры"
+   },
+   "tagline": {
+    "en": "12 card games: Preferans, Thousand, Hearts, King and solitaire. No ads.",
+    "ru": "12 карточных игр: преферанс, тысяча, кинг, бура, пасьянсы. Без рекламы."
+   },
+   "icon": "https://sudarev.app/apps/icons/cards.png",
+   "page": {
+    "en": "https://sudarev.app/cards/",
+    "ru": "https://sudarev.app/cards/ru/"
+   },
+   "play": "https://sudarev.app/cards/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#ffe190"
+  },
+  {
+   "slug": "board",
+   "kind": "game",
+   "genre": "board",
+   "status": "play",
+   "name": {
+    "en": "Board Games",
+    "ru": "Настольные игры"
+   },
+   "tagline": {
+    "en": "Checkers (14 variants), nardy, dominoes, battleship and dice poker. No ads.",
+    "ru": "Шашки 14 видов, нарды, домино, морской бой, покер на костях. Без рекламы."
+   },
+   "icon": "https://sudarev.app/apps/icons/board.png",
+   "page": {
+    "en": "https://sudarev.app/board/",
+    "ru": "https://sudarev.app/board/ru/"
+   },
+   "play": "https://sudarev.app/board/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#e9c58a"
+  },
+  {
+   "slug": "skazka",
+   "kind": "game",
+   "genre": "action",
+   "status": "soon",
+   "name": {
+    "en": "Legends Strike",
+    "ru": "Сказки и легенды"
+   },
+   "tagline": {
+    "en": "Heroes of fairy tales and myths on a living arena: 3v3 Gems, Last Legend, bosses and online duels. No ads.",
+    "ru": "Герои сказок и мифов на живой арене: «Самоцветы» 3 на 3, «Битва у Лукоморья», боссы и онлайн-дуэли. Без рекламы."
+   },
+   "icon": "https://sudarev.app/apps/icons/skazka.png",
+   "page": {
+    "en": "https://sudarev.app/skazka/",
+    "ru": "https://sudarev.app/skazka/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#e2b04a"
+  },
+  {
+   "slug": "smoke",
+   "kind": "game",
+   "genre": "board",
+   "status": "play",
+   "name": {
+    "en": "Age of Steel: Rails & Canals",
+    "ru": "Эпоха стали: каналы и рельсы"
+   },
+   "tagline": {
+    "en": "Build factories, canals and railways. Strategy for 2–4 players, no ads.",
+    "ru": "Заводы, каналы и железные дороги: стратегия для 2–4 игроков. Без рекламы."
+   },
+   "icon": "https://sudarev.app/apps/icons/smoke.png",
+   "page": {
+    "en": "https://sudarev.app/games/smoke/",
+    "ru": "https://sudarev.app/games/smoke/ru/"
+   },
+   "play": "https://sudarev.app/smoke/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "live",
+     "url": "https://apps.apple.com/app/id6826754241"
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#f6a335"
+  },
+  {
+   "slug": "senshi",
+   "kind": "game",
+   "genre": "action",
+   "status": "soon",
+   "name": {
+    "en": "Bladecourt",
+    "ru": "Двор клинков"
+   },
+   "tagline": {
+    "en": "3D blade duels between heroines.",
+    "ru": "3D-дуэли героинь на клинках."
+   },
+   "icon": "https://sudarev.app/apps/icons/senshi.png",
+   "page": {
+    "en": "https://sudarev.app/senshi/",
+    "ru": "https://sudarev.app/senshi/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#fa4e5b"
+  },
+  {
+   "slug": "tomoshibi",
+   "kind": "game",
+   "genre": "action",
+   "status": "beta",
+   "name": {
+    "en": "Lanternblade",
+    "ru": "Клинок фонаря"
+   },
+   "tagline": {
+    "en": "2D anime duels: campaign, upgrades and online.",
+    "ru": "2D аниме-дуэли: кампания, прокачка и онлайн."
+   },
+   "icon": "https://sudarev.app/apps/icons/tomoshibi.png",
+   "page": {
+    "en": "https://sudarev.app/tomoshibi/",
+    "ru": "https://sudarev.app/tomoshibi/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "live",
+     "url": "https://play.google.com/store/apps/details?id=com.sudarev.tomoshibi"
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#ca6b38"
+  },
+  {
+   "slug": "zaraza",
+   "kind": "game",
+   "genre": "strategy",
+   "status": "soon",
+   "name": {
+    "en": "Contagia",
+    "ru": "Зараза"
+   },
+   "tagline": {
+    "en": "Outbreak strategy: infect a fictional world before the vaccine, or save it.",
+    "ru": "Стратегия об эпидемии: зарази вымышленный мир раньше вакцины или спаси его."
+   },
+   "icon": "https://sudarev.app/apps/icons/zaraza.png",
+   "page": {
+    "en": "https://sudarev.app/zaraza/",
+    "ru": "https://sudarev.app/zaraza/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#1FD1A8"
+  },
+  {
+   "slug": "snayper",
+   "kind": "game",
+   "genre": "action",
+   "status": "soon",
+   "name": {
+    "en": "Stick Sniper",
+    "ru": "Стикмен Снайпер"
+   },
+   "tagline": {
+    "en": "Long-range stickman duels: bullet ballistics, scope and breathing.",
+    "ru": "Дальние дуэли стикменов: баллистика пули, оптика и дыхание."
+   },
+   "icon": "https://sudarev.app/apps/icons/snayper.png",
+   "page": {
+    "en": "https://sudarev.app/snayper/",
+    "ru": "https://sudarev.app/snayper/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#1e899e"
+  },
+  {
+   "slug": "mechnik",
+   "kind": "game",
+   "genre": "action",
+   "status": "soon",
+   "name": {
+    "en": "Stickstorm: Blade",
+    "ru": "Буря стикменов: Мечник"
+   },
+   "tagline": {
+    "en": "Close-quarters stickman sword fights: read the swing, parry, switch stance.",
+    "ru": "Бой стикменов вплотную на клинках: читай замах, парируй, меняй стойку."
+   },
+   "icon": "https://sudarev.app/apps/icons/mechnik.png",
+   "page": {
+    "en": "https://sudarev.app/mechnik/",
+    "ru": "https://sudarev.app/mechnik/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#dda349"
+  },
+  {
+   "slug": "tankist",
+   "kind": "game",
+   "genre": "action",
+   "status": "soon",
+   "name": {
+    "en": "Stickstorm: Tanker",
+    "ru": "Буря стикменов: Танкист"
+   },
+   "tagline": {
+    "en": "Tank duels: pull back, watch the arc, fire — cover flies apart.",
+    "ru": "Дуэль танков: тяни, смотри дугу, стреляй — укрытия разлетаются."
+   },
+   "icon": "https://sudarev.app/apps/icons/tankist.png",
+   "page": {
+    "en": "https://sudarev.app/tankist/",
+    "ru": "https://sudarev.app/tankist/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#e5c1af"
+  },
+  {
+   "slug": "mag",
+   "kind": "game",
+   "genre": "action",
+   "status": "play",
+   "name": {
+    "en": "Wardcaster: Mana Duels",
+    "ru": "Wardcaster: дуэли магов"
+   },
+   "tagline": {
+    "en": "Wizard duels: raise a mana dome, fire six elemental staffs, beat the bosses",
+    "ru": "Дуэли магов: купол из маны, шесть посохов стихий, битвы с боссами"
+   },
+   "icon": "https://sudarev.app/apps/icons/mag.png",
+   "page": {
+    "en": "https://sudarev.app/mag/",
+    "ru": "https://sudarev.app/mag/ru/"
+   },
+   "play": "https://sudarev.app/mag/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#ff8f1a"
+  },
+  {
+   "slug": "winterkitchen",
+   "kind": "game",
+   "genre": "arcade",
+   "status": "soon",
+   "name": {
+    "en": "Winter Kitchen",
+    "ru": "Зимняя кухня"
+   },
+   "tagline": {
+    "en": "Cafe time manager: cook “food + drink” orders and serve before guests lose patience.",
+    "ru": "Кафе на время: готовь «еду + напиток» и подавай, пока гости не заскучали."
+   },
+   "icon": "https://sudarev.app/apps/icons/winterkitchen.png",
+   "page": {
+    "en": "https://sudarev.app/winterkitchen/",
+    "ru": "https://sudarev.app/winterkitchen/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#ea5728"
+  },
+  {
+   "slug": "ice-trace",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "soon",
+   "name": {
+    "en": "Ice Trace: Skate Puzzle",
+    "ru": "Ice Trace: Ледяной узор"
+   },
+   "tagline": {
+    "en": "Glide across the ice and paint the whole rink in one pattern. 300 levels, no ads.",
+    "ru": "Скользи по льду и закрась весь каток одним узором. 300 уровней, без рекламы."
+   },
+   "icon": "https://sudarev.app/apps/icons/ice-trace.png",
+   "page": {
+    "en": "https://sudarev.app/ice-trace/",
+    "ru": "https://sudarev.app/ice-trace/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#9fd4ff"
+  },
+  {
+   "slug": "kite-knots",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "soon",
+   "name": {
+    "en": "Kite Knots",
+    "ru": "Небесные змеи"
+   },
+   "tagline": {
+    "en": "Tap a kite and it flies. Find the right order and untangle the sky.",
+    "ru": "Нажмите на змея, и он улетит. Найдите порядок и распутайте небо."
+   },
+   "icon": "https://sudarev.app/apps/icons/kite-knots.png",
+   "page": {
+    "en": "https://sudarev.app/kite-knots/",
+    "ru": "https://sudarev.app/kite-knots/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#ed675f"
+  },
+  {
+   "slug": "island-saga",
+   "kind": "game",
+   "genre": "rpg",
+   "status": "soon",
+   "name": {
+    "en": "Island Saga: Pocket RPG",
+    "ru": "Island Saga: Карманная RPG"
+   },
+   "tagline": {
+    "en": "Turn-based squad RPG across six voiced isles, with co-op raids and no ads.",
+    "ru": "Пошаговая RPG отряда: шесть островов, озвученная история, рейды вдвоём."
+   },
+   "icon": "https://sudarev.app/apps/icons/island-saga.png",
+   "page": {
+    "en": "https://sudarev.app/island-saga/",
+    "ru": "https://sudarev.app/island-saga/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#fed672"
+  },
+  {
+   "slug": "osada",
+   "kind": "game",
+   "genre": "action",
+   "status": "soon",
+   "name": {
+    "en": "Archer: Siege",
+    "ru": "Лучник: Осада"
+   },
+   "tagline": {
+    "en": "Hold the castle wall: aim, draw the bow and stop the siege wave after wave.",
+    "ru": "Держите стену замка: целься, натягивай лук и отбивай осаду волна за волной."
+   },
+   "icon": "https://sudarev.app/apps/icons/osada.png",
+   "page": {
+    "en": "https://sudarev.app/osada/",
+    "ru": "https://sudarev.app/osada/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#fd903f"
+  },
+  {
+   "slug": "bubblelantern",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "play",
+   "name": {
+    "en": "Bubble Lantern",
+    "ru": "Шарики-фонарики"
+   },
+   "tagline": {
+    "en": "Launch glowing lanterns over a night river: match colours, light up the sky.",
+    "ru": "Запускай светящиеся фонарики над ночной рекой: собирай цвета, зажигай небо."
+   },
+   "icon": "https://sudarev.app/apps/icons/bubblelantern.png",
+   "page": {
+    "en": "https://sudarev.app/bubblelantern/",
+    "ru": "https://sudarev.app/bubblelantern/ru/"
+   },
+   "play": "https://sudarev-bubblelantern.6729727.workers.dev/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [],
+   "accent": "#e8c478"
+  },
+  {
+   "slug": "tilebazaar",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "play",
+   "name": {
+    "en": "Tile Bazaar",
+    "ru": "Плиточный базар"
+   },
+   "tagline": {
+    "en": "Match three tiles at Asian night markets and serve every customer in time.",
+    "ru": "Собирай тройки плиток на азиатских рынках и успевай обслужить каждого покупателя."
+   },
+   "icon": "https://sudarev.app/apps/icons/tilebazaar.png",
+   "page": {
+    "en": "https://sudarev.app/tilebazaar/",
+    "ru": "https://sudarev.app/tilebazaar/ru/"
+   },
+   "play": "https://tilebazaar.6729727.workers.dev/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [],
+   "accent": "#e8c478"
+  },
+  {
+   "slug": "slyword",
+   "kind": "game",
+   "genre": "party",
+   "status": "soon",
+   "name": {
+    "en": "Slyword",
+    "ru": "Slyword"
+   },
+   "tagline": {
+    "en": "A word party game: one secret word, one imposter. Talk, bluff and find them.",
+    "ru": "Игра в слова для компании: одно тайное слово и один самозванец. Говорите, блефуйте, ищите."
+   },
+   "icon": "https://sudarev.app/apps/icons/slyword.png",
+   "page": {
+    "en": "https://sudarev.app/slyword/",
+    "ru": "https://sudarev.app/slyword/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#e8c478"
+  },
+  {
+   "slug": "wyrmheart",
+   "kind": "game",
+   "genre": "card",
+   "status": "play",
+   "name": {
+    "en": "Wyrmheart",
+    "ru": "Сердце дракона"
+   },
+   "tagline": {
+    "en": "A fantasy card duel: bot with 4 levels, a 12-lair campaign, online play. No ads.",
+    "ru": "Карточная дуэль в мире фэнтези: бот 4 уровней, кампания, онлайн. Без рекламы."
+   },
+   "icon": "https://sudarev.app/apps/icons/dragon.png",
+   "page": {
+    "en": "https://sudarev.app/wyrmheart/",
+    "ru": "https://sudarev.app/wyrmheart/ru/"
+   },
+   "play": "https://sudarev.app/wyrmheart/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#e8c478"
+  },
+  {
+   "slug": "cannonball2048",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "beta",
+   "name": {
+    "en": "Cannonball 2048",
+    "ru": "Пушка 2048"
+   },
+   "tagline": {
+    "en": "Fire number cubes into five columns, chain merges to 2048 and break armored bosses.",
+    "ru": "Стреляйте кубиками с числами в пять столбцов, сливайте цепочки до 2048 и пробивайте броню боссов."
+   },
+   "icon": "https://sudarev.app/apps/icons/cannonball2048.png",
+   "page": {
+    "en": "https://sudarev.app/cannonball2048/",
+    "ru": "https://sudarev.app/cannonball2048/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "live",
+     "url": "https://apps.apple.com/app/id6838316523"
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#e8c478"
+  },
+  {
+   "slug": "poker-chips",
+   "kind": "game",
+   "genre": "card",
+   "status": "soon",
+   "name": {
+    "en": "Poker Chips: Hold'em & Omaha",
+    "ru": "Покер на фишки: холдем, омаха"
+   },
+   "tagline": {
+    "en": "Hold'em, Omaha and Short Deck with bots and friends. Virtual chips, no cash.",
+    "ru": "Холдем, омаха и шорт-дек с ботами и друзьями. Виртуальные фишки, без денег."
+   },
+   "icon": "https://sudarev.app/apps/icons/poker-chips.png",
+   "page": {
+    "en": "https://sudarev.app/poker-chips/",
+    "ru": "https://sudarev.app/poker-chips/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#e8c478"
+  },
+  {
+   "slug": "imposter",
+   "kind": "game",
+   "genre": "party",
+   "status": "play",
+   "name": {
+    "en": "Wordmole",
+    "ru": "Словокрот"
+   },
+   "tagline": {
+    "en": "A party game that doubles as a language lesson: every secret word comes in English and Russian with its own picture. Find the one player who only got the theme.",
+    "ru": "Игра для компании и урок английского сразу: каждое тайное слово — на русском и английском, со своей картинкой. Найдите того, кому досталась только тема."
+   },
+   "icon": "https://sudarev.app/apps/icons/imposter.png",
+   "page": {
+    "en": "https://sudarev.app/games/imposter/",
+    "ru": "https://sudarev.app/games/imposter/ru/"
+   },
+   "play": "https://sudarev.app/imposter/play/",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#ff4260"
+  },
+  {
+   "slug": "angkoty",
+   "kind": "game",
+   "genre": "arcade",
+   "status": "soon",
+   "name": {
+    "en": "Angkoty",
+    "ru": "Angkoty"
+   },
+   "tagline": {
+    "en": "Beat the Jakarta jam.",
+    "ru": "Обгони пробки Джакарты."
+   },
+   "icon": "https://sudarev.app/b20/angkoty-icon.png",
+   "page": {
+    "en": "https://sudarev.app/angkoty/",
+    "ru": "https://sudarev.app/angkoty/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#d89e64"
+  },
+  {
+   "slug": "batikly",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "soon",
+   "name": {
+    "en": "Batikly",
+    "ru": "Batikly"
+   },
+   "tagline": {
+    "en": "Match the pattern.",
+    "ru": "Собери узор."
+   },
+   "icon": "https://sudarev.app/b20/batikly-icon.png",
+   "page": {
+    "en": "https://sudarev.app/batikly/",
+    "ru": "https://sudarev.app/batikly/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#d89b64"
+  },
+  {
+   "slug": "coralblox",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "soon",
+   "name": {
+    "en": "Coralblox",
+    "ru": "Coralblox"
+   },
+   "tagline": {
+    "en": "Build the reef.",
+    "ru": "Построй риф."
+   },
+   "icon": "https://sudarev.app/b20/coralblox-icon.png",
+   "page": {
+    "en": "https://sudarev.app/coralblox/",
+    "ru": "https://sudarev.app/coralblox/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#49aed1"
+  },
+  {
+   "slug": "ferrysky",
+   "kind": "game",
+   "genre": "arcade",
+   "status": "soon",
+   "name": {
+    "en": "Ferrysky",
+    "ru": "Ferrysky"
+   },
+   "tagline": {
+    "en": "Sail among the clouds.",
+    "ru": "Плыви среди облаков."
+   },
+   "icon": "https://sudarev.app/b20/ferrysky-icon.png",
+   "page": {
+    "en": "https://sudarev.app/ferrysky/",
+    "ru": "https://sudarev.app/ferrysky/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#d89c64"
+  },
+  {
+   "slug": "elixshelf",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "soon",
+   "name": {
+    "en": "Elixshelf",
+    "ru": "Elixshelf"
+   },
+   "tagline": {
+    "en": "Sort. Brew. Shelve.",
+    "ru": "Разложи. Свари. Поставь на полку."
+   },
+   "icon": "https://sudarev.app/b20/elixshelf-icon.png",
+   "page": {
+    "en": "https://sudarev.app/elixshelf/",
+    "ru": "https://sudarev.app/elixshelf/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#ce603b"
+  },
+  {
+   "slug": "dachaly",
+   "kind": "game",
+   "genre": "strategy",
+   "status": "soon",
+   "name": {
+    "en": "Dachaly",
+    "ru": "Dachaly"
+   },
+   "tagline": {
+    "en": "Grow your dacha.",
+    "ru": "Вырасти свою дачу."
+   },
+   "icon": "https://sudarev.app/b20/dachaly-icon.png",
+   "page": {
+    "en": "https://sudarev.app/dachaly/",
+    "ru": "https://sudarev.app/dachaly/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#d2914a"
+  },
+  {
+   "slug": "grillane",
+   "kind": "game",
+   "genre": "arcade",
+   "status": "soon",
+   "name": {
+    "en": "Grillane",
+    "ru": "Grillane"
+   },
+   "tagline": {
+    "en": "Grill. Serve. Repeat.",
+    "ru": "Жарь. Подавай. Повтори."
+   },
+   "icon": "https://sudarev.app/b20/grillane-icon.png",
+   "page": {
+    "en": "https://sudarev.app/grillane/",
+    "ru": "https://sudarev.app/grillane/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#cd6337"
+  },
+  {
+   "slug": "knotsky",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "soon",
+   "name": {
+    "en": "Knotsky",
+    "ru": "Knotsky"
+   },
+   "tagline": {
+    "en": "Untangle the sky.",
+    "ru": "Распутай небо."
+   },
+   "icon": "https://sudarev.app/b20/knotsky-icon.png",
+   "page": {
+    "en": "https://sudarev.app/knotsky/",
+    "ru": "https://sudarev.app/knotsky/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#50a8ec"
+  },
+  {
+   "slug": "inkswarm",
+   "kind": "game",
+   "genre": "action",
+   "status": "soon",
+   "name": {
+    "en": "Inkswarm",
+    "ru": "Inkswarm"
+   },
+   "tagline": {
+    "en": "Draw it. Swarm it.",
+    "ru": "Нарисуй. Выпусти орду."
+   },
+   "icon": "https://sudarev.app/b20/inkswarm-icon.png",
+   "page": {
+    "en": "https://sudarev.app/inkswarm/",
+    "ru": "https://sudarev.app/inkswarm/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#d8b264"
+  },
+  {
+   "slug": "lexisle",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "soon",
+   "name": {
+    "en": "Lexisle",
+    "ru": "Lexisle"
+   },
+   "tagline": {
+    "en": "Words, island by island.",
+    "ru": "Слова — остров за островом."
+   },
+   "icon": "https://sudarev.app/b20/lexisle-icon.png",
+   "page": {
+    "en": "https://sudarev.app/lexisle/",
+    "ru": "https://sudarev.app/lexisle/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#547ed4"
+  },
+  {
+   "slug": "cangkulan",
+   "kind": "game",
+   "genre": "card",
+   "status": "soon",
+   "name": {
+    "en": "Cangkulan",
+    "ru": "Чангкулан"
+   },
+   "tagline": {
+    "en": "Indonesian card game",
+    "ru": "Indonesian card game"
+   },
+   "icon": "https://sudarev.app/cangkulan/icon.png",
+   "page": {
+    "en": "https://sudarev.app/cangkulan/",
+    "ru": "https://sudarev.app/cangkulan/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#cf8c3d"
+  },
+  {
+   "slug": "draglane",
+   "kind": "game",
+   "genre": "action",
+   "status": "soon",
+   "name": {
+    "en": "Drag Lane",
+    "ru": "Драг-байк"
+   },
+   "tagline": {
+    "en": "Motorcycle drag racing, 201 m",
+    "ru": "Motorcycle drag racing, 201 m"
+   },
+   "icon": "https://sudarev.app/draglane/icon.png",
+   "page": {
+    "en": "https://sudarev.app/draglane/",
+    "ru": "https://sudarev.app/draglane/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#3483d5"
+  },
+  {
+   "slug": "dakonduel",
+   "kind": "game",
+   "genre": "board",
+   "status": "soon",
+   "name": {
+    "en": "Dakon Duel",
+    "ru": "Конгклак"
+   },
+   "tagline": {
+    "en": "Congklak shell game",
+    "ru": "Congklak shell game"
+   },
+   "icon": "https://sudarev.app/dakonduel/icon.png",
+   "page": {
+    "en": "https://sudarev.app/dakonduel/",
+    "ru": "https://sudarev.app/dakonduel/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#cc7933"
+  },
+  {
+   "slug": "gridbloom",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "soon",
+   "name": {
+    "en": "Grid Bloom",
+    "ru": "Блоки 8×8"
+   },
+   "tagline": {
+    "en": "Block Puzzle Garden",
+    "ru": "Головоломка с садом"
+   },
+   "icon": "https://sudarev.app/gridbloom/icon.png",
+   "page": {
+    "en": "https://sudarev.app/gridbloom/",
+    "ru": "https://sudarev.app/gridbloom/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#1FD1A8"
+  },
+  {
+   "slug": "flipfield",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "soon",
+   "name": {
+    "en": "Flip Field",
+    "ru": "Реверси"
+   },
+   "tagline": {
+    "en": "Reversi with five rivals",
+    "ru": "Reversi with five rivals"
+   },
+   "icon": "https://sudarev.app/flipfield/icon.png",
+   "page": {
+    "en": "https://sudarev.app/flipfield/",
+    "ru": "https://sudarev.app/flipfield/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#d58c2a"
+  },
+  {
+   "slug": "ricefarm",
+   "kind": "game",
+   "genre": "strategy",
+   "status": "soon",
+   "name": {
+    "en": "Rice Farm Days",
+    "ru": "Ферма на террасах"
+   },
+   "tagline": {
+    "en": "Calm farming on Bali rice terraces",
+    "ru": "Calm farming on Bali rice terraces"
+   },
+   "icon": "https://sudarev.app/ricefarm/icon.png",
+   "page": {
+    "en": "https://sudarev.app/ricefarm/",
+    "ru": "https://sudarev.app/ricefarm/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#cd8639"
+  },
+  {
+   "slug": "jadetiles",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "soon",
+   "name": {
+    "en": "Jade Tiles: Mahjong Islands",
+    "ru": "Jade Tiles: Маджонг-острова"
+   },
+   "tagline": {
+    "en": "Mahjong solitaire with jade tiles",
+    "ru": "Маджонг-пасьянс с нефритовыми плитками"
+   },
+   "icon": "https://sudarev.app/jadetiles/icon.png",
+   "page": {
+    "en": "https://sudarev.app/jadetiles/",
+    "ru": "https://sudarev.app/jadetiles/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#cda232"
+  },
+  {
+   "slug": "shuttlesmash",
+   "kind": "game",
+   "genre": "action",
+   "status": "soon",
+   "name": {
+    "en": "Shuttle Smash",
+    "ru": "Бадминтон 1×1"
+   },
+   "tagline": {
+    "en": "1v1 badminton, swipe to hit",
+    "ru": "1v1 badminton, swipe to hit"
+   },
+   "icon": "https://sudarev.app/shuttlesmash/icon.png",
+   "page": {
+    "en": "https://sudarev.app/shuttlesmash/",
+    "ru": "https://sudarev.app/shuttlesmash/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#1FD1A8"
+  },
+  {
+   "slug": "spiceisles",
+   "kind": "game",
+   "genre": "strategy",
+   "status": "soon",
+   "name": {
+    "en": "Spice Isles",
+    "ru": "Острова специй"
+   },
+   "tagline": {
+    "en": "Match-3 voyage",
+    "ru": "Match-3 voyage"
+   },
+   "icon": "https://sudarev.app/spiceisles/icon.png",
+   "page": {
+    "en": "https://sudarev.app/spiceisles/",
+    "ru": "https://sudarev.app/spiceisles/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#2bb2d4"
+  },
+  {
+   "slug": "sototycoon",
+   "kind": "game",
+   "genre": "strategy",
+   "status": "soon",
+   "name": {
+    "en": "Soto Tycoon: Soup Empire",
+    "ru": "Суповая империя"
+   },
+   "tagline": {
+    "en": "Idle soup tycoon",
+    "ru": "Idle soup tycoon"
+   },
+   "icon": "https://sudarev.app/sototycoon/icon.png",
+   "page": {
+    "en": "https://sudarev.app/sototycoon/",
+    "ru": "https://sudarev.app/sototycoon/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#fc0a03"
+  },
+  {
+   "slug": "starscrap",
+   "kind": "game",
+   "genre": "action",
+   "status": "soon",
+   "name": {
+    "en": "Star Scrap",
+    "ru": "Космический рогалик"
+   },
+   "tagline": {
+    "en": "3-minute space roguelike",
+    "ru": "3-minute space roguelike"
+   },
+   "icon": "https://sudarev.app/starscrap/icon.png",
+   "page": {
+    "en": "https://sudarev.app/starscrap/",
+    "ru": "https://sudarev.app/starscrap/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#cd6237"
+  },
+  {
+   "slug": "squadtiles",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "soon",
+   "name": {
+    "en": "Squad Tiles",
+    "ru": "Squad Tiles"
+   },
+   "tagline": {
+    "en": "Turn-based tactics",
+    "ru": "Пошаговая тактика"
+   },
+   "icon": "https://sudarev.app/squadtiles/icon.png",
+   "page": {
+    "en": "https://sudarev.app/squadtiles/",
+    "ru": "https://sudarev.app/squadtiles/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#cc8333"
+  },
+  {
+   "slug": "skipling",
+   "kind": "game",
+   "genre": "education",
+   "status": "soon",
+   "name": {
+    "en": "Skipling",
+    "ru": "Skipling"
+   },
+   "tagline": {
+    "en": "Learn Words by Skipping Stones",
+    "ru": "Учи слова, бросая камешки"
+   },
+   "icon": "https://sudarev.app/skipling/icon.png",
+   "page": {
+    "en": "https://sudarev.app/skipling/",
+    "ru": "https://sudarev.app/skipling/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#339fcc"
+  },
+  {
+   "slug": "hillhauler",
+   "kind": "game",
+   "genre": "racing",
+   "status": "soon",
+   "name": {
+    "en": "Hill Hauler",
+    "ru": "Hill Hauler"
+   },
+   "tagline": {
+    "en": "Off-road cargo truck",
+    "ru": "Грузовик по бездорожью"
+   },
+   "icon": "https://sudarev.app/hillhauler/icon.png",
+   "page": {
+    "en": "https://sudarev.app/hillhauler/",
+    "ru": "https://sudarev.app/hillhauler/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#cc8133"
+  },
+  {
+   "slug": "neonglide",
+   "kind": "game",
+   "genre": "racing",
+   "status": "soon",
+   "name": {
+    "en": "Neon Glide",
+    "ru": "Антигравитационная гонка"
+   },
+   "tagline": {
+    "en": "Anti-gravity racing",
+    "ru": "Антигравитационные гонки"
+   },
+   "icon": "https://sudarev.app/neonglide/icon.png",
+   "page": {
+    "en": "https://sudarev.app/neonglide/",
+    "ru": "https://sudarev.app/neonglide/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#dc3db6"
+  },
+  {
+   "slug": "typerace",
+   "kind": "game",
+   "genre": "education",
+   "status": "soon",
+   "name": {
+    "en": "Type Race Live",
+    "ru": "Type Race Live"
+   },
+   "tagline": {
+    "en": "Typing Duels",
+    "ru": "Дуэли на скорость печати"
+   },
+   "icon": "https://sudarev.app/typerace/icon.png",
+   "page": {
+    "en": "https://sudarev.app/typerace/",
+    "ru": "https://sudarev.app/typerace/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#5379e4"
+  },
+  {
+   "slug": "paintland",
+   "kind": "game",
+   "genre": "casual",
+   "status": "soon",
+   "name": {
+    "en": "Paint Land",
+    "ru": "Захват территории"
+   },
+   "tagline": {
+    "en": "Draw a loop, take the land",
+    "ru": "Обведи — и земля твоя"
+   },
+   "icon": "https://sudarev.app/paintland/icon.png",
+   "page": {
+    "en": "https://sudarev.app/paintland/",
+    "ru": "https://sudarev.app/paintland/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#1ae5d7"
+  },
+  {
+   "slug": "choicetales",
+   "kind": "game",
+   "genre": "adventure",
+   "status": "soon",
+   "name": {
+    "en": "Choice Tales",
+    "ru": "Истории с выбором"
+   },
+   "tagline": {
+    "en": "Short stories where you decide",
+    "ru": "Короткие истории, где решаете вы"
+   },
+   "icon": "https://sudarev.app/choicetales/icon.png",
+   "page": {
+    "en": "https://sudarev.app/choicetales/",
+    "ru": "https://sudarev.app/choicetales/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#d3904e"
+  },
+  {
+   "slug": "pixelnono",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "play",
+   "name": {
+    "en": "Pixel Nono",
+    "ru": "Pixel Nono"
+   },
+   "tagline": {
+    "en": "Logic puzzles that paint",
+    "ru": "Логика, которая рисует"
+   },
+   "icon": "https://sudarev.app/apps/icons/pixelnono.png",
+   "page": {
+    "en": "https://sudarev.app/pixelnono/",
+    "ru": "https://sudarev.app/pixelnono/ru/"
+   },
+   "play": "https://sudarev-pixelnono.6729727.workers.dev",
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#FF7A6B"
+  },
+  {
+   "slug": "marblepath",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "soon",
+   "name": {
+    "en": "Marble Path",
+    "ru": "Доведи шарик"
+   },
+   "tagline": {
+    "en": "Build the way, let it roll",
+    "ru": "Построй путь — отпусти шарик"
+   },
+   "icon": "https://sudarev.app/apps/icons/marblepath.png",
+   "page": {
+    "en": "https://sudarev.app/marblepath/",
+    "ru": "https://sudarev.app/marblepath/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#E8A55A"
+  }
+ ]
+}
