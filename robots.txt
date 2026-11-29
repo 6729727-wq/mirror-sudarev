@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+Sitemap: https://sudarev.app/sitemap.xml
+Sitemap: https://sudarev.app/forum-sitemap.xml
