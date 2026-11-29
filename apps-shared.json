@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "rev": 1,
+  "enabled": true,
+  "settings": {
+    "lang": "auto",
+    "theme": "system",
+    "sound": true,
+    "music": true,
+    "vibration": true,
+    "crashReports": true,
+    "stats": true,
+    "pushAsk": true,
+    "quietFrom": 22,
+    "quietTo": 9,
+    "updateCheck": true,
+    "batterySaver": "auto",
+    "signature": true,
+    "siteUrl": "https://sudarev.app",
+    "supportUrl": "https://sudarev.app/support",
+    "privacyUrl": "https://sudarev.app/privacy"
+  }
+}

@@ -1,0 +1,89 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.zero.lair",
+      "sha256_cert_fingerprints": [
+        "86:81:A7:1C:A9:6A:98:EE:E8:08:95:3C:DB:3B:47:EB:44:2E:D4:CA:3F:08:EB:A8:B9:50:FB:44:38:FF:E6:5A"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.sudarev.lair",
+      "sha256_cert_fingerprints": [
+        "D3:13:91:F4:E4:7C:F9:92:F4:1B:B6:57:D4:85:B8:54:85:95:4E:F8:59:7A:9E:7B:EE:C7:12:1E:1F:A8:9C:53"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.sudarev",
+      "sha256_cert_fingerprints": [
+        "DF:16:AE:10:65:AF:B6:E7:7F:9D:AA:04:E9:72:0F:03:4A:8D:58:F1:4E:10:55:7D:4F:66:FB:31:08:06:3F:8E",
+        "B8:93:5E:6F:78:28:4E:A1:C3:2F:D0:9D:81:4B:F6:1F:6E:6E:A1:4C:7A:36:F6:E2:54:C7:E2:D4:F8:ED:64:04"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.sudarev.lair",
+      "sha256_cert_fingerprints": [
+        "D3:13:91:F4:E4:7C:F9:92:F4:1B:B6:57:D4:85:B8:54:85:95:4E:F8:59:7A:9E:7B:EE:C7:12:1E:1F:A8:9C:53"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.sudarev.supperly",
+      "sha256_cert_fingerprints": [
+        "69:B8:9E:5A:56:42:2D:B5:EB:F3:78:71:76:5E:94:94:06:31:20:30:3B:1A:B4:35:AA:3E:C5:5B:07:C5:FD:B2"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.sudarev.shakhmaty",
+      "sha256_cert_fingerprints": [
+        "18:AA:D6:A4:5E:2D:7D:D7:8E:63:6F:D5:DF:49:F5:FF:03:C3:64:FA:C2:FA:6A:80:B6:3C:CD:39:71:88:07:79"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls",
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.sudarev.rowzy",
+      "sha256_cert_fingerprints": [
+        "44:14:3D:C4:F0:48:79:2C:B8:86:31:29:62:DB:C3:55:DC:60:88:D1:4C:48:87:AA:FC:EE:CB:DF:B7:4E:B8:4D"
+      ]
+    }
+  }
+]

@@ -1,0 +1,768 @@
+{
+ "worlds": [
+  {
+   "id": 1,
+   "name": "meadow"
+  },
+  {
+   "id": 2,
+   "name": "desert"
+  },
+  {
+   "id": 3,
+   "name": "frost"
+  }
+ ],
+ "levels": [
+  {
+   "id": "1-1",
+   "world": 1,
+   "index": 1,
+   "seed": 8919,
+   "blocks": 46,
+   "time": 180,
+   "enemies": {
+    "blob": 2
+   },
+   "powerups": {
+    "bomb": 2,
+    "fire": 2,
+    "speed": 1
+   }
+  },
+  {
+   "id": "1-2",
+   "world": 1,
+   "index": 2,
+   "seed": 16838,
+   "blocks": 47,
+   "time": 180,
+   "enemies": {
+    "blob": 3
+   },
+   "powerups": {
+    "bomb": 2,
+    "fire": 2,
+    "speed": 1
+   }
+  },
+  {
+   "id": "1-3",
+   "world": 1,
+   "index": 3,
+   "seed": 24757,
+   "blocks": 48,
+   "time": 180,
+   "enemies": {
+    "blob": 3
+   },
+   "powerups": {
+    "bomb": 2,
+    "fire": 2,
+    "speed": 1,
+    "kick": 1
+   }
+  },
+  {
+   "id": "1-4",
+   "world": 1,
+   "index": 4,
+   "seed": 32676,
+   "blocks": 49,
+   "time": 180,
+   "enemies": {
+    "blob": 4,
+    "dash": 1
+   },
+   "powerups": {
+    "bomb": 2,
+    "fire": 2,
+    "speed": 1,
+    "kick": 1,
+    "slow": 1
+   }
+  },
+  {
+   "id": "1-5",
+   "world": 1,
+   "index": 5,
+   "seed": 40595,
+   "blocks": 50,
+   "time": 180,
+   "enemies": {
+    "blob": 4,
+    "dash": 1,
+    "splitter": 1
+   },
+   "powerups": {
+    "bomb": 2,
+    "fire": 2,
+    "speed": 1,
+    "kick": 1,
+    "shield": 1
+   },
+   "layout": [
+    "###############",
+    "#P..xxxxxxx...#",
+    "#.#x#.#.#.#x#.#",
+    "#..x.......x..#",
+    "#x#x#x#x#x#x#x#",
+    "#.............#",
+    "#x#.#x#x#x#.#x#",
+    "#.............#",
+    "#x#x#x#x#x#x#x#",
+    "#..x.......x..#",
+    "#.#x#.#.#.#x#.#",
+    "#...xxxxxxx...#",
+    "###############"
+   ]
+  },
+  {
+   "id": "1-6",
+   "world": 1,
+   "index": 6,
+   "seed": 48514,
+   "blocks": 51,
+   "time": 180,
+   "enemies": {
+    "blob": 5,
+    "dash": 1,
+    "splitter": 1
+   },
+   "powerups": {
+    "bomb": 3,
+    "fire": 3,
+    "speed": 1,
+    "kick": 1,
+    "bombPass": 1
+   }
+  },
+  {
+   "id": "1-7",
+   "world": 1,
+   "index": 7,
+   "seed": 56433,
+   "blocks": 52,
+   "time": 180,
+   "enemies": {
+    "blob": 5,
+    "dash": 2,
+    "splitter": 1
+   },
+   "powerups": {
+    "bomb": 3,
+    "fire": 3,
+    "speed": 1,
+    "kick": 1,
+    "lineBomb": 1
+   }
+  },
+  {
+   "id": "1-8",
+   "world": 1,
+   "index": 8,
+   "seed": 64352,
+   "blocks": 53,
+   "time": 180,
+   "enemies": {
+    "blob": 6,
+    "dash": 2,
+    "hunter": 1,
+    "splitter": 2
+   },
+   "powerups": {
+    "bomb": 3,
+    "fire": 3,
+    "speed": 1,
+    "kick": 1,
+    "remote": 1
+   },
+   "layout": [
+    "###############",
+    "#P..x.....x...#",
+    "#.#.#.#x#.#.#.#",
+    "#.>>>>>>>>>>>.#",
+    "#x#.#.#.#.#.#x#",
+    "#...x.....x...#",
+    "#.#x#.#.#.#x#.#",
+    "#...x.....x...#",
+    "#x#.#.#.#.#.#x#",
+    "#.<<<<<<<<<<<.#",
+    "#.#.#.#x#.#.#.#",
+    "#...x.....x...#",
+    "###############"
+   ]
+  },
+  {
+   "id": "1-9",
+   "world": 1,
+   "index": 9,
+   "seed": 72271,
+   "blocks": 54,
+   "time": 180,
+   "enemies": {
+    "blob": 6,
+    "dash": 2,
+    "hunter": 1,
+    "splitter": 2
+   },
+   "powerups": {
+    "bomb": 3,
+    "fire": 3,
+    "speed": 1,
+    "kick": 1,
+    "slow": 1
+   }
+  },
+  {
+   "id": "1-10",
+   "world": 1,
+   "index": 10,
+   "seed": 80190,
+   "blocks": 55,
+   "time": 200,
+   "enemies": {
+    "boss": 1,
+    "hunter": 1,
+    "blob": 2
+   },
+   "powerups": {
+    "bomb": 3,
+    "fire": 3,
+    "speed": 1,
+    "kick": 1,
+    "shield": 1,
+    "remote": 1
+   }
+  },
+  {
+   "id": "2-1",
+   "world": 2,
+   "index": 1,
+   "seed": 88109,
+   "blocks": 56,
+   "time": 180,
+   "enemies": {
+    "blob": 2,
+    "dash": 1,
+    "hunter": 1,
+    "digger": 1
+   },
+   "powerups": {
+    "bomb": 2,
+    "fire": 2,
+    "speed": 1,
+    "kick": 1,
+    "wallPass": 1
+   }
+  },
+  {
+   "id": "2-2",
+   "world": 2,
+   "index": 2,
+   "seed": 96028,
+   "blocks": 57,
+   "time": 180,
+   "enemies": {
+    "blob": 2,
+    "dash": 1,
+    "hunter": 1,
+    "digger": 1
+   },
+   "powerups": {
+    "bomb": 2,
+    "fire": 2,
+    "speed": 1,
+    "kick": 1,
+    "remote": 1
+   }
+  },
+  {
+   "id": "2-3",
+   "world": 2,
+   "index": 3,
+   "seed": 103947,
+   "blocks": 58,
+   "time": 180,
+   "enemies": {
+    "blob": 2,
+    "dash": 2,
+    "hunter": 2,
+    "bomber": 1
+   },
+   "powerups": {
+    "bomb": 2,
+    "fire": 2,
+    "speed": 1,
+    "kick": 1,
+    "lineBomb": 1
+   },
+   "layout": [
+    "###############",
+    "#P.x...1...x..#",
+    "#.#x#.#.#.#x#.#",
+    "#..x.x...x.x..#",
+    "#x#.#x#.#x#.#x#",
+    "#2..x.....x..3#",
+    "#.#.#x#.#x#.#.#",
+    "#3..x.....x..2#",
+    "#x#.#x#.#x#.#x#",
+    "#..x.x...x.x..#",
+    "#.#x#.#.#.#x#.#",
+    "#..x...1...x..#",
+    "###############"
+   ]
+  },
+  {
+   "id": "2-4",
+   "world": 2,
+   "index": 4,
+   "seed": 111866,
+   "blocks": 59,
+   "time": 180,
+   "enemies": {
+    "blob": 2,
+    "dash": 2,
+    "hunter": 2,
+    "digger": 1,
+    "bomber": 1
+   },
+   "powerups": {
+    "bomb": 2,
+    "fire": 2,
+    "speed": 1,
+    "kick": 1,
+    "bombPass": 1,
+    "pierce": 1
+   }
+  },
+  {
+   "id": "2-5",
+   "world": 2,
+   "index": 5,
+   "seed": 119785,
+   "blocks": 60,
+   "time": 180,
+   "enemies": {
+    "blob": 2,
+    "dash": 2,
+    "hunter": 2,
+    "splitter": 1,
+    "bomber": 1
+   },
+   "powerups": {
+    "bomb": 2,
+    "fire": 2,
+    "speed": 1,
+    "kick": 1,
+    "shield": 1,
+    "slow": 1
+   }
+  },
+  {
+   "id": "2-6",
+   "world": 2,
+   "index": 6,
+   "seed": 127704,
+   "blocks": 61,
+   "time": 180,
+   "enemies": {
+    "blob": 2,
+    "dash": 3,
+    "hunter": 3,
+    "ghost": 1,
+    "digger": 1,
+    "bomber": 1
+   },
+   "powerups": {
+    "bomb": 3,
+    "fire": 3,
+    "speed": 1,
+    "kick": 1,
+    "remote": 1
+   }
+  },
+  {
+   "id": "2-7",
+   "world": 2,
+   "index": 7,
+   "seed": 135623,
+   "blocks": 62,
+   "time": 180,
+   "enemies": {
+    "blob": 2,
+    "dash": 3,
+    "hunter": 3,
+    "ghost": 1,
+    "digger": 1,
+    "splitter": 1
+   },
+   "powerups": {
+    "bomb": 3,
+    "fire": 3,
+    "speed": 1,
+    "kick": 1,
+    "wallPass": 1
+   },
+   "layout": [
+    "###############",
+    "#P.x.x.x.x.x..#",
+    "#.#x#.#x#.#x#.#",
+    "#x.x...x...x.x#",
+    "#.#.#x#x#x#.#.#",
+    "#x...x...x...x#",
+    "#.#x#.#x#.#x#.#",
+    "#x...x...x...x#",
+    "#.#.#x#x#x#.#.#",
+    "#x.x...x...x.x#",
+    "#.#x#.#x#.#x#.#",
+    "#..x.x.x.x.x..#",
+    "###############"
+   ]
+  },
+  {
+   "id": "2-8",
+   "world": 2,
+   "index": 8,
+   "seed": 143542,
+   "blocks": 63,
+   "time": 180,
+   "enemies": {
+    "blob": 2,
+    "dash": 3,
+    "hunter": 3,
+    "ghost": 1,
+    "bomber": 1,
+    "splitter": 1
+   },
+   "powerups": {
+    "bomb": 3,
+    "fire": 3,
+    "speed": 1,
+    "kick": 1,
+    "lineBomb": 1,
+    "glove": 1
+   }
+  },
+  {
+   "id": "2-9",
+   "world": 2,
+   "index": 9,
+   "seed": 151461,
+   "blocks": 64,
+   "time": 180,
+   "enemies": {
+    "blob": 2,
+    "dash": 4,
+    "hunter": 4,
+    "ghost": 1,
+    "digger": 1,
+    "bomber": 1,
+    "splitter": 1
+   },
+   "powerups": {
+    "bomb": 3,
+    "fire": 3,
+    "speed": 1,
+    "kick": 1,
+    "bombPass": 1,
+    "slow": 1
+   }
+  },
+  {
+   "id": "2-10",
+   "world": 2,
+   "index": 10,
+   "seed": 159380,
+   "blocks": 65,
+   "time": 200,
+   "enemies": {
+    "boss": 2,
+    "hunter": 2,
+    "blob": 2
+   },
+   "powerups": {
+    "bomb": 3,
+    "fire": 3,
+    "speed": 1,
+    "kick": 1,
+    "shield": 1,
+    "remote": 1,
+    "slow": 1
+   }
+  },
+  {
+   "id": "3-1",
+   "world": 3,
+   "index": 1,
+   "seed": 167299,
+   "blocks": 66,
+   "time": 180,
+   "enemies": {
+    "dash": 2,
+    "hunter": 1,
+    "ghost": 1,
+    "digger": 1,
+    "bomber": 2,
+    "splitter": 1
+   },
+   "powerups": {
+    "bomb": 2,
+    "fire": 2,
+    "speed": 1,
+    "kick": 1,
+    "shield": 1,
+    "wallPass": 1
+   }
+  },
+  {
+   "id": "3-2",
+   "world": 3,
+   "index": 2,
+   "seed": 175218,
+   "blocks": 67,
+   "time": 180,
+   "enemies": {
+    "dash": 2,
+    "hunter": 1,
+    "ghost": 1,
+    "digger": 1,
+    "bomber": 2,
+    "splitter": 1
+   },
+   "powerups": {
+    "bomb": 2,
+    "fire": 2,
+    "speed": 1,
+    "kick": 1,
+    "shield": 1,
+    "lineBomb": 1,
+    "pierce": 1
+   }
+  },
+  {
+   "id": "3-3",
+   "world": 3,
+   "index": 3,
+   "seed": 183137,
+   "blocks": 68,
+   "time": 180,
+   "enemies": {
+    "dash": 2,
+    "hunter": 2,
+    "ghost": 2,
+    "digger": 1,
+    "bomber": 2,
+    "splitter": 1
+   },
+   "powerups": {
+    "bomb": 2,
+    "fire": 2,
+    "speed": 1,
+    "kick": 1,
+    "shield": 1,
+    "bombPass": 1
+   }
+  },
+  {
+   "id": "3-4",
+   "world": 3,
+   "index": 4,
+   "seed": 191056,
+   "blocks": 69,
+   "time": 180,
+   "enemies": {
+    "dash": 2,
+    "hunter": 2,
+    "ghost": 2,
+    "digger": 1,
+    "bomber": 2,
+    "splitter": 1
+   },
+   "powerups": {
+    "bomb": 2,
+    "fire": 2,
+    "speed": 1,
+    "kick": 1,
+    "shield": 1,
+    "slow": 1
+   },
+   "layout": [
+    "###############",
+    "#P.....x.....1#",
+    "#.#x#.#v#.#x#.#",
+    "#.>>>>>v<<<<<.#",
+    "#x#.#.#v#.#.#x#",
+    "#..x..xvx..x..#",
+    "#.#.#.#v#.#.#.#",
+    "#2..x..v..x..2#",
+    "#x#.#.#v#.#.#x#",
+    "#.<<<<<v>>>>>.#",
+    "#.#x#.#v#.#x#.#",
+    "#1.....x......#",
+    "###############"
+   ]
+  },
+  {
+   "id": "3-5",
+   "world": 3,
+   "index": 5,
+   "seed": 198975,
+   "blocks": 70,
+   "time": 180,
+   "enemies": {
+    "dash": 2,
+    "hunter": 2,
+    "ghost": 2,
+    "digger": 1,
+    "bomber": 2,
+    "splitter": 1
+   },
+   "powerups": {
+    "bomb": 2,
+    "fire": 2,
+    "speed": 1,
+    "kick": 1,
+    "shield": 1,
+    "remote": 1,
+    "glove": 1
+   }
+  },
+  {
+   "id": "3-6",
+   "world": 3,
+   "index": 6,
+   "seed": 206894,
+   "blocks": 70,
+   "time": 180,
+   "enemies": {
+    "dash": 2,
+    "hunter": 3,
+    "ghost": 3,
+    "digger": 1,
+    "bomber": 2,
+    "splitter": 1
+   },
+   "powerups": {
+    "bomb": 3,
+    "fire": 3,
+    "speed": 1,
+    "kick": 1,
+    "shield": 1,
+    "wallPass": 1
+   }
+  },
+  {
+   "id": "3-7",
+   "world": 3,
+   "index": 7,
+   "seed": 214813,
+   "blocks": 70,
+   "time": 180,
+   "enemies": {
+    "dash": 2,
+    "hunter": 3,
+    "ghost": 3,
+    "digger": 1,
+    "bomber": 2,
+    "splitter": 1
+   },
+   "powerups": {
+    "bomb": 3,
+    "fire": 3,
+    "speed": 1,
+    "kick": 1,
+    "shield": 1,
+    "lineBomb": 1
+   }
+  },
+  {
+   "id": "3-8",
+   "world": 3,
+   "index": 8,
+   "seed": 222732,
+   "blocks": 70,
+   "time": 180,
+   "enemies": {
+    "dash": 2,
+    "hunter": 3,
+    "ghost": 3,
+    "digger": 1,
+    "bomber": 2,
+    "splitter": 1
+   },
+   "powerups": {
+    "bomb": 3,
+    "fire": 3,
+    "speed": 1,
+    "kick": 1,
+    "shield": 1,
+    "bombPass": 1,
+    "pierce": 1,
+    "glove": 1
+   }
+  },
+  {
+   "id": "3-9",
+   "world": 3,
+   "index": 9,
+   "seed": 230651,
+   "blocks": 70,
+   "time": 180,
+   "enemies": {
+    "dash": 2,
+    "hunter": 4,
+    "ghost": 4,
+    "digger": 1,
+    "bomber": 2,
+    "splitter": 1
+   },
+   "powerups": {
+    "bomb": 3,
+    "fire": 3,
+    "speed": 1,
+    "kick": 1,
+    "shield": 1,
+    "slow": 1
+   },
+   "layout": [
+    "###############",
+    "#P....x.x....x#",
+    "#.#.#.#.#.#.#.#",
+    "#...xxxxxxx...#",
+    "#.#x#.#.#.#x#.#",
+    "#..x.......x..#",
+    "#.#x#.#.#.#x#.#",
+    "#..x.......x..#",
+    "#.#x#.#.#.#x#.#",
+    "#...xxxxxxx...#",
+    "#.#.#.#.#.#.#.#",
+    "#x....x.x....x#",
+    "###############"
+   ]
+  },
+  {
+   "id": "3-10",
+   "world": 3,
+   "index": 10,
+   "seed": 238570,
+   "blocks": 70,
+   "time": 200,
+   "enemies": {
+    "boss": 3,
+    "hunter": 3,
+    "blob": 2,
+    "bomber": 1
+   },
+   "powerups": {
+    "bomb": 3,
+    "fire": 3,
+    "speed": 1,
+    "kick": 1,
+    "shield": 1,
+    "remote": 1,
+    "slow": 1
+   }
+  }
+ ]
+}

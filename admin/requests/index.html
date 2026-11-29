@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Заказы — админка Sudarev</title>
+<style>[hidden]{display:none!important}
+:root{--bg:#f5f5f7;--card:#fff;--ink:#1d1d1f;--ink2:#5f5f64;--line:#d8d8dd;--blue:#0062c4;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#000;--card:#1c1c1e;--ink:#f5f5f7;--ink2:#b0b0b6;--line:#3a3a3c;--blue:#4da3ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+header{position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--line);padding:10px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap;z-index:2}
+h1{font-size:18px;margin:0}main{max-width:1000px;margin:0 auto;padding:16px}
+button,input,select,textarea{font:inherit;color:inherit}button{border:0;border-radius:999px;padding:7px 14px;background:var(--bg);cursor:pointer;font-weight:600}
+button.p{background:var(--blue);color:#fff}button.d{background:#c4271b;color:#fff}button[aria-pressed=true]{background:var(--ink);color:var(--card)}
+input,select,textarea{border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:var(--card);width:100%}textarea{min-height:90px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:12px 0}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.mut{color:var(--ink2);font-size:13px}.pre{white-space:pre-wrap;overflow-wrap:anywhere}
+.pill{font-size:12px;font-weight:700;padding:2px 9px;border-radius:999px;background:var(--bg)}.ok{background:#e3f6e8;color:#0b6b35}.bad{background:#fdecea;color:#a1271b}.warn{background:#fff3d6;color:#7a4a00}
+.imgs{display:flex;gap:8px;flex-wrap:wrap}.imgs img{width:120px;height:90px;object-fit:cover;border-radius:10px}
+details{margin-top:8px}summary{cursor:pointer;font-weight:600}.grid{display:grid;gap:8px}.tabs{display:flex;gap:6px;flex-wrap:wrap}
+#login{max-width:420px;margin:60px auto}.msg{min-height:20px;color:#c4271b}
+</style><meta name="description" content="Заказы — админка Sudarev. Ставит «Доступно» и ссылки на сторы (сразу на сайте и поддомене), пишет новость в «Новости» форума, отмечает связанные заказы…"><link rel="canonical" href="/admin/requests/"><meta property="og:image" content="/og/default-v2.jpg"><meta property="og:title" content="Заказы — админка Sudarev"><meta property="og:url" content="/admin/requests/"></head><body>
+<header><h1>Заказы · админка</h1><span class="mut">sudarev.app · токен тот же, что у api.sudarev.app/admin</span><span style="flex:1"></span><button id="out" hidden>Выйти</button></header>
+<main>
+<div id="login" class="card grid"><b>Вход по токену админки</b><input id="tok" type="password" autocomplete="current-password" aria-label="Токен"><button class="p" id="go">Войти</button><p class="msg" id="lmsg"></p></div>
+<div id="app" hidden><div class="tabs" id="tabs"></div><div id="list"></div>
+<h2 id="rel-h">Выпуск игры одной командой</h2>
+<div class="card grid" aria-labelledby="rel-h"><p class="mut">Ставит «Доступно» и ссылки на сторы (сразу на сайте и поддомене), пишет новость в «Новости» форума, отмечает связанные заказы «Вышло» и ставит письма в очередь всем, кто нажал «Сообщить о выходе» у игры и у этих заказов. Повторный запуск безопасен: письма не дублируются.</p>
+<div class="row"><select id="r-app" aria-label="Игра"></select><input id="r-ver" placeholder="Версия, напр. 1.0" aria-label="Версия" style="max-width:160px"></div>
+<input id="r-as" placeholder="https://apps.apple.com/app/id…" aria-label="App Store"><input id="r-gp" placeholder="https://play.google.com/store/apps/details?id=…" aria-label="Google Play"><input id="r-web" placeholder="Веб-версия https://… (если есть)" aria-label="Веб">
+<input id="r-req" placeholder="№ заказов через запятую (если игра сделана по заказу)" aria-label="Заказы">
+<details><summary>Свой текст новости (необязательно)</summary><div class="grid"><input id="r-nt" placeholder="Заголовок новости" aria-label="Заголовок"><textarea id="r-nb" placeholder="Текст новости" aria-label="Текст"></textarea></div></details>
+<div class="row"><button id="r-dry">Проверить без изменений</button><button class="p" id="r-go">Выпустить</button></div><p class="pre mut" id="r-out" role="status"></p></div>
+<h2>Очередь писем</h2><div class="card grid"><div class="row"><button id="m-st">Обновить</button><button id="m-dr">Отправить пачку сейчас</button></div><p class="pre mut" id="m-out" role="status"></p></div>
+<h2>Скрытые комментарии</h2><div id="held"></div><h2>Журнал</h2><div id="log" class="mut"></div></div>
+</main>
+<script>
+const ST={moderation:'На модерации',voting:'Голосование',selected:'Выбрано',in_progress:'В работе',released:'Вышло',rejected:'Отклонено',merged:'Объединено'};
+const K={game:'Новая игра',app:'Приложение',variant:'Вариант игры'};
+let token=sessionStorage.getItem('rq-admin')||'',cur='moderation',apps=[];
+const $=(id)=>document.getElementById(id);
+function h(t,a={},...k){const e=document.createElement(t);for(const[x,v]of Object.entries(a)){if(v==null||v===false)continue;if(x.startsWith('on'))e.addEventListener(x.slice(2),v);else if(x==='text')e.textContent=v;else e.setAttribute(x,v)}for(const c of k)if(c!=null&&c!==false)e.append(c);return e}
+async function api(p,m='GET',d){const r=await fetch('/api/'+p,{method:m,headers:{Authorization:'Bearer '+token,...(d?{'Content-Type':'application/json'}:{})},body:d?JSON.stringify(d):undefined});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||r.status);return j}
+async function load(){
+  let r;try{r=await api('admin/requests?status='+cur)}catch(e){if(String(e.message)==='admin_only'){sessionStorage.removeItem('rq-admin');token='';show()}else alert(e.message);return}
+  apps=r.apps;fillApps();$('tabs').replaceChildren(...Object.keys(ST).map(s=>{const b=h('button',{'aria-pressed':String(s===cur)},`${ST[s]} ${r.counts[s]||0}`);b.onclick=()=>{cur=s;load()};return b}));
+  $('list').replaceChildren(...(r.items.length?r.items.map(item):[h('p',{class:'mut',text:'Пусто.'})]));
+  $('held').replaceChildren(...(r.held.length?r.held.map(c=>{const b=h('button',{},'Показать');b.onclick=async()=>{await api('admin/requests/comments/'+c.id,'POST',{status:'visible'});load()};return h('div',{class:'card row'},h('span',{class:'pre',text:`#${c.request_id} · ${c.author}: ${c.body}`}),b)}):[h('p',{class:'mut',text:'Нет.'})]));
+  $('log').replaceChildren(...r.log.map(l=>h('div',{text:`${new Date(l.created*1000).toLocaleString('ru-RU')} · #${l.request_id??'-'} · ${l.action} ${l.detail||''}`})));
+}
+function verdict(v){const c=v==='ok'?'ok':v==='error'||v==='unclear'?'warn':'bad';return h('span',{class:'pill '+c,text:'ИИ: '+(v||'—')})}
+function item(it){
+  const act=async(d)=>{try{await api('admin/requests/'+it.id,'POST',d);load()}catch(e){alert(e.message)}};
+  const btn=(t,cls,fn)=>{const b=h('button',{class:cls||''},t);b.onclick=fn;return b};
+  const title=h('input',{value:it.title,'aria-label':'Название'}),pitch=h('textarea',{'aria-label':'Идея'});pitch.value=it.pitch;
+  const rules=h('textarea',{'aria-label':'Правила'});rules.value=it.rules||'';const screens=h('textarea',{'aria-label':'Экраны'});screens.value=it.screens||'';
+  const reply=h('textarea',{'aria-label':'Ответ разработчика',placeholder:'Ответ разработчика (виден всем)'});reply.value=it.devReply||'';
+  const reason=h('input',{placeholder:'Причина отказа (видит автор)','aria-label':'Причина'});const into=h('input',{placeholder:'№ основного заказа',type:'number','aria-label':'Объединить с'});
+  const rel=h('select',{'aria-label':'Вышедшая игра'},h('option',{value:'',text:'— игра из каталога —'}),...apps.map(a=>h('option',{value:a.slug,text:a.name})));
+  const sim=(it.similar||[]).map(s=>s.slug?`${s.name} (${s.slug})`:`заказ #${s.id} «${s.title}»`).join(', ');
+  return h('div',{class:'card grid'},
+    h('div',{class:'row'},h('b',{text:`#${it.id} ${it.title}`}),h('span',{class:'pill',text:K[it.kind]||it.kind}),it.base?h('span',{class:'pill',text:'основа: '+it.base.name}):null,verdict(it.aiVerdict),h('span',{class:'mut',text:`${it.author||'—'} · ${new Date(it.created*1000).toLocaleString('ru-RU')} · ▲${it.votes} ★${it.tops} · 💬${it.comments} · 🔔${it.watchers}`})),
+    it.aiReason?h('p',{class:'mut',text:'ИИ: '+it.aiReason}):null, sim?h('p',{class:'mut',text:'Похоже: '+sim}):null,
+    h('p',{class:'pre',text:it.pitch}),h('p',{class:'mut',text:[it.platforms.join(', '),it.genre,it.players,it.age,it.online?'онлайн':''].filter(Boolean).join(' · ')}),
+    it.refs&&it.refs.length?h('div',{class:'mut'},'Ссылки: ',...it.refs.map(u=>h('a',{href:u,target:'_blank',rel:'noopener noreferrer',text:u+' '}))):null,
+    it.images.length?h('div',{class:'imgs'},...it.images.map(src=>{const im=h('img',{alt:''});fetch(src,{headers:{Authorization:'Bearer '+token}}).then(r=>r.ok?r.blob():null).then(b=>{if(b)im.src=URL.createObjectURL(b)});return im})):null,
+    it.rejectReason?h('p',{class:'mut',text:'Причина отказа: '+it.rejectReason}):null,
+    h('div',{class:'row'},
+      it.status!=='voting'?btn('Одобрить → голосование','p',()=>act({action:'approve'})):null,
+      it.status!=='selected'?btn('Выбрано','',()=>act({action:'status',status:'selected'})):null,
+      it.status!=='in_progress'?btn('В работе','',()=>act({action:'status',status:'in_progress'})):null,
+      btn('На модерацию','',()=>act({action:'status',status:'moderation'}))),
+    h('details',{},h('summary',{text:'Правка текста и ответ'}),h('div',{class:'grid'},title,pitch,rules,screens,btn('Сохранить текст','p',()=>act({action:'edit',title:title.value,pitch:pitch.value,rules:rules.value,screens:screens.value})),reply,btn('Сохранить ответ','',()=>act({action:'reply',reply:reply.value})))),
+    h('details',{},h('summary',{text:'Вышло / объединить / отклонить'}),h('div',{class:'grid'},
+      h('div',{class:'row'},rel,btn('Отметить «Вышло»','p',()=>act({action:'status',status:'released',released_slug:rel.value}))),
+      h('div',{class:'row'},into,btn('Объединить с этим заказом','',()=>act({action:'merge',into:Number(into.value)}))),
+      h('div',{class:'row'},reason,btn('Отклонить','d',()=>act({action:'reject',reason:reason.value}))))),
+    h('a',{href:'/ru/requests/?id='+it.id,target:'_blank',text:'Открыть на сайте'}));
+}
+function relBody(dry){const st={appStore:$('r-as').value.trim(),googlePlay:$('r-gp').value.trim(),web:$('r-web').value.trim()};const nt=$('r-nt').value.trim(),nb=$('r-nb').value.trim();return{app:$('r-app').value,stores:st,version:$('r-ver').value.trim(),requests:$('r-req').value.split(/[\s,]+/).filter(Boolean).map(Number),news:nt||nb?{title:nt,body:nb}:undefined,dryRun:dry}}
+const out=(id,v)=>{$(id).textContent=typeof v==='string'?v:JSON.stringify(v,null,1)};
+$('r-dry').onclick=async()=>{try{out('r-out',await api('admin/release','POST',relBody(true)))}catch(e){out('r-out','Ошибка: '+e.message)}};
+$('r-go').onclick=async()=>{const b=relBody(false);if(!confirm('Выпустить «'+b.app+'»? Статус и ссылки сразу появятся на сайте, письма уйдут ждущим.'))return;try{out('r-out',await api('admin/release','POST',b))}catch(e){out('r-out','Ошибка: '+e.message)}};
+$('m-st').onclick=async()=>{try{out('m-out',await api('admin/mail/stats'))}catch(e){out('m-out','Ошибка: '+e.message)}};
+$('m-dr').onclick=async()=>{try{out('m-out',await api('admin/mail/drain','POST',{}))}catch(e){out('m-out','Ошибка: '+e.message)}};
+function fillApps(){const sel=$('r-app');if(sel.options.length||!apps.length)return;sel.replaceChildren(...apps.map(a=>h('option',{value:a.slug,text:a.name+' ('+a.slug+')'})))}
+function show(){$('login').hidden=!!token;$('app').hidden=!token;$('out').hidden=!token;if(token)load()}
+$('go').onclick=async()=>{token=$('tok').value.trim();try{await api('admin/requests?status=moderation');sessionStorage.setItem('rq-admin',token);$('tok').value='';show()}catch(e){token='';$('lmsg').textContent='Неверный токен'}};
+$('tok').addEventListener('keydown',e=>{if(e.key==='Enter')$('go').click()});
+$('out').onclick=()=>{sessionStorage.removeItem('rq-admin');token='';show()};
+show();
+</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"e3fbd587cf2b4a2ead8cbba831b381c9","r":1,"spa":2}' crossorigin="anonymous"></script>
+</body></html>
