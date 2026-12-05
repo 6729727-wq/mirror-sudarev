@@ -85,5 +85,18 @@
         "44:14:3D:C4:F0:48:79:2C:B8:86:31:29:62:DB:C3:55:DC:60:88:D1:4C:48:87:AA:FC:EE:CB:DF:B7:4E:B8:4D"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.get_login_creds"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.sudarev.sdkwallet",
+      "sha256_cert_fingerprints": [
+        "66:7C:F1:9B:62:17:F0:34:D9:CF:00:10:4C:23:4B:ED:E7:D6:55:13:B3:9A:AC:98:44:49:A9:A1:91:A0:7E:D0",
+        "86:81:A7:1C:A9:6A:98:EE:E8:08:95:3C:DB:3B:47:EB:44:2E:D4:CA:3F:08:EB:A8:B9:50:FB:44:38:FF:E6:5A"
+      ]
+    }
   }
 ]

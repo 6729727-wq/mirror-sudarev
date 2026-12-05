@@ -8,7 +8,7 @@
         "components": [
           {
             "/": "/dragon/play/*",
-            "comment": "\u041f\u0440\u043e\u0431\u0443\u0436\u0434\u0435\u043d\u0438\u0435 \u0434\u0440\u0430\u043a\u043e\u043d\u0430: \u043f\u0440\u0438\u0433\u043b\u0430\u0448\u0435\u043d\u0438\u0435 \u0432 \u043a\u043e\u043c\u043d\u0430\u0442\u0443"
+            "comment": "Пробуждение дракона: приглашение в комнату"
           }
         ]
       },
@@ -19,7 +19,7 @@
         "components": [
           {
             "/": "/snake/join*",
-            "comment": "\u0417\u043c\u0435\u0439\u043a\u0430: \u043f\u0440\u0438\u0433\u043b\u0430\u0448\u0435\u043d\u0438\u0435 \u0434\u0440\u0443\u0433\u0430 \u0432 \u0434\u0443\u044d\u043b\u044c"
+            "comment": "Змейка: приглашение друга в дуэль"
           }
         ]
       },
@@ -30,7 +30,7 @@
         "components": [
           {
             "/": "/doorproof/go*",
-            "comment": "Doorproof: \u043c\u0435\u0442\u043a\u0430 NFC \u0443 \u0434\u0432\u0435\u0440\u0438 \u0437\u0430\u043f\u0443\u0441\u043a\u0430\u0435\u0442 \u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443"
+            "comment": "Doorproof: метка NFC у двери запускает проверку"
           }
         ]
       },
@@ -41,7 +41,7 @@
         "components": [
           {
             "/": "/shakhmaty/join*",
-            "comment": "\u0428\u0430\u0445\u043c\u0430\u0442\u044b: \u043f\u0440\u0438\u0433\u043b\u0430\u0448\u0435\u043d\u0438\u0435 \u0434\u0440\u0443\u0433\u0430 \u0432 \u043a\u043e\u043c\u043d\u0430\u0442\u0443 (\u0431\u043b\u043e\u043a \u00ab\u0421\u0435\u0442\u044c\u00bb)"
+            "comment": "Шахматы: приглашение друга в комнату (блок «Сеть»)"
           }
         ]
       },
@@ -52,7 +52,7 @@
         "components": [
           {
             "/": "/rowzy/join*",
-            "comment": "Rowzy: \u043f\u0440\u0438\u0433\u043b\u0430\u0448\u0435\u043d\u0438\u0435 \u0434\u0440\u0443\u0433\u0430 \u0432 \u0434\u0443\u044d\u043b\u044c"
+            "comment": "Rowzy: приглашение друга в дуэль"
           }
         ]
       }
@@ -97,7 +97,8 @@
       "GQ452FHM9L.app.sudarev.murmo",
       "GQ452FHM9L.app.sudarev.winterkitchen",
       "GQ452FHM9L.app.sudarev.thricetold.game",
-      "GQ452FHM9L.app.sudarev.rowzy"
+      "GQ452FHM9L.app.sudarev.rowzy",
+      "GQ452FHM9L.app.sudarev.sdkwallet"
     ]
   }
 }
