@@ -1,0 +1,51 @@
+Audio pack v1 - Sudarev falling-block puzzle game
+All audio generated with Google Gemini/Lyria for Sudarev.
+Voice: Google Gemini TTS (gemini-2.5-flash-preview-tts), prebuilt voice "Puck", EN and RU.
+Music: Google Lyria (lyria-3.5 for theme tracks, lyria-3-clip-preview for the menu theme).
+All generated audio carries an imperceptible Google SynthID watermark.
+Post-processing (trim, loop crossfade, loudness, Opus encoding): ffmpeg.
+
+| File | Model | Duration | Loudness | Prompt |
+|---|---|---|---|---|
+| voice/en/start.ogg | gemini-2.5-flash-preview-tts | 1.61 s | -16.0 LUFS | Read this as an energetic but friendly arcade game announcer, short and punchy, clear diction: Ready… Go! |
+| voice/en/double.ogg | gemini-2.5-flash-preview-tts | 0.69 s | -18.1 LUFS | Read this as an energetic but friendly arcade game announcer, short and punchy, clear diction: Double! |
+| voice/en/triple.ogg | gemini-2.5-flash-preview-tts | 0.83 s | -15.9 LUFS | Read this as an energetic but friendly arcade game announcer, short and punchy, clear diction: Triple! |
+| voice/en/quad.ogg | gemini-2.5-flash-preview-tts | 1.02 s | -16.0 LUFS | Read this as an energetic but friendly arcade game announcer, short and punchy, clear diction: Quad! |
+| voice/en/tspin.ogg | gemini-2.5-flash-preview-tts | 1.31 s | -16.0 LUFS | Read this as an energetic but friendly arcade game announcer, short and punchy, clear diction: T-Spin! |
+| voice/en/tspin_double.ogg | gemini-2.5-flash-preview-tts | 1.51 s | -15.9 LUFS | Read this as an energetic but friendly arcade game announcer, short and punchy, clear diction: T-Spin Double! |
+| voice/en/combo.ogg | gemini-2.5-flash-preview-tts | 1.73 s | -16.3 LUFS | Read this as an energetic but friendly arcade game announcer, short and punchy, clear diction: Combo times three! |
+| voice/en/back_to_back.ogg | gemini-2.5-flash-preview-tts | 0.97 s | -16.1 LUFS | Read this as an energetic but friendly arcade game announcer, short and punchy, clear diction: Back to Back! |
+| voice/en/perfect_clear.ogg | gemini-2.5-flash-preview-tts | 1.65 s | -16.0 LUFS | Read this as an energetic but friendly arcade game announcer, short and punchy, clear diction: Perfect Clear! |
+| voice/en/level_up.ogg | gemini-2.5-flash-preview-tts | 0.8 s | -16.0 LUFS | Read this as an energetic but friendly arcade game announcer, short and punchy, clear diction: Level Up! |
+| voice/en/attack.ogg | gemini-2.5-flash-preview-tts | 0.87 s | -16.0 LUFS | Read this as an energetic but friendly arcade game announcer, short and punchy, clear diction: Attack! |
+| voice/en/incoming.ogg | gemini-2.5-flash-preview-tts | 1.39 s | -16.0 LUFS | Read this as an energetic but friendly arcade game announcer, short and punchy, clear diction: Incoming! |
+| voice/en/danger.ogg | gemini-2.5-flash-preview-tts | 0.8 s | -16.0 LUFS | Read this as an energetic but friendly arcade game announcer, short and punchy, clear diction: Danger! |
+| voice/en/new_record.ogg | gemini-2.5-flash-preview-tts | 1.46 s | -16.0 LUFS | Read this as an energetic but friendly arcade game announcer, short and punchy, clear diction: New Record! |
+| voice/en/you_win.ogg | gemini-2.5-flash-preview-tts | 1.25 s | -16.0 LUFS | Read this as an energetic but friendly arcade game announcer, short and punchy, clear diction: You Win! |
+| voice/en/game_over.ogg | gemini-2.5-flash-preview-tts | 1.52 s | -16.0 LUFS | Read this as an energetic but friendly arcade game announcer, short and punchy, clear diction: Game Over |
+| voice/ru/start.ogg | gemini-2.5-flash-preview-tts | 1.65 s | -16.2 LUFS | Произнеси это как энергичный, но дружелюбный диктор аркадной игры, коротко и чётко: Внимание… Старт! |
+| voice/ru/double.ogg | gemini-2.5-flash-preview-tts | 1.09 s | -15.9 LUFS | Произнеси это как энергичный, но дружелюбный диктор аркадной игры, коротко и чётко: Двойная! |
+| voice/ru/triple.ogg | gemini-2.5-flash-preview-tts | 1.15 s | -16.0 LUFS | Произнеси это как энергичный, но дружелюбный диктор аркадной игры, коротко и чётко: Тройная! |
+| voice/ru/quad.ogg | gemini-2.5-flash-preview-tts | 0.78 s | -15.9 LUFS | Произнеси это как энергичный, но дружелюбный диктор аркадной игры, коротко и чётко: Квадро! |
+| voice/ru/tspin.ogg | gemini-2.5-flash-preview-tts | 1.39 s | -16.0 LUFS | Произнеси это как энергичный, но дружелюбный диктор аркадной игры, коротко и чётко: Ти-спин! |
+| voice/ru/tspin_double.ogg | gemini-2.5-flash-preview-tts | 1.34 s | -16.0 LUFS | Произнеси это как энергичный, но дружелюбный диктор аркадной игры, коротко и чётко: Ти спин дабл! |
+| voice/ru/combo.ogg | gemini-2.5-flash-preview-tts | 0.95 s | -16.6 LUFS | Произнеси это как энергичный, но дружелюбный диктор аркадной игры, коротко и чётко: Комбо три! |
+| voice/ru/back_to_back.ogg | gemini-2.5-flash-preview-tts | 1.34 s | -15.9 LUFS | Произнеси это как энергичный, но дружелюбный диктор аркадной игры, коротко и чётко: Ещё раз! |
+| voice/ru/perfect_clear.ogg | gemini-2.5-flash-preview-tts | 1.4 s | -16.0 LUFS | Произнеси это как энергичный, но дружелюбный диктор аркадной игры, коротко и чётко: Чистое поле! |
+| voice/ru/level_up.ogg | gemini-2.5-flash-preview-tts | 1.04 s | -16.0 LUFS | Произнеси это как энергичный, но дружелюбный диктор аркадной игры, коротко и чётко: Новый уровень! |
+| voice/ru/attack.ogg | gemini-2.5-flash-preview-tts | 0.99 s | -17.0 LUFS | Произнеси это как энергичный, но дружелюбный диктор аркадной игры, коротко и чётко: Атака! |
+| voice/ru/incoming.ogg | gemini-2.5-flash-preview-tts | 1.14 s | -16.0 LUFS | Произнеси это как энергичный, но дружелюбный диктор аркадной игры, коротко и чётко: Берегись! |
+| voice/ru/danger.ogg | gemini-2.5-flash-preview-tts | 1.19 s | -16.0 LUFS | Произнеси это как энергичный, но дружелюбный диктор аркадной игры, коротко и чётко: Опасно! |
+| voice/ru/new_record.ogg | gemini-2.5-flash-preview-tts | 1.44 s | -16.0 LUFS | Произнеси это как энергичный, но дружелюбный диктор аркадной игры, коротко и чётко: Новый рекорд! |
+| voice/ru/you_win.ogg | gemini-2.5-flash-preview-tts | 0.84 s | -16.0 LUFS | Произнеси это как энергичный, но дружелюбный диктор аркадной игры, коротко и чётко: Победа! |
+| voice/ru/game_over.ogg | gemini-2.5-flash-preview-tts | 1.57 s | -15.9 LUFS | Произнеси это как энергичный, но дружелюбный диктор аркадной игры, коротко и чётко: Игра окончена |
+| music/cosmos.ogg | lyria-3.5 | 112.51 s | -16.0 LUFS | Create a 2-minute ambient synthwave track for a space-themed puzzle game: deep warm analog synth pads, slow arpeggiated plucks like distant radar pings, soft sub bass, gentle side-chained pulse, 96 BPM, D minor, dreamy nebula atmosphere. Instrumental only, no vocals, no singing, no spoken words. Seamless loop-friendly: no fade-in, no fade-out, no big ending, steady energy throughout. Suitable as background music for a falling-block puzzle game. |
+| music/retro.ogg | lyria-3.5 | 84.51 s | -16.0 LUFS | Create a 90-second upbeat chiptune track in the style of an 8-bit handheld console: square-wave lead melody, triangle bass, noise-channel drums, 140 BPM, C major, cheerful and catchy, original melody. Instrumental only, no vocals, no singing, no spoken words. Seamless loop-friendly: no fade-in, no fade-out, no big ending, steady energy throughout. Suitable as background music for a falling-block puzzle game. |
+| music/notebook.ogg | lyria-3.5 | 89.01 s | -16.0 LUFS | Create a 90-second light playful acoustic track for a pencil-sketch notebook theme: plucked nylon guitar, soft felt piano, pizzicato strings, glockenspiel accents, light brushes and finger snaps, 110 BPM, G major, whimsical and cozy. Instrumental only, no vocals, no singing, no spoken words. Seamless loop-friendly: no fade-in, no fade-out, no big ending, steady energy throughout. Suitable as background music for a falling-block puzzle game. |
+| music/menu.ogg | lyria-3-clip-preview | 28.51 s | -16.0 LUFS | Create a 30-second calm, inviting main-menu theme for a modern puzzle game: soft electric piano chords, airy synth pad, light shimmering bells, gentle beat, 100 BPM, F major, welcoming and polished. Instrumental only, no vocals, no singing, no spoken words. Seamless loop-friendly: no fade-in, no fade-out, no big ending, steady energy throughout. Suitable as background music for a falling-block puzzle game. |
+
+Audio pack v2 - announcer voice packs
+Same 16 line ids as Audio pack v1, in English and Russian.
+Generated with Google Gemini (gemini-3.1-flash-live-preview) for Sudarev.
+All generated audio carries an imperceptible Google SynthID watermark.
+Classic stays the v1 pack (voice Puck). The other packs are Sweet (Sulafat), Gentle (Achernar), Sunny (Zephyr), Kitten (Leda, pitch ×1.08), Bunny (Laomedeia, pitch ×1.05), and Little Fox (Kore). Kitten and Bunny are lightly pitch-shifted. A missing line plays Classic.

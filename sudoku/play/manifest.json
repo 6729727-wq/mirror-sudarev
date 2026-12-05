@@ -1,6 +1,6 @@
 {
- "name": "Sudoku Games: головоломки",
- "short_name": "Sudoku Games: головоломки",
+ "name": "Тихие числа",
+ "short_name": "Тихие числа",
  "start_url": ".",
  "display": "standalone",
  "background_color": "#072b41",
