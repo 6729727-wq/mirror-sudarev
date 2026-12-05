@@ -6,7 +6,7 @@
   "ru": "https://sudarev.app/games/ru/"
  },
  "test": "https://sudarev.app/test/",
- "count": 85,
+ "count": 87,
  "games": [
   {
    "slug": "blastmaze",
@@ -160,8 +160,8 @@
    "stores": [
     {
      "kind": "ios",
-     "state": "soon",
-     "url": null
+     "state": "live",
+     "url": "https://apps.apple.com/app/id6825693099"
     },
     {
      "kind": "android",
@@ -375,8 +375,8 @@
     },
     {
      "kind": "android",
-     "state": "soon",
-     "url": null
+     "state": "live",
+     "url": "https://play.google.com/store/apps/details?id=app.sudarev.pauk"
     },
     {
      "kind": "mac",
@@ -417,8 +417,8 @@
     },
     {
      "kind": "android",
-     "state": "soon",
-     "url": null
+     "state": "live",
+     "url": "https://play.google.com/store/apps/details?id=app.sudarev.freecell"
     },
     {
      "kind": "mac",
@@ -659,8 +659,8 @@
    "stores": [
     {
      "kind": "ios",
-     "state": "soon",
-     "url": null
+     "state": "live",
+     "url": "https://apps.apple.com/app/id6832619562"
     },
     {
      "kind": "android",
@@ -701,8 +701,8 @@
    "stores": [
     {
      "kind": "ios",
-     "state": "soon",
-     "url": null
+     "state": "live",
+     "url": "https://apps.apple.com/app/id6832620136"
     },
     {
      "kind": "android",
@@ -869,8 +869,8 @@
    "stores": [
     {
      "kind": "ios",
-     "state": "soon",
-     "url": null
+     "state": "live",
+     "url": "https://apps.apple.com/app/id6832617477"
     },
     {
      "kind": "android",
@@ -1042,8 +1042,8 @@
     },
     {
      "kind": "android",
-     "state": "soon",
-     "url": null
+     "state": "live",
+     "url": "https://play.google.com/store/apps/details?id=app.sudarev.kosti"
     },
     {
      "kind": "mac",
@@ -1084,8 +1084,8 @@
     },
     {
      "kind": "android",
-     "state": "soon",
-     "url": null
+     "state": "live",
+     "url": "https://play.google.com/store/apps/details?id=app.sudarev.domino"
     },
     {
      "kind": "mac",
@@ -1121,8 +1121,8 @@
    "stores": [
     {
      "kind": "ios",
-     "state": "soon",
-     "url": null
+     "state": "live",
+     "url": "https://apps.apple.com/app/id6832614661"
     },
     {
      "kind": "android",
@@ -1252,8 +1252,8 @@
     },
     {
      "kind": "android",
-     "state": "soon",
-     "url": null
+     "state": "live",
+     "url": "https://play.google.com/store/apps/details?id=com.sudarev.snake"
     },
     {
      "kind": "mac",
@@ -1373,8 +1373,8 @@
     },
     {
      "kind": "android",
-     "state": "soon",
-     "url": null
+     "state": "live",
+     "url": "https://play.google.com/store/apps/details?id=app.sudarev.cards"
     },
     {
      "kind": "mac",
@@ -1410,8 +1410,8 @@
    "stores": [
     {
      "kind": "ios",
-     "state": "soon",
-     "url": null
+     "state": "live",
+     "url": "https://apps.apple.com/app/id6832615713"
     },
     {
      "kind": "android",
@@ -1430,7 +1430,7 @@
    "slug": "skazka",
    "kind": "game",
    "genre": "action",
-   "status": "soon",
+   "status": "beta",
    "name": {
     "en": "Legends Strike",
     "ru": "Сказки и легенды"
@@ -1452,8 +1452,8 @@
    "stores": [
     {
      "kind": "ios",
-     "state": "soon",
-     "url": null
+     "state": "live",
+     "url": "https://apps.apple.com/app/id6827096080"
     },
     {
      "kind": "android",
@@ -1494,8 +1494,8 @@
     },
     {
      "kind": "android",
-     "state": "soon",
-     "url": null
+     "state": "live",
+     "url": "https://play.google.com/store/apps/details?id=com.sudarev.smoke"
     },
     {
      "kind": "mac",
@@ -1509,7 +1509,7 @@
    "slug": "senshi",
    "kind": "game",
    "genre": "action",
-   "status": "soon",
+   "status": "beta",
    "name": {
     "en": "Bladecourt",
     "ru": "Двор клинков"
@@ -1531,8 +1531,8 @@
    "stores": [
     {
      "kind": "ios",
-     "state": "soon",
-     "url": null
+     "state": "live",
+     "url": "https://apps.apple.com/app/id6832613899"
     },
     {
      "kind": "android",
@@ -1588,7 +1588,7 @@
    "slug": "zaraza",
    "kind": "game",
    "genre": "strategy",
-   "status": "soon",
+   "status": "beta",
    "name": {
     "en": "Contagia",
     "ru": "Зараза"
@@ -1610,13 +1610,13 @@
    "stores": [
     {
      "kind": "ios",
-     "state": "soon",
-     "url": null
+     "state": "live",
+     "url": "https://apps.apple.com/app/id6832612396"
     },
     {
      "kind": "android",
-     "state": "soon",
-     "url": null
+     "state": "live",
+     "url": "https://play.google.com/store/apps/details?id=com.sudarev.zaraza"
     },
     {
      "kind": "mac",
@@ -1798,7 +1798,7 @@
    "slug": "winterkitchen",
    "kind": "game",
    "genre": "arcade",
-   "status": "soon",
+   "status": "beta",
    "name": {
     "en": "Winter Kitchen",
     "ru": "Зимняя кухня"
@@ -1820,8 +1820,8 @@
    "stores": [
     {
      "kind": "ios",
-     "state": "soon",
-     "url": null
+     "state": "live",
+     "url": "https://apps.apple.com/app/id6832616882"
     },
     {
      "kind": "android",
@@ -1882,7 +1882,7 @@
    "slug": "kite-knots",
    "kind": "game",
    "genre": "puzzle",
-   "status": "soon",
+   "status": "beta",
    "name": {
     "en": "Kite Knots",
     "ru": "Небесные змеи"
@@ -1909,8 +1909,8 @@
     },
     {
      "kind": "android",
-     "state": "soon",
-     "url": null
+     "state": "live",
+     "url": "https://play.google.com/store/apps/details?id=app.sudarev.kiteknots"
     },
     {
      "kind": "mac",
@@ -2114,13 +2114,13 @@
    "stores": [
     {
      "kind": "ios",
-     "state": "soon",
-     "url": null
+     "state": "live",
+     "url": "https://apps.apple.com/app/id6838750224"
     },
     {
      "kind": "android",
-     "state": "soon",
-     "url": null
+     "state": "live",
+     "url": "https://play.google.com/store/apps/details?id=app.sudarev.wyrmheart"
     },
     {
      "kind": "mac",
@@ -2128,7 +2128,7 @@
      "url": null
     }
    ],
-   "accent": "#e8c478"
+   "accent": "#808080"
   },
   {
    "slug": "cannonball2048",
@@ -2203,6 +2203,80 @@
     },
     {
      "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#e8c478"
+  },
+  {
+   "slug": "bulwink",
+   "kind": "game",
+   "genre": "action",
+   "status": "soon",
+   "name": {
+    "en": "Bulwink: Draw a Shield",
+    "ru": "Bulwink: нарисуй щит"
+   },
+   "tagline": {
+    "en": "Draw a shield with your finger. Bounce shots back. Win the duel.",
+    "ru": "Рисуй щит пальцем. Отбивай выстрелы назад. Выигрывай дуэль."
+   },
+   "icon": "https://sudarev.app/apps/icons/bulwink.png",
+   "page": {
+    "en": "https://sudarev.app/bulwink/",
+    "ru": "https://sudarev.app/bulwink/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#e8c478"
+  },
+  {
+   "slug": "cipher-desk",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "soon",
+   "name": {
+    "en": "Cipher Desk",
+    "ru": "Cipher Desk"
+   },
+   "tagline": {
+    "en": "Decode intercepted radio messages: spy cryptogram with a story and daily cipher.",
+    "ru": "Расшифруйте перехваченные радиограммы. Криптограмма с сюжетом и шифровкой дня."
+   },
+   "icon": "https://sudarev.app/apps/icons/cipher-desk.png",
+   "page": {
+    "en": "https://sudarev.app/cipher-desk/",
+    "ru": "https://sudarev.app/cipher-desk/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
      "state": "soon",
      "url": null
     }

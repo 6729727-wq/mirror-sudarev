@@ -683,58 +683,13 @@
  ],
  "beamwick": [
   {
-   "src": "/office/shots/beamwick/en-1.webp",
-   "lang": "en",
-   "device": "mac",
-   "w": 1080,
-   "h": 1230,
-   "en": "Send by AirDrop and see why a phone can't see your Mac",
-   "ru": "Отправка по AirDrop и ответ, почему телефон не видит Мак"
-  },
-  {
-   "src": "/office/shots/beamwick/ru-1.webp",
-   "lang": "ru",
-   "device": "mac",
-   "w": 1080,
-   "h": 1230,
-   "en": "Send by AirDrop and see why a phone can't see your Mac",
-   "ru": "Отправка по AirDrop и ответ, почему телефон не видит Мак"
-  },
-  {
-   "src": "/office/shots/beamwick/en-2.webp",
-   "lang": "en",
-   "device": "mac",
-   "w": 1080,
-   "h": 1280,
-   "en": "Glass design, themes and the whole Sudarev Office collection",
-   "ru": "Стеклянное оформление, темы и вся коллекция Офиса Sudarev"
-  },
-  {
-   "src": "/office/shots/beamwick/ru-2.webp",
-   "lang": "ru",
-   "device": "mac",
-   "w": 1080,
-   "h": 1280,
-   "en": "Glass design, themes and the whole Sudarev Office collection",
-   "ru": "Стеклянное оформление, темы и вся коллекция Офиса Sudarev"
-  },
-  {
-   "src": "/office/shots/beamwick/en-3.webp",
-   "lang": "en",
-   "device": "mac",
-   "w": 1080,
-   "h": 1280,
-   "en": "Everything stays on your Mac",
-   "ru": "Всё остаётся на вашем Маке"
-  },
-  {
-   "src": "/office/shots/beamwick/ru-3.webp",
-   "lang": "ru",
-   "device": "mac",
-   "w": 1080,
-   "h": 1280,
-   "en": "Everything stays on your Mac",
-   "ru": "Всё остаётся на вашем Маке"
+   "src": "/office/shots/beamwick/app-en-1.webp",
+   "lang": "all",
+   "device": "phone",
+   "w": 900,
+   "h": 1955,
+   "en": "Nearby devices on your Wi-Fi and a QR code for a phone without the app",
+   "ru": "Устройства в вашей сети Wi-Fi и QR-код для телефона без приложения"
   }
  ],
  "video-editor": [

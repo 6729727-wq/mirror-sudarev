@@ -82,11 +82,12 @@
    "emoji": "🍎",
    "ru": "яблоко",
    "en": "apple",
-   "hint_ru": "Круглый фрукт с хрустящей мякотью, растёт на дереве.",
-   "hint_en": "A round crunchy fruit that grows on a tree.",
+   "hint_ru": "Круглый хрустящий фрукт с дерева.",
+   "hint_en": "A round crunchy fruit from a tree.",
    "similar": "food_pear",
    "ihint_ru": "Фрукты и ягоды",
-   "ihint_en": "Fruits and berries"
+   "ihint_en": "Fruits and berries",
+   "crop": "0.4,0.4"
   },
   {
    "id": "food_pear",
@@ -95,11 +96,12 @@
    "emoji": "🍐",
    "ru": "груша",
    "en": "pear",
-   "hint_ru": "Сладкий фрукт, узкий сверху и широкий снизу.",
-   "hint_en": "A sweet fruit, narrow at the top and wide at the bottom.",
+   "hint_ru": "Сладкий фрукт, сверху узкий, снизу широкий.",
+   "hint_en": "A sweet fruit: thin on top, wide below.",
    "similar": "food_apple",
    "ihint_ru": "Фрукты и ягоды",
-   "ihint_en": "Fruits and berries"
+   "ihint_en": "Fruits and berries",
+   "crop": "0.6,0.8"
   },
   {
    "id": "food_banana",
@@ -112,7 +114,8 @@
    "hint_en": "A long yellow fruit you peel by hand.",
    "similar": "food_mango",
    "ihint_ru": "Фрукты и ягоды",
-   "ihint_en": "Fruits and berries"
+   "ihint_en": "Fruits and berries",
+   "crop": "0.4,0.8"
   },
   {
    "id": "food_orange",
@@ -121,11 +124,12 @@
    "emoji": "🍊",
    "ru": "апельсин",
    "en": "orange",
-   "hint_ru": "Оранжевый цитрус, делится на дольки.",
-   "hint_en": "A bright citrus fruit that splits into segments.",
+   "hint_ru": "Оранжевый фрукт с дольками.",
+   "hint_en": "A round citrus fruit that splits into segments.",
    "similar": "food_lemon",
    "ihint_ru": "Фрукты и ягоды",
-   "ihint_en": "Fruits and berries"
+   "ihint_en": "Fruits and berries",
+   "crop": "0.6,0.4"
   },
   {
    "id": "food_lemon",
@@ -138,7 +142,8 @@
    "hint_en": "A sour yellow citrus often added to tea.",
    "similar": "food_orange",
    "ihint_ru": "Фрукты и ягоды",
-   "ihint_en": "Fruits and berries"
+   "ihint_en": "Fruits and berries",
+   "crop": "0.6,0.6"
   },
   {
    "id": "food_grapes",
@@ -147,11 +152,12 @@
    "emoji": "🍇",
    "ru": "виноград",
    "en": "grapes",
-   "hint_ru": "Ягоды растут гроздьями, из них делают вино.",
-   "hint_en": "Berries that grow in bunches and are used for wine.",
+   "hint_ru": "Ягоды в гроздьях, из них делают сок и вино.",
+   "hint_en": "Small berries in bunches.",
    "similar": "food_blueberries",
    "ihint_ru": "Фрукты и ягоды",
-   "ihint_en": "Fruits and berries"
+   "ihint_en": "Fruits and berries",
+   "crop": "0.6,0.4"
   },
   {
    "id": "food_watermelon",
@@ -160,11 +166,12 @@
    "emoji": "🍉",
    "ru": "арбуз",
    "en": "watermelon",
-   "hint_ru": "Большая ягода: зелёная снаружи, красная внутри.",
-   "hint_en": "A big berry: green outside, red inside.",
+   "hint_ru": "Огромная ягода: зелёная снаружи, красная внутри.",
+   "hint_en": "A huge fruit: green outside, red inside.",
    "similar": "food_pineapple",
    "ihint_ru": "Фрукты и ягоды",
-   "ihint_en": "Fruits and berries"
+   "ihint_en": "Fruits and berries",
+   "crop": "0.2,0.4"
   },
   {
    "id": "food_strawberry",
@@ -177,7 +184,8 @@
    "hint_en": "A red berry with seeds on the outside.",
    "similar": "food_cherry",
    "ihint_ru": "Фрукты и ягоды",
-   "ihint_en": "Fruits and berries"
+   "ihint_en": "Fruits and berries",
+   "crop": "0.6,0.4"
   },
   {
    "id": "food_cherry",
@@ -186,11 +194,12 @@
    "emoji": "🍒",
    "ru": "вишня",
    "en": "cherry",
-   "hint_ru": "Маленькая красная ягода с косточкой, часто парой.",
-   "hint_en": "A small red stone fruit, often in pairs.",
+   "hint_ru": "Маленькая красная ягода с косточкой.",
+   "hint_en": "A tiny red fruit with a stone.",
    "similar": "food_strawberry",
    "ihint_ru": "Фрукты и ягоды",
-   "ihint_en": "Fruits and berries"
+   "ihint_en": "Fruits and berries",
+   "crop": "0.6,0.6"
   },
   {
    "id": "food_peach",
@@ -199,11 +208,12 @@
    "emoji": "🍑",
    "ru": "персик",
    "en": "peach",
-   "hint_ru": "Сочный фрукт с бархатной кожицей и косточкой.",
-   "hint_en": "A juicy fruit with fuzzy skin and a stone.",
+   "hint_ru": "Сочный фрукт с мягкой кожицей и косточкой.",
+   "hint_en": "A juicy fruit with soft fuzzy skin.",
    "similar": "food_mango",
    "ihint_ru": "Фрукты и ягоды",
-   "ihint_en": "Fruits and berries"
+   "ihint_en": "Fruits and berries",
+   "crop": "0.6,0.4"
   },
   {
    "id": "food_pineapple",
@@ -212,11 +222,12 @@
    "emoji": "🍍",
    "ru": "ананас",
    "en": "pineapple",
-   "hint_ru": "Тропический фрукт с колючей коркой и хохолком.",
-   "hint_en": "A tropical fruit with spiky skin and a leafy top.",
+   "hint_ru": "Фрукт с колючей коркой и листьями сверху.",
+   "hint_en": "A fruit with spiky skin and leaves on top.",
    "similar": "food_mango",
    "ihint_ru": "Фрукты и ягоды",
-   "ihint_en": "Fruits and berries"
+   "ihint_en": "Fruits and berries",
+   "crop": "0.6,0.8"
   },
   {
    "id": "food_mango",
@@ -225,11 +236,12 @@
    "emoji": "🥭",
    "ru": "манго",
    "en": "mango",
-   "hint_ru": "Тропический фрукт с оранжевой сладкой мякотью.",
-   "hint_en": "A tropical fruit with sweet orange flesh.",
+   "hint_ru": "Сладкий оранжевый фрукт из тёплых стран.",
+   "hint_en": "A sweet orange fruit from warm lands.",
    "similar": "food_peach",
    "ihint_ru": "Фрукты и ягоды",
-   "ihint_en": "Fruits and berries"
+   "ihint_en": "Fruits and berries",
+   "crop": "0.6,0.6"
   },
   {
    "id": "food_kiwi",
@@ -242,7 +254,8 @@
    "hint_en": "A fuzzy brown fruit that is green inside.",
    "similar": "food_grapes",
    "ihint_ru": "Фрукты и ягоды",
-   "ihint_en": "Fruits and berries"
+   "ihint_en": "Fruits and berries",
+   "crop": "0.6,0.6"
   },
   {
    "id": "food_blueberries",
@@ -255,7 +268,8 @@
    "hint_en": "Small blue berries that grow in forests.",
    "similar": "food_grapes",
    "ihint_ru": "Фрукты и ягоды",
-   "ihint_en": "Fruits and berries"
+   "ihint_en": "Fruits and berries",
+   "crop": "0.6,0.4"
   },
   {
    "id": "food_tomato",
@@ -268,7 +282,8 @@
    "hint_en": "A red vegetable for salads and ketchup.",
    "similar": "food_pepper",
    "ihint_ru": "Овощи",
-   "ihint_en": "Vegetables"
+   "ihint_en": "Vegetables",
+   "crop": "0.6,0.8"
   },
   {
    "id": "food_cucumber",
@@ -281,7 +296,8 @@
    "hint_en": "A long green vegetable, often pickled.",
    "similar": "food_eggplant",
    "ihint_ru": "Овощи",
-   "ihint_en": "Vegetables"
+   "ihint_en": "Vegetables",
+   "crop": "0.6,0.4"
   },
   {
    "id": "food_carrot",
@@ -294,7 +310,8 @@
    "hint_en": "An orange root vegetable rabbits love.",
    "similar": "food_potato",
    "ihint_ru": "Овощи",
-   "ihint_en": "Vegetables"
+   "ihint_en": "Vegetables",
+   "crop": "0.6,0.4"
   },
   {
    "id": "food_potato",
@@ -307,7 +324,8 @@
    "hint_en": "A tuber used for mash and fries.",
    "similar": "food_carrot",
    "ihint_ru": "Овощи",
-   "ihint_en": "Vegetables"
+   "ihint_en": "Vegetables",
+   "crop": "0.6,0.6"
   },
   {
    "id": "food_corn",
@@ -316,11 +334,12 @@
    "emoji": "🌽",
    "ru": "кукуруза",
    "en": "corn",
-   "hint_ru": "Жёлтые зёрна на початке, из неё делают попкорн.",
-   "hint_en": "Yellow kernels on a cob, used for popcorn.",
+   "hint_ru": "Жёлтые зёрна на початке. Из них делают попкорн.",
+   "hint_en": "Yellow kernels on a cob. Popcorn is made from them.",
    "similar": "food_pepper",
    "ihint_ru": "Овощи",
-   "ihint_en": "Vegetables"
+   "ihint_en": "Vegetables",
+   "crop": "0.6,0.4"
   },
   {
    "id": "food_broccoli",
@@ -329,11 +348,12 @@
    "emoji": "🥦",
    "ru": "брокколи",
    "en": "broccoli",
-   "hint_ru": "Зелёная капуста, похожая на маленькое дерево.",
-   "hint_en": "A green vegetable that looks like a tiny tree.",
+   "hint_ru": "Зелёный овощ, похож на маленькое дерево.",
+   "hint_en": "A green vegetable like a tiny tree.",
    "similar": "food_cucumber",
    "ihint_ru": "Овощи",
-   "ihint_en": "Vegetables"
+   "ihint_en": "Vegetables",
+   "crop": "0.4,0.4"
   },
   {
    "id": "food_garlic",
@@ -342,11 +362,12 @@
    "emoji": "🧄",
    "ru": "чеснок",
    "en": "garlic",
-   "hint_ru": "Острые белые зубчики с сильным запахом.",
-   "hint_en": "Strong-smelling white cloves with a sharp taste.",
+   "hint_ru": "Белые зубчики с резким запахом.",
+   "hint_en": "White cloves with a strong smell.",
    "similar": "food_onion",
    "ihint_ru": "Овощи",
-   "ihint_en": "Vegetables"
+   "ihint_en": "Vegetables",
+   "crop": "0.6,0.4"
   },
   {
    "id": "food_onion",
@@ -359,7 +380,8 @@
    "hint_en": "A vegetable that makes you cry when you cut it.",
    "similar": "food_garlic",
    "ihint_ru": "Овощи",
-   "ihint_en": "Vegetables"
+   "ihint_en": "Vegetables",
+   "crop": "0.6,0.4"
   },
   {
    "id": "food_eggplant",
@@ -372,7 +394,8 @@
    "hint_en": "A purple vegetable often fried or baked.",
    "similar": "food_cucumber",
    "ihint_ru": "Овощи",
-   "ihint_en": "Vegetables"
+   "ihint_en": "Vegetables",
+   "crop": "0.6,0.4"
   },
   {
    "id": "food_mushroom",
@@ -381,11 +404,12 @@
    "emoji": "🍄",
    "ru": "гриб",
    "en": "mushroom",
-   "hint_ru": "Растёт в лесу после дождя, у него шляпка и ножка.",
-   "hint_en": "Grows in the woods after rain, has a cap and a stem.",
+   "hint_ru": "Растёт в лесу, есть шляпка и ножка.",
+   "hint_en": "Grows in the forest, has a cap and a stem.",
    "similar": "food_broccoli",
    "ihint_ru": "Овощи",
-   "ihint_en": "Vegetables"
+   "ihint_en": "Vegetables",
+   "crop": "0.4,0.4"
   },
   {
    "id": "food_pepper",
@@ -394,11 +418,12 @@
    "emoji": "🫑",
    "ru": "перец",
    "en": "bell pepper",
-   "hint_ru": "Сладкий овощ-«фонарик»: зелёный, красный или жёлтый.",
-   "hint_en": "A sweet hollow vegetable: green, red or yellow.",
+   "hint_ru": "Сладкий овощ: зелёный, красный или жёлтый.",
+   "hint_en": "A sweet vegetable: green, red or yellow.",
    "similar": "food_tomato",
    "ihint_ru": "Овощи",
-   "ihint_en": "Vegetables"
+   "ihint_en": "Vegetables",
+   "crop": "0.6,0.4"
   },
   {
    "id": "food_bread",
@@ -411,7 +436,8 @@
    "hint_en": "Baked from flour and cut into slices.",
    "similar": "food_croissant",
    "ihint_ru": "Блюда и выпечка",
-   "ihint_en": "Dishes and baked goods"
+   "ihint_en": "Dishes and baked goods",
+   "crop": "0.8,0.6"
   },
   {
    "id": "food_croissant",
@@ -424,7 +450,8 @@
    "hint_en": "A flaky French pastry shaped like a crescent.",
    "similar": "food_bread",
    "ihint_ru": "Блюда и выпечка",
-   "ihint_en": "Dishes and baked goods"
+   "ihint_en": "Dishes and baked goods",
+   "crop": "0.2,0.6"
   },
   {
    "id": "food_pancakes",
@@ -433,11 +460,12 @@
    "emoji": "🥞",
    "ru": "блины",
    "en": "pancakes",
-   "hint_ru": "Тонкие или пышные, жарят на сковороде, едят со сметаной или мёдом.",
-   "hint_en": "Flat cakes cooked in a pan, served with syrup or honey.",
+   "hint_ru": "Тонкие лепёшки со сковородки, едят со сметаной или мёдом.",
+   "hint_en": "Thin round cakes from a pan, eaten with syrup.",
    "similar": "food_fried_egg",
    "ihint_ru": "Блюда и выпечка",
-   "ihint_en": "Dishes and baked goods"
+   "ihint_en": "Dishes and baked goods",
+   "crop": "0.2,0.6"
   },
   {
    "id": "food_pizza",
@@ -446,11 +474,12 @@
    "emoji": "🍕",
    "ru": "пицца",
    "en": "pizza",
-   "hint_ru": "Итальянская лепёшка с сыром и томатом, режут треугольниками.",
-   "hint_en": "An Italian flatbread with cheese and tomato, cut into slices.",
+   "hint_ru": "Круглая лепёшка с сыром и томатом.",
+   "hint_en": "A round flatbread with cheese and tomato.",
    "similar": "food_sandwich",
    "ihint_ru": "Блюда и выпечка",
-   "ihint_en": "Dishes and baked goods"
+   "ihint_en": "Dishes and baked goods",
+   "crop": "0.8,0.4"
   },
   {
    "id": "food_hamburger",
@@ -463,7 +492,8 @@
    "hint_en": "A meat patty in a round bun.",
    "similar": "food_hot_dog",
    "ihint_ru": "Блюда и выпечка",
-   "ihint_en": "Dishes and baked goods"
+   "ihint_en": "Dishes and baked goods",
+   "crop": "0.4,0.6"
   },
   {
    "id": "food_hot_dog",
@@ -476,7 +506,8 @@
    "hint_en": "A sausage in a long bun with mustard.",
    "similar": "food_hamburger",
    "ihint_ru": "Блюда и выпечка",
-   "ihint_en": "Dishes and baked goods"
+   "ihint_en": "Dishes and baked goods",
+   "crop": "0.2,0.6"
   },
   {
    "id": "food_sandwich",
@@ -485,11 +516,12 @@
    "emoji": "🥪",
    "ru": "бутерброд",
    "en": "sandwich",
-   "hint_ru": "Хлеб, а сверху или между ломтиками сыр, колбаса, овощи.",
-   "hint_en": "Bread with cheese, ham or veggies on or between slices.",
+   "hint_ru": "Хлеб, а между ломтиками сыр или колбаса.",
+   "hint_en": "Bread with cheese or ham inside.",
    "similar": "food_hamburger",
    "ihint_ru": "Блюда и выпечка",
-   "ihint_en": "Dishes and baked goods"
+   "ihint_en": "Dishes and baked goods",
+   "crop": "0.2,0.6"
   },
   {
    "id": "food_spaghetti",
@@ -502,7 +534,8 @@
    "hint_en": "Long thin pasta, often with sauce.",
    "similar": "food_soup",
    "ihint_ru": "Блюда и выпечка",
-   "ihint_en": "Dishes and baked goods"
+   "ihint_en": "Dishes and baked goods",
+   "crop": "0.8,0.6"
   },
   {
    "id": "food_sushi",
@@ -511,11 +544,12 @@
    "emoji": "🍣",
    "ru": "суши",
    "en": "sushi",
-   "hint_ru": "Японское блюдо: рис с рыбой, едят палочками.",
-   "hint_en": "A Japanese dish of rice and fish, eaten with chopsticks.",
+   "hint_ru": "Японская еда: рис и рыба.",
+   "hint_en": "Japanese food: rice and fish.",
    "similar": "food_dumplings",
    "ihint_ru": "Блюда и выпечка",
-   "ihint_en": "Dishes and baked goods"
+   "ihint_en": "Dishes and baked goods",
+   "crop": "0.6,0.4"
   },
   {
    "id": "food_dumplings",
@@ -528,7 +562,8 @@
    "hint_en": "Dough with meat inside, usually boiled.",
    "similar": "food_sushi",
    "ihint_ru": "Блюда и выпечка",
-   "ihint_en": "Dishes and baked goods"
+   "ihint_en": "Dishes and baked goods",
+   "crop": "0.8,0.6"
   },
   {
    "id": "food_soup",
@@ -541,7 +576,8 @@
    "hint_en": "A hot liquid dish eaten with a spoon.",
    "similar": "food_spaghetti",
    "ihint_ru": "Блюда и выпечка",
-   "ihint_en": "Dishes and baked goods"
+   "ihint_en": "Dishes and baked goods",
+   "crop": "0.6,0.4"
   },
   {
    "id": "food_fried_egg",
@@ -554,7 +590,8 @@
    "hint_en": "Eggs fried in a pan for breakfast.",
    "similar": "food_pancakes",
    "ihint_ru": "Блюда и выпечка",
-   "ihint_en": "Dishes and baked goods"
+   "ihint_en": "Dishes and baked goods",
+   "crop": "0.2,0.6"
   },
   {
    "id": "food_cheese",
@@ -567,7 +604,8 @@
    "hint_en": "Made from milk, sometimes has holes.",
    "similar": "food_sandwich",
    "ihint_ru": "Блюда и выпечка",
-   "ihint_en": "Dishes and baked goods"
+   "ihint_en": "Dishes and baked goods",
+   "crop": "0.8,0.6"
   },
   {
    "id": "food_fries",
@@ -580,7 +618,8 @@
    "hint_en": "Potato sticks deep-fried in oil.",
    "similar": "food_hamburger",
    "ihint_ru": "Блюда и выпечка",
-   "ihint_en": "Dishes and baked goods"
+   "ihint_en": "Dishes and baked goods",
+   "crop": "0.6,0.2"
   },
   {
    "id": "food_cake",
@@ -593,7 +632,8 @@
    "hint_en": "A sweet dessert with candles for birthdays.",
    "similar": "food_cupcake",
    "ihint_ru": "Сладкое",
-   "ihint_en": "Sweets"
+   "ihint_en": "Sweets",
+   "crop": "0.6,0.8"
   },
   {
    "id": "food_ice_cream",
@@ -602,11 +642,12 @@
    "emoji": "🍦",
    "ru": "мороженое",
    "en": "ice cream",
-   "hint_ru": "Холодный сладкий десерт в рожке или стаканчике.",
-   "hint_en": "A cold sweet treat in a cone or cup.",
+   "hint_ru": "Холодное сладкое лакомство в рожке.",
+   "hint_en": "A cold sweet treat in a cone.",
    "similar": "food_cake",
    "ihint_ru": "Сладкое",
-   "ihint_en": "Sweets"
+   "ihint_en": "Sweets",
+   "crop": "0.6,0.6"
   },
   {
    "id": "food_doughnut",
@@ -619,7 +660,8 @@
    "hint_en": "A fried ring of dough, often glazed.",
    "similar": "food_cupcake",
    "ihint_ru": "Сладкое",
-   "ihint_en": "Sweets"
+   "ihint_en": "Sweets",
+   "crop": "0.8,0.6"
   },
   {
    "id": "food_cookie",
@@ -628,11 +670,12 @@
    "emoji": "🍪",
    "ru": "печенье",
    "en": "cookie",
-   "hint_ru": "Маленькое сладкое изделие, хрустит, часто с шоколадом.",
-   "hint_en": "A small crunchy sweet, often with chocolate chips.",
+   "hint_ru": "Маленькая хрустящая сладость к чаю.",
+   "hint_en": "A small crunchy sweet snack.",
    "similar": "food_doughnut",
    "ihint_ru": "Сладкое",
-   "ihint_en": "Sweets"
+   "ihint_en": "Sweets",
+   "crop": "0.2,0.4"
   },
   {
    "id": "food_chocolate",
@@ -645,7 +688,8 @@
    "hint_en": "A cocoa sweet sold in bars.",
    "similar": "food_candy",
    "ihint_ru": "Сладкое",
-   "ihint_en": "Sweets"
+   "ihint_en": "Sweets",
+   "crop": "0.4,0.8"
   },
   {
    "id": "food_candy",
@@ -658,7 +702,8 @@
    "hint_en": "A sweet in a wrapper.",
    "similar": "food_chocolate",
    "ihint_ru": "Сладкое",
-   "ihint_en": "Sweets"
+   "ihint_en": "Sweets",
+   "crop": "0.6,0.4"
   },
   {
    "id": "food_honey",
@@ -671,7 +716,8 @@
    "hint_en": "Sweet and thick, made by bees.",
    "similar": "food_chocolate",
    "ihint_ru": "Сладкое",
-   "ihint_en": "Sweets"
+   "ihint_en": "Sweets",
+   "crop": "0.4,0.4"
   },
   {
    "id": "food_cupcake",
@@ -684,7 +730,8 @@
    "hint_en": "A small cake topped with cream.",
    "similar": "food_cake",
    "ihint_ru": "Сладкое",
-   "ihint_en": "Sweets"
+   "ihint_en": "Sweets",
+   "crop": "0.6,0.4"
   },
   {
    "id": "food_coffee",
@@ -697,7 +744,8 @@
    "hint_en": "A hot energizing drink made from beans.",
    "similar": "food_tea",
    "ihint_ru": "Напитки",
-   "ihint_en": "Drinks"
+   "ihint_en": "Drinks",
+   "crop": "0.4,0.4"
   },
   {
    "id": "food_tea",
@@ -710,7 +758,8 @@
    "hint_en": "A hot drink made from leaves.",
    "similar": "food_coffee",
    "ihint_ru": "Напитки",
-   "ihint_en": "Drinks"
+   "ihint_en": "Drinks",
+   "crop": "0.2,0.8"
   },
   {
    "id": "food_milk",
@@ -723,7 +772,8 @@
    "hint_en": "A white drink that comes from cows.",
    "similar": "food_coffee",
    "ihint_ru": "Напитки",
-   "ihint_en": "Drinks"
+   "ihint_en": "Drinks",
+   "crop": "0.8,0.8"
   },
   {
    "id": "animals_dog",
@@ -732,11 +782,12 @@
    "emoji": "🐕",
    "ru": "собака",
    "en": "dog",
-   "hint_ru": "Верный друг человека, лает и охраняет дом.",
-   "hint_en": "Man's loyal friend that barks and guards the house.",
+   "hint_ru": "Верный друг человека: лает и сторожит дом.",
+   "hint_en": "A person's loyal friend that barks.",
    "similar": "animals_cat",
    "ihint_ru": "Домашние и фермерские",
-   "ihint_en": "Pets and farm animals"
+   "ihint_en": "Pets and farm animals",
+   "crop": "0.4,0.2"
   },
   {
    "id": "animals_cat",
@@ -749,7 +800,8 @@
    "hint_en": "Purrs, catches mice and loves to sleep.",
    "similar": "animals_dog",
    "ihint_ru": "Домашние и фермерские",
-   "ihint_en": "Pets and farm animals"
+   "ihint_en": "Pets and farm animals",
+   "crop": "0.8,0.6"
   },
   {
    "id": "animals_cow",
@@ -762,7 +814,8 @@
    "hint_en": "Gives milk and says \"moo\".",
    "similar": "animals_pig",
    "ihint_ru": "Домашние и фермерские",
-   "ihint_en": "Pets and farm animals"
+   "ihint_en": "Pets and farm animals",
+   "crop": "0.6,0.4"
   },
   {
    "id": "animals_pig",
@@ -775,7 +828,8 @@
    "hint_en": "Pink, with a snout, says \"oink\".",
    "similar": "animals_cow",
    "ihint_ru": "Домашние и фермерские",
-   "ihint_en": "Pets and farm animals"
+   "ihint_en": "Pets and farm animals",
+   "crop": "0.4,0.4"
   },
   {
    "id": "animals_horse",
@@ -788,7 +842,8 @@
    "hint_en": "You ride it; it neighs.",
    "similar": "animals_zebra",
    "ihint_ru": "Домашние и фермерские",
-   "ihint_en": "Pets and farm animals"
+   "ihint_en": "Pets and farm animals",
+   "crop": "0.4,0.4"
   },
   {
    "id": "animals_sheep",
@@ -801,7 +856,8 @@
    "hint_en": "Its wool is used for sweaters.",
    "similar": "animals_goat",
    "ihint_ru": "Домашние и фермерские",
-   "ihint_en": "Pets and farm animals"
+   "ihint_en": "Pets and farm animals",
+   "crop": "0.4,0.6"
   },
   {
    "id": "animals_goat",
@@ -814,7 +870,8 @@
    "hint_en": "Horned, with a beard, gives milk.",
    "similar": "animals_sheep",
    "ihint_ru": "Домашние и фермерские",
-   "ihint_en": "Pets and farm animals"
+   "ihint_en": "Pets and farm animals",
+   "crop": "0.4,0.4"
   },
   {
    "id": "animals_chicken",
@@ -827,7 +884,8 @@
    "hint_en": "A bird that lays eggs.",
    "similar": "animals_duck",
    "ihint_ru": "Домашние и фермерские",
-   "ihint_en": "Pets and farm animals"
+   "ihint_en": "Pets and farm animals",
+   "crop": "0.4,0.4"
   },
   {
    "id": "animals_rabbit",
@@ -840,7 +898,8 @@
    "hint_en": "Long ears, loves carrots.",
    "similar": "animals_hamster",
    "ihint_ru": "Домашние и фермерские",
-   "ihint_en": "Pets and farm animals"
+   "ihint_en": "Pets and farm animals",
+   "crop": "0.8,0.6"
   },
   {
    "id": "animals_hamster",
@@ -853,7 +912,8 @@
    "hint_en": "A small pet that stuffs food in its cheeks.",
    "similar": "animals_mouse",
    "ihint_ru": "Домашние и фермерские",
-   "ihint_en": "Pets and farm animals"
+   "ihint_en": "Pets and farm animals",
+   "crop": "0.4,0.8"
   },
   {
    "id": "animals_mouse",
@@ -866,7 +926,8 @@
    "hint_en": "A small grey rodent afraid of cats.",
    "similar": "animals_hamster",
    "ihint_ru": "Домашние и фермерские",
-   "ihint_en": "Pets and farm animals"
+   "ihint_en": "Pets and farm animals",
+   "crop": "0.6,0.6"
   },
   {
    "id": "animals_lion",
@@ -879,7 +940,8 @@
    "hint_en": "The king of beasts with a mane.",
    "similar": "animals_tiger",
    "ihint_ru": "Дикие звери",
-   "ihint_en": "Wild animals"
+   "ihint_en": "Wild animals",
+   "crop": "0.6,0.2"
   },
   {
    "id": "animals_tiger",
@@ -892,7 +954,8 @@
    "hint_en": "A big striped cat.",
    "similar": "animals_lion",
    "ihint_ru": "Дикие звери",
-   "ihint_en": "Wild animals"
+   "ihint_en": "Wild animals",
+   "crop": "0.6,0.8"
   },
   {
    "id": "animals_elephant",
@@ -905,7 +968,8 @@
    "hint_en": "A huge animal with a trunk.",
    "similar": "animals_hippo",
    "ihint_ru": "Дикие звери",
-   "ihint_en": "Wild animals"
+   "ihint_en": "Wild animals",
+   "crop": "0.8,0.6"
   },
   {
    "id": "animals_giraffe",
@@ -918,7 +982,8 @@
    "hint_en": "The animal with the longest neck.",
    "similar": "animals_zebra",
    "ihint_ru": "Дикие звери",
-   "ihint_en": "Wild animals"
+   "ihint_en": "Wild animals",
+   "crop": "0.4,0.8"
   },
   {
    "id": "animals_zebra",
@@ -931,7 +996,8 @@
    "hint_en": "A horse-like animal with black and white stripes.",
    "similar": "animals_horse",
    "ihint_ru": "Дикие звери",
-   "ihint_en": "Wild animals"
+   "ihint_en": "Wild animals",
+   "crop": "0.6,0.6"
   },
   {
    "id": "animals_monkey",
@@ -944,7 +1010,8 @@
    "hint_en": "Climbs trees well and loves bananas.",
    "similar": "animals_gorilla",
    "ihint_ru": "Дикие звери",
-   "ihint_en": "Wild animals"
+   "ihint_en": "Wild animals",
+   "crop": "0.4,0.6"
   },
   {
    "id": "animals_gorilla",
@@ -957,7 +1024,8 @@
    "hint_en": "The biggest ape.",
    "similar": "animals_monkey",
    "ihint_ru": "Дикие звери",
-   "ihint_en": "Wild animals"
+   "ihint_en": "Wild animals",
+   "crop": "0.8,0.8"
   },
   {
    "id": "animals_bear",
@@ -970,7 +1038,8 @@
    "hint_en": "A big forest animal that sleeps all winter.",
    "similar": "animals_panda",
    "ihint_ru": "Дикие звери",
-   "ihint_en": "Wild animals"
+   "ihint_en": "Wild animals",
+   "crop": "0.8,0.8"
   },
   {
    "id": "animals_panda",
@@ -983,7 +1052,8 @@
    "hint_en": "A black and white bear that eats bamboo.",
    "similar": "animals_bear",
    "ihint_ru": "Дикие звери",
-   "ihint_en": "Wild animals"
+   "ihint_en": "Wild animals",
+   "crop": "0.6,0.2"
   },
   {
    "id": "animals_wolf",
@@ -996,7 +1066,8 @@
    "hint_en": "A grey predator that howls at the moon.",
    "similar": "animals_fox",
    "ihint_ru": "Дикие звери",
-   "ihint_en": "Wild animals"
+   "ihint_en": "Wild animals",
+   "crop": "0.4,0.8"
   },
   {
    "id": "animals_fox",
@@ -1009,7 +1080,8 @@
    "hint_en": "Red, cunning and with a fluffy tail.",
    "similar": "animals_wolf",
    "ihint_ru": "Дикие звери",
-   "ihint_en": "Wild animals"
+   "ihint_en": "Wild animals",
+   "crop": "0.4,0.8"
   },
   {
    "id": "animals_kangaroo",
@@ -1022,7 +1094,8 @@
    "hint_en": "Hops and carries its baby in a pouch.",
    "similar": "animals_koala",
    "ihint_ru": "Дикие звери",
-   "ihint_en": "Wild animals"
+   "ihint_en": "Wild animals",
+   "crop": "0.6,0.8"
   },
   {
    "id": "animals_koala",
@@ -1031,11 +1104,12 @@
    "emoji": "🐨",
    "ru": "коала",
    "en": "koala",
-   "hint_ru": "Сонный зверёк из Австралии, ест эвкалипт.",
-   "hint_en": "A sleepy Australian animal that eats eucalyptus.",
+   "hint_ru": "Сонный зверёк из Австралии, ест листья эвкалипта.",
+   "hint_en": "A sleepy Australian animal that eats leaves.",
    "similar": "animals_panda",
    "ihint_ru": "Дикие звери",
-   "ihint_en": "Wild animals"
+   "ihint_en": "Wild animals",
+   "crop": "0.6,0.2"
   },
   {
    "id": "animals_camel",
@@ -1048,7 +1122,8 @@
    "hint_en": "Lives in the desert and has humps.",
    "similar": "animals_giraffe",
    "ihint_ru": "Дикие звери",
-   "ihint_en": "Wild animals"
+   "ihint_en": "Wild animals",
+   "crop": "0.6,0.6"
   },
   {
    "id": "animals_hippo",
@@ -1061,7 +1136,8 @@
    "hint_en": "A heavy animal that spends the day in water.",
    "similar": "animals_rhino",
    "ihint_ru": "Дикие звери",
-   "ihint_en": "Wild animals"
+   "ihint_en": "Wild animals",
+   "crop": "0.8,0.6"
   },
   {
    "id": "animals_rhino",
@@ -1070,11 +1146,12 @@
    "emoji": "🦏",
    "ru": "носорог",
    "en": "rhino",
-   "hint_ru": "Толстокожий зверь с рогом на носу.",
-   "hint_en": "A thick-skinned animal with a horn on its nose.",
+   "hint_ru": "Большой зверь с рогом на носу.",
+   "hint_en": "A big animal with a horn on its nose.",
    "similar": "animals_hippo",
    "ihint_ru": "Дикие звери",
-   "ihint_en": "Wild animals"
+   "ihint_en": "Wild animals",
+   "crop": "0.2,0.4"
   },
   {
    "id": "animals_hedgehog",
@@ -1087,7 +1164,8 @@
    "hint_en": "A small animal covered in spines.",
    "similar": "animals_squirrel",
    "ihint_ru": "Дикие звери",
-   "ihint_en": "Wild animals"
+   "ihint_en": "Wild animals",
+   "crop": "0.6,0.4"
   },
   {
    "id": "animals_squirrel",
@@ -1100,7 +1178,8 @@
    "hint_en": "Jumps in trees and collects nuts.",
    "similar": "animals_hedgehog",
    "ihint_ru": "Дикие звери",
-   "ihint_en": "Wild animals"
+   "ihint_en": "Wild animals",
+   "crop": "0.6,0.4"
   },
   {
    "id": "animals_deer",
@@ -1113,7 +1192,8 @@
    "hint_en": "A forest animal with branching antlers.",
    "similar": "animals_camel",
    "ihint_ru": "Дикие звери",
-   "ihint_en": "Wild animals"
+   "ihint_en": "Wild animals",
+   "crop": "0.2,0.8"
   },
   {
    "id": "animals_eagle",
@@ -1126,7 +1206,8 @@
    "hint_en": "A large bird of prey that flies high.",
    "similar": "animals_owl",
    "ihint_ru": "Птицы",
-   "ihint_en": "Birds"
+   "ihint_en": "Birds",
+   "crop": "0.8,0.2"
   },
   {
    "id": "animals_owl",
@@ -1139,7 +1220,8 @@
    "hint_en": "A night bird with big eyes that hoots.",
    "similar": "animals_eagle",
    "ihint_ru": "Птицы",
-   "ihint_en": "Birds"
+   "ihint_en": "Birds",
+   "crop": "0.8,0.8"
   },
   {
    "id": "animals_penguin",
@@ -1148,11 +1230,12 @@
    "emoji": "🐧",
    "ru": "пингвин",
    "en": "penguin",
-   "hint_ru": "Птица во «фраке», не летает, живёт во льдах.",
-   "hint_en": "A bird in a \"tuxedo\" that can't fly and lives on ice.",
+   "hint_ru": "Птица, которая не летает и живёт во льдах.",
+   "hint_en": "A bird that can't fly and lives on ice.",
    "similar": "animals_duck",
    "ihint_ru": "Птицы",
-   "ihint_en": "Birds"
+   "ihint_en": "Birds",
+   "crop": "0.6,0.4"
   },
   {
    "id": "animals_parrot",
@@ -1165,7 +1248,8 @@
    "hint_en": "A bright bird that can repeat words.",
    "similar": "animals_peacock",
    "ihint_ru": "Птицы",
-   "ihint_en": "Birds"
+   "ihint_en": "Birds",
+   "crop": "0.4,0.6"
   },
   {
    "id": "animals_duck",
@@ -1178,7 +1262,8 @@
    "hint_en": "Swims in ponds and quacks.",
    "similar": "animals_swan",
    "ihint_ru": "Птицы",
-   "ihint_en": "Birds"
+   "ihint_en": "Birds",
+   "crop": "0.6,0.4"
   },
   {
    "id": "animals_swan",
@@ -1191,7 +1276,8 @@
    "hint_en": "A white bird with a long curved neck.",
    "similar": "animals_duck",
    "ihint_ru": "Птицы",
-   "ihint_en": "Birds"
+   "ihint_en": "Birds",
+   "crop": "0.6,0.8"
   },
   {
    "id": "animals_flamingo",
@@ -1204,7 +1290,8 @@
    "hint_en": "A pink bird that stands on one leg.",
    "similar": "animals_swan",
    "ihint_ru": "Птицы",
-   "ihint_en": "Birds"
+   "ihint_en": "Birds",
+   "crop": "0.5,0.5"
   },
   {
    "id": "animals_peacock",
@@ -1217,7 +1304,8 @@
    "hint_en": "A bird with a huge beautiful fan tail.",
    "similar": "animals_parrot",
    "ihint_ru": "Птицы",
-   "ihint_en": "Birds"
+   "ihint_en": "Birds",
+   "crop": "0.8,0.6"
   },
   {
    "id": "animals_fish",
@@ -1230,7 +1318,8 @@
    "hint_en": "Lives in water and breathes through gills.",
    "similar": "animals_shark",
    "ihint_ru": "Морские животные",
-   "ihint_en": "Sea creatures"
+   "ihint_en": "Sea creatures",
+   "crop": "0.4,0.6"
   },
   {
    "id": "animals_shark",
@@ -1243,7 +1332,8 @@
    "hint_en": "A dangerous sea predator with sharp teeth.",
    "similar": "animals_dolphin",
    "ihint_ru": "Морские животные",
-   "ihint_en": "Sea creatures"
+   "ihint_en": "Sea creatures",
+   "crop": "0.4,0.6"
   },
   {
    "id": "animals_dolphin",
@@ -1256,7 +1346,8 @@
    "hint_en": "A smart sea animal that loves to play.",
    "similar": "animals_whale",
    "ihint_ru": "Морские животные",
-   "ihint_en": "Sea creatures"
+   "ihint_en": "Sea creatures",
+   "crop": "0.6,0.4"
   },
   {
    "id": "animals_whale",
@@ -1269,7 +1360,8 @@
    "hint_en": "The largest animal on the planet.",
    "similar": "animals_dolphin",
    "ihint_ru": "Морские животные",
-   "ihint_en": "Sea creatures"
+   "ihint_en": "Sea creatures",
+   "crop": "0.8,0.4"
   },
   {
    "id": "animals_octopus",
@@ -1282,7 +1374,8 @@
    "hint_en": "It has eight tentacles.",
    "similar": "animals_crab",
    "ihint_ru": "Морские животные",
-   "ihint_en": "Sea creatures"
+   "ihint_en": "Sea creatures",
+   "crop": "0.6,0.6"
   },
   {
    "id": "animals_crab",
@@ -1295,7 +1388,8 @@
    "hint_en": "Walks sideways and has claws.",
    "similar": "animals_octopus",
    "ihint_ru": "Морские животные",
-   "ihint_en": "Sea creatures"
+   "ihint_en": "Sea creatures",
+   "crop": "0.8,0.6"
   },
   {
    "id": "animals_turtle",
@@ -1308,7 +1402,8 @@
    "hint_en": "Slow and carries its shell on its back.",
    "similar": "animals_frog",
    "ihint_ru": "Рептилии и земноводные",
-   "ihint_en": "Reptiles and amphibians"
+   "ihint_en": "Reptiles and amphibians",
+   "crop": "0.8,0.4"
   },
   {
    "id": "animals_crocodile",
@@ -1318,10 +1413,11 @@
    "ru": "крокодил",
    "en": "crocodile",
    "hint_ru": "Зелёный хищник с огромной пастью, живёт в реке.",
-   "hint_en": "A green predator with huge jaws that lives in rivers.",
+   "hint_en": "A green animal with huge jaws in a river.",
    "similar": "animals_snake",
    "ihint_ru": "Рептилии и земноводные",
-   "ihint_en": "Reptiles and amphibians"
+   "ihint_en": "Reptiles and amphibians",
+   "crop": "0.8,0.4"
   },
   {
    "id": "animals_snake",
@@ -1334,7 +1430,8 @@
    "hint_en": "Long, without legs, hisses.",
    "similar": "animals_crocodile",
    "ihint_ru": "Рептилии и земноводные",
-   "ihint_en": "Reptiles and amphibians"
+   "ihint_en": "Reptiles and amphibians",
+   "crop": "0.6,0.8"
   },
   {
    "id": "animals_frog",
@@ -1347,7 +1444,8 @@
    "hint_en": "Green, jumps and croaks.",
    "similar": "animals_turtle",
    "ihint_ru": "Рептилии и земноводные",
-   "ihint_en": "Reptiles and amphibians"
+   "ihint_en": "Reptiles and amphibians",
+   "crop": "0.4,0.4"
   },
   {
    "id": "animals_butterfly",
@@ -1360,7 +1458,8 @@
    "hint_en": "An insect with colourful wings.",
    "similar": "animals_bee",
    "ihint_ru": "Насекомые",
-   "ihint_en": "Insects"
+   "ihint_en": "Insects",
+   "crop": "0.2,0.4"
   },
   {
    "id": "animals_bee",
@@ -1373,7 +1472,8 @@
    "hint_en": "Buzzes, makes honey and can sting.",
    "similar": "animals_butterfly",
    "ihint_ru": "Насекомые",
-   "ihint_en": "Insects"
+   "ihint_en": "Insects",
+   "crop": "0.6,0.6"
   },
   {
    "id": "home_bed",
@@ -1386,7 +1486,8 @@
    "hint_en": "You sleep on it.",
    "similar": "home_sofa",
    "ihint_ru": "Мебель и комната",
-   "ihint_en": "Furniture and rooms"
+   "ihint_en": "Furniture and rooms",
+   "crop": "0.2,0.4"
   },
   {
    "id": "home_sofa",
@@ -1399,7 +1500,8 @@
    "hint_en": "A soft seat for the whole family.",
    "similar": "home_chair",
    "ihint_ru": "Мебель и комната",
-   "ihint_en": "Furniture and rooms"
+   "ihint_en": "Furniture and rooms",
+   "crop": "0.8,0.6"
   },
   {
    "id": "home_chair",
@@ -1412,7 +1514,8 @@
    "hint_en": "You sit on it at the table.",
    "similar": "home_sofa",
    "ihint_ru": "Мебель и комната",
-   "ihint_en": "Furniture and rooms"
+   "ihint_en": "Furniture and rooms",
+   "crop": "0.6,0.6"
   },
   {
    "id": "home_door",
@@ -1425,7 +1528,8 @@
    "hint_en": "You walk through it into a room.",
    "similar": "home_window",
    "ihint_ru": "Мебель и комната",
-   "ihint_en": "Furniture and rooms"
+   "ihint_en": "Furniture and rooms",
+   "crop": "0.6,0.4"
   },
   {
    "id": "home_window",
@@ -1438,7 +1542,8 @@
    "hint_en": "You look outside through it.",
    "similar": "home_door",
    "ihint_ru": "Мебель и комната",
-   "ihint_en": "Furniture and rooms"
+   "ihint_en": "Furniture and rooms",
+   "crop": "0.8,0.2"
   },
   {
    "id": "home_mirror",
@@ -1451,7 +1556,8 @@
    "hint_en": "You see yourself in it.",
    "similar": "home_picture",
    "ihint_ru": "Мебель и комната",
-   "ihint_en": "Furniture and rooms"
+   "ihint_en": "Furniture and rooms",
+   "crop": "0.6,0.2"
   },
   {
    "id": "home_picture",
@@ -1464,7 +1570,8 @@
    "hint_en": "Hangs on a wall in a frame.",
    "similar": "home_mirror",
    "ihint_ru": "Мебель и комната",
-   "ihint_en": "Furniture and rooms"
+   "ihint_en": "Furniture and rooms",
+   "crop": "0.2,0.4"
   },
   {
    "id": "home_bulb",
@@ -1477,7 +1584,8 @@
    "hint_en": "Shines when you turn on the light.",
    "similar": "home_candle",
    "ihint_ru": "Мебель и комната",
-   "ihint_en": "Furniture and rooms"
+   "ihint_en": "Furniture and rooms",
+   "crop": "0.6,0.8"
   },
   {
    "id": "home_candle",
@@ -1490,7 +1598,8 @@
    "hint_en": "Burns with a small flame and melts wax.",
    "similar": "home_bulb",
    "ihint_ru": "Мебель и комната",
-   "ihint_en": "Furniture and rooms"
+   "ihint_en": "Furniture and rooms",
+   "crop": "0.6,0.6"
   },
   {
    "id": "home_alarm",
@@ -1503,7 +1612,8 @@
    "hint_en": "Rings in the morning to wake you up.",
    "similar": "home_bulb",
    "ihint_ru": "Мебель и комната",
-   "ihint_en": "Furniture and rooms"
+   "ihint_en": "Furniture and rooms",
+   "crop": "0.4,0.4"
   },
   {
    "id": "home_houseplant",
@@ -1516,7 +1626,8 @@
    "hint_en": "Grows in a pot on the windowsill.",
    "similar": "home_picture",
    "ihint_ru": "Мебель и комната",
-   "ihint_en": "Furniture and rooms"
+   "ihint_en": "Furniture and rooms",
+   "crop": "0.4,0.4"
   },
   {
    "id": "home_spoon",
@@ -1529,7 +1640,8 @@
    "hint_en": "You eat soup with it.",
    "similar": "home_fork",
    "ihint_ru": "Кухня",
-   "ihint_en": "Kitchen"
+   "ihint_en": "Kitchen",
+   "crop": "0.4,0.6"
   },
   {
    "id": "home_fork",
@@ -1542,7 +1654,8 @@
    "hint_en": "It has prongs to pick up food.",
    "similar": "home_spoon",
    "ihint_ru": "Кухня",
-   "ihint_en": "Kitchen"
+   "ihint_en": "Kitchen",
+   "crop": "0.5,0.5"
   },
   {
    "id": "home_knife",
@@ -1556,7 +1669,8 @@
    "similar": "home_fork",
    "ihint_ru": "Кухня",
    "ihint_en": "Kitchen",
-   "nokids": true
+   "nokids": true,
+   "crop": "0.4,0.4"
   },
   {
    "id": "home_plate",
@@ -1569,7 +1683,8 @@
    "hint_en": "You put food on it.",
    "similar": "home_bowl",
    "ihint_ru": "Кухня",
-   "ihint_en": "Kitchen"
+   "ihint_en": "Kitchen",
+   "crop": "0.4,0.4"
   },
   {
    "id": "home_bowl",
@@ -1582,7 +1697,8 @@
    "hint_en": "A deep dish for porridge or cereal.",
    "similar": "home_plate",
    "ihint_ru": "Кухня",
-   "ihint_en": "Kitchen"
+   "ihint_en": "Kitchen",
+   "crop": "0.4,0.4"
   },
   {
    "id": "home_teapot",
@@ -1595,7 +1711,8 @@
    "hint_en": "You brew tea in it.",
    "similar": "home_jar",
    "ihint_ru": "Кухня",
-   "ihint_en": "Kitchen"
+   "ihint_en": "Kitchen",
+   "crop": "0.6,0.4"
   },
   {
    "id": "home_jar",
@@ -1608,7 +1725,8 @@
    "hint_en": "A glass container for jam.",
    "similar": "home_teapot",
    "ihint_ru": "Кухня",
-   "ihint_en": "Kitchen"
+   "ihint_en": "Kitchen",
+   "crop": "0.4,0.4"
   },
   {
    "id": "home_salt",
@@ -1621,7 +1739,8 @@
    "hint_en": "White grains; food is bland without it.",
    "similar": "home_jar",
    "ihint_ru": "Кухня",
-   "ihint_en": "Kitchen"
+   "ihint_en": "Kitchen",
+   "crop": "0.6,0.6"
   },
   {
    "id": "home_ice",
@@ -1634,7 +1753,8 @@
    "hint_en": "Frozen water you put in drinks.",
    "similar": "home_salt",
    "ihint_ru": "Кухня",
-   "ihint_en": "Kitchen"
+   "ihint_en": "Kitchen",
+   "crop": "0.4,0.6"
   },
   {
    "id": "home_chopsticks",
@@ -1647,7 +1767,8 @@
    "hint_en": "Two sticks used for eating in Asia.",
    "similar": "home_fork",
    "ihint_ru": "Кухня",
-   "ihint_en": "Kitchen"
+   "ihint_en": "Kitchen",
+   "crop": "0.5,0.5"
   },
   {
    "id": "home_toilet",
@@ -1660,7 +1781,8 @@
    "hint_en": "The seat in the bathroom you flush.",
    "similar": "home_bathtub",
    "ihint_ru": "Чистота и гигиена",
-   "ihint_en": "Washing and hygiene"
+   "ihint_en": "Washing and hygiene",
+   "crop": "0.6,0.6"
   },
   {
    "id": "home_bathtub",
@@ -1673,7 +1795,8 @@
    "hint_en": "You lie in warm bubbly water in it.",
    "similar": "home_shower",
    "ihint_ru": "Чистота и гигиена",
-   "ihint_en": "Washing and hygiene"
+   "ihint_en": "Washing and hygiene",
+   "crop": "0.6,0.4"
   },
   {
    "id": "home_shower",
@@ -1686,7 +1809,8 @@
    "hint_en": "Water pours from above while you wash.",
    "similar": "home_bathtub",
    "ihint_ru": "Чистота и гигиена",
-   "ihint_en": "Washing and hygiene"
+   "ihint_en": "Washing and hygiene",
+   "crop": "0.5,0.5"
   },
   {
    "id": "home_soap",
@@ -1699,7 +1823,8 @@
    "hint_en": "You wash your hands with it; it foams.",
    "similar": "home_sponge",
    "ihint_ru": "Чистота и гигиена",
-   "ihint_en": "Washing and hygiene"
+   "ihint_en": "Washing and hygiene",
+   "crop": "0.2,0.6"
   },
   {
    "id": "home_toothbrush",
@@ -1712,7 +1837,8 @@
    "hint_en": "You brush your teeth with it.",
    "similar": "home_soap",
    "ihint_ru": "Чистота и гигиена",
-   "ihint_en": "Washing and hygiene"
+   "ihint_en": "Washing and hygiene",
+   "crop": "0.5,0.5"
   },
   {
    "id": "home_toilet_paper",
@@ -1725,7 +1851,8 @@
    "hint_en": "A roll you need in the toilet.",
    "similar": "home_sponge",
    "ihint_ru": "Чистота и гигиена",
-   "ihint_en": "Washing and hygiene"
+   "ihint_en": "Washing and hygiene",
+   "crop": "0.6,0.4"
   },
   {
    "id": "home_sponge",
@@ -1738,7 +1865,8 @@
    "hint_en": "You wash dishes with it; it soaks up water.",
    "similar": "home_soap",
    "ihint_ru": "Чистота и гигиена",
-   "ihint_en": "Washing and hygiene"
+   "ihint_en": "Washing and hygiene",
+   "crop": "0.6,0.6"
   },
   {
    "id": "home_razor",
@@ -1752,7 +1880,8 @@
    "similar": "home_toothbrush",
    "ihint_ru": "Чистота и гигиена",
    "ihint_en": "Washing and hygiene",
-   "nokids": true
+   "nokids": true,
+   "crop": "0.6,0.4"
   },
   {
    "id": "home_lotion",
@@ -1765,7 +1894,8 @@
    "hint_en": "You put it on skin to keep it soft.",
    "similar": "home_soap",
    "ihint_ru": "Чистота и гигиена",
-   "ihint_en": "Washing and hygiene"
+   "ihint_en": "Washing and hygiene",
+   "crop": "0.4,0.8"
   },
   {
    "id": "home_broom",
@@ -1778,7 +1908,8 @@
    "hint_en": "You sweep the floor with it.",
    "similar": "home_bucket",
    "ihint_ru": "Вещи в доме",
-   "ihint_en": "Household items"
+   "ihint_en": "Household items",
+   "crop": "0.4,0.8"
   },
   {
    "id": "home_basket",
@@ -1791,7 +1922,8 @@
    "hint_en": "A woven container for laundry.",
    "similar": "home_box",
    "ihint_ru": "Вещи в доме",
-   "ihint_en": "Household items"
+   "ihint_en": "Household items",
+   "crop": "0.4,0.6"
   },
   {
    "id": "home_bucket",
@@ -1804,7 +1936,8 @@
    "hint_en": "You carry water in it.",
    "similar": "home_basket",
    "ihint_ru": "Вещи в доме",
-   "ihint_en": "Household items"
+   "ihint_en": "Household items",
+   "crop": "0.6,0.6"
   },
   {
    "id": "home_key",
@@ -1817,7 +1950,8 @@
    "hint_en": "You open a lock with it.",
    "similar": "home_lock",
    "ihint_ru": "Вещи в доме",
-   "ihint_en": "Household items"
+   "ihint_en": "Household items",
+   "crop": "0.6,0.4"
   },
   {
    "id": "home_lock",
@@ -1830,7 +1964,8 @@
    "hint_en": "Locks the door and opens with a key.",
    "similar": "home_key",
    "ihint_ru": "Вещи в доме",
-   "ihint_en": "Household items"
+   "ihint_en": "Household items",
+   "crop": "0.4,0.8"
   },
   {
    "id": "home_flashlight",
@@ -1843,7 +1978,8 @@
    "hint_en": "Shines in the dark and runs on batteries.",
    "similar": "home_candle",
    "ihint_ru": "Вещи в доме",
-   "ihint_en": "Household items"
+   "ihint_en": "Household items",
+   "crop": "0.8,0.4"
   },
   {
    "id": "home_teddy",
@@ -1856,7 +1992,8 @@
    "hint_en": "A soft toy kids sleep with.",
    "similar": "home_basket",
    "ihint_ru": "Вещи в доме",
-   "ihint_en": "Household items"
+   "ihint_en": "Household items",
+   "crop": "0.6,0.2"
   },
   {
    "id": "home_box",
@@ -1865,11 +2002,12 @@
    "emoji": "📦",
    "ru": "коробка",
    "en": "box",
-   "hint_ru": "Картонная, в неё складывают вещи при переезде.",
-   "hint_en": "A cardboard container used when moving.",
+   "hint_ru": "Картонная тара: в неё складывают вещи.",
+   "hint_en": "A cardboard container for things.",
    "similar": "home_basket",
    "ihint_ru": "Вещи в доме",
-   "ihint_en": "Household items"
+   "ihint_en": "Household items",
+   "crop": "0.2,0.4"
   },
   {
    "id": "home_trash",
@@ -1882,7 +2020,8 @@
    "hint_en": "You throw rubbish into it.",
    "similar": "home_bucket",
    "ihint_ru": "Вещи в доме",
-   "ihint_en": "Household items"
+   "ihint_en": "Household items",
+   "crop": "0.6,0.8"
   },
   {
    "id": "home_umbrella",
@@ -1895,7 +2034,8 @@
    "hint_en": "Keeps you dry in the rain.",
    "similar": "home_suitcase",
    "ihint_ru": "Вещи в доме",
-   "ihint_en": "Household items"
+   "ihint_en": "Household items",
+   "crop": "0.4,0.4"
   },
   {
    "id": "home_suitcase",
@@ -1908,7 +2048,8 @@
    "hint_en": "You take it on a trip.",
    "similar": "home_box",
    "ihint_ru": "Вещи в доме",
-   "ihint_en": "Household items"
+   "ihint_en": "Household items",
+   "crop": "0.6,0.4"
   },
   {
    "id": "home_bell",
@@ -1921,7 +2062,8 @@
    "hint_en": "Rings when guests arrive.",
    "similar": "home_alarm",
    "ihint_ru": "Вещи в доме",
-   "ihint_en": "Household items"
+   "ihint_en": "Household items",
+   "crop": "0.6,0.6"
   },
   {
    "id": "home_extinguisher",
@@ -1934,7 +2076,8 @@
    "hint_en": "A red canister for putting out fires.",
    "similar": "home_bucket",
    "ihint_ru": "Вещи в доме",
-   "ihint_en": "Household items"
+   "ihint_en": "Household items",
+   "crop": "0.6,0.4"
   },
   {
    "id": "home_mousetrap",
@@ -1947,7 +2090,8 @@
    "hint_en": "A trap for mice.",
    "similar": "home_box",
    "ihint_ru": "Вещи в доме",
-   "ihint_en": "Household items"
+   "ihint_en": "Household items",
+   "crop": "0.6,0.4"
   },
   {
    "id": "home_hammer",
@@ -1960,7 +2104,8 @@
    "hint_en": "You hit nails with it.",
    "similar": "home_screwdriver",
    "ihint_ru": "Инструменты",
-   "ihint_en": "Tools"
+   "ihint_en": "Tools",
+   "crop": "0.6,0.2"
   },
   {
    "id": "home_screwdriver",
@@ -1973,7 +2118,8 @@
    "hint_en": "You turn screws with it.",
    "similar": "home_hammer",
    "ihint_ru": "Инструменты",
-   "ihint_en": "Tools"
+   "ihint_en": "Tools",
+   "crop": "0.4,0.6"
   },
   {
    "id": "home_ladder",
@@ -1986,7 +2132,8 @@
    "hint_en": "Steps to reach the ceiling.",
    "similar": "home_hammer",
    "ihint_ru": "Инструменты",
-   "ihint_en": "Tools"
+   "ihint_en": "Tools",
+   "crop": "0.6,0.2"
   },
   {
    "id": "home_scissors",
@@ -1999,7 +2146,8 @@
    "hint_en": "You cut paper with them.",
    "similar": "home_knife",
    "ihint_ru": "Инструменты",
-   "ihint_en": "Tools"
+   "ihint_en": "Tools",
+   "crop": "0.4,0.6"
   },
   {
    "id": "home_magnet",
@@ -2012,7 +2160,8 @@
    "hint_en": "Attracts metal and sticks to the fridge.",
    "similar": "home_pin",
    "ihint_ru": "Инструменты",
-   "ihint_en": "Tools"
+   "ihint_en": "Tools",
+   "crop": "0.6,0.6"
   },
   {
    "id": "home_pin",
@@ -2025,7 +2174,8 @@
    "hint_en": "Holds fabric together with a clasp.",
    "similar": "home_scissors",
    "ihint_ru": "Инструменты",
-   "ihint_en": "Tools"
+   "ihint_en": "Tools",
+   "crop": "0.5,0.5"
   },
   {
    "id": "jobs_doctor",
@@ -2038,7 +2188,8 @@
    "hint_en": "Treats people in a hospital.",
    "similar": "jobs_nurse",
    "ihint_ru": "Медицина",
-   "ihint_en": "Medicine"
+   "ihint_en": "Medicine",
+   "crop": "0.8,0.6"
   },
   {
    "id": "jobs_dentist",
@@ -2051,7 +2202,8 @@
    "hint_en": "Takes care of teeth.",
    "similar": "jobs_doctor",
    "ihint_ru": "Медицина",
-   "ihint_en": "Medicine"
+   "ihint_en": "Medicine",
+   "crop": "0.4,0.8"
   },
   {
    "id": "jobs_nurse",
@@ -2064,7 +2216,8 @@
    "hint_en": "Helps the doctor and gives injections.",
    "similar": "jobs_doctor",
    "ihint_ru": "Медицина",
-   "ihint_en": "Medicine"
+   "ihint_en": "Medicine",
+   "crop": "0.6,0.8"
   },
   {
    "id": "jobs_pharmacist",
@@ -2077,7 +2230,8 @@
    "hint_en": "Sells medicine at a pharmacy.",
    "similar": "jobs_nurse",
    "ihint_ru": "Медицина",
-   "ihint_en": "Medicine"
+   "ihint_en": "Medicine",
+   "crop": "0.4,0.2"
   },
   {
    "id": "jobs_psychologist",
@@ -2090,7 +2244,8 @@
    "hint_en": "Helps people deal with feelings.",
    "similar": "jobs_doctor",
    "ihint_ru": "Медицина",
-   "ihint_en": "Medicine"
+   "ihint_en": "Medicine",
+   "crop": "0.4,0.4"
   },
   {
    "id": "jobs_vet",
@@ -2103,7 +2258,8 @@
    "hint_en": "Treats animals.",
    "similar": "jobs_doctor",
    "ihint_ru": "Медицина",
-   "ihint_en": "Medicine"
+   "ihint_en": "Medicine",
+   "crop": "0.4,0.4"
   },
   {
    "id": "jobs_masseur",
@@ -2116,7 +2272,8 @@
    "hint_en": "Kneads your back and shoulders.",
    "similar": "jobs_hairdresser",
    "ihint_ru": "Медицина",
-   "ihint_en": "Medicine"
+   "ihint_en": "Medicine",
+   "crop": "0.8,0.6"
   },
   {
    "id": "jobs_teacher",
@@ -2129,7 +2286,8 @@
    "hint_en": "Teaches children at school.",
    "similar": "jobs_librarian",
    "ihint_ru": "Город и сервис",
-   "ihint_en": "City and services"
+   "ihint_en": "City and services",
+   "crop": "0.8,0.2"
   },
   {
    "id": "jobs_police",
@@ -2142,7 +2300,8 @@
    "hint_en": "Keeps order and catches criminals.",
    "similar": "jobs_guard",
    "ihint_ru": "Город и сервис",
-   "ihint_en": "City and services"
+   "ihint_en": "City and services",
+   "crop": "0.5,0.5"
   },
   {
    "id": "jobs_guard",
@@ -2155,7 +2314,8 @@
    "hint_en": "Guards the entrance and keeps things safe.",
    "similar": "jobs_police",
    "ihint_ru": "Город и сервис",
-   "ihint_en": "City and services"
+   "ihint_en": "City and services",
+   "crop": "0.5,0.5"
   },
   {
    "id": "jobs_firefighter",
@@ -2168,7 +2328,8 @@
    "hint_en": "Puts out fires.",
    "similar": "jobs_police",
    "ihint_ru": "Город и сервис",
-   "ihint_en": "City and services"
+   "ihint_en": "City and services",
+   "crop": "0.5,0.5"
   },
   {
    "id": "jobs_waiter",
@@ -2181,7 +2342,8 @@
    "hint_en": "Brings food in a restaurant.",
    "similar": "jobs_cook",
    "ihint_ru": "Город и сервис",
-   "ihint_en": "City and services"
+   "ihint_en": "City and services",
+   "crop": "0.4,0.4"
   },
   {
    "id": "jobs_hairdresser",
@@ -2194,7 +2356,8 @@
    "hint_en": "Cuts and styles hair.",
    "similar": "jobs_masseur",
    "ihint_ru": "Город и сервис",
-   "ihint_en": "City and services"
+   "ihint_en": "City and services",
+   "crop": "0.8,0.8"
   },
   {
    "id": "jobs_postman",
@@ -2207,7 +2370,8 @@
    "hint_en": "Delivers letters and parcels.",
    "similar": "jobs_taxi_driver",
    "ihint_ru": "Город и сервис",
-   "ihint_en": "City and services"
+   "ihint_en": "City and services",
+   "crop": "0.2,0.8"
   },
   {
    "id": "jobs_taxi_driver",
@@ -2220,7 +2384,8 @@
    "hint_en": "Drives passengers for money.",
    "similar": "jobs_postman",
    "ihint_ru": "Город и сервис",
-   "ihint_en": "City and services"
+   "ihint_en": "City and services",
+   "crop": "0.2,0.8"
   },
   {
    "id": "jobs_soldier",
@@ -2234,7 +2399,8 @@
    "similar": "jobs_police",
    "ihint_ru": "Город и сервис",
    "ihint_en": "City and services",
-   "nokids": true
+   "nokids": true,
+   "crop": "0.2,0.8"
   },
   {
    "id": "jobs_sailor",
@@ -2247,7 +2413,8 @@
    "hint_en": "Works on a ship at sea.",
    "similar": "jobs_pilot",
    "ihint_ru": "Город и сервис",
-   "ihint_en": "City and services"
+   "ihint_en": "City and services",
+   "crop": "0.6,0.6"
   },
   {
    "id": "jobs_lawyer",
@@ -2260,7 +2427,8 @@
    "hint_en": "Helps with the law.",
    "similar": "jobs_judge",
    "ihint_ru": "Город и сервис",
-   "ihint_en": "City and services"
+   "ihint_en": "City and services",
+   "crop": "0.4,0.4"
   },
   {
    "id": "jobs_judge",
@@ -2273,7 +2441,8 @@
    "hint_en": "Decides in court who is right.",
    "similar": "jobs_lawyer",
    "ihint_ru": "Город и сервис",
-   "ihint_en": "City and services"
+   "ihint_en": "City and services",
+   "crop": "0.4,0.4"
   },
   {
    "id": "jobs_librarian",
@@ -2286,7 +2455,8 @@
    "hint_en": "Lends books at the library.",
    "similar": "jobs_teacher",
    "ihint_ru": "Город и сервис",
-   "ihint_en": "City and services"
+   "ihint_en": "City and services",
+   "crop": "0.8,0.6"
   },
   {
    "id": "jobs_banker",
@@ -2299,7 +2469,8 @@
    "hint_en": "Works with money at a bank.",
    "similar": "jobs_accountant",
    "ihint_ru": "Город и сервис",
-   "ihint_en": "City and services"
+   "ihint_en": "City and services",
+   "crop": "0.4,0.8"
   },
   {
    "id": "jobs_accountant",
@@ -2312,7 +2483,8 @@
    "hint_en": "Counts a company's money and reports.",
    "similar": "jobs_banker",
    "ihint_ru": "Город и сервис",
-   "ihint_en": "City and services"
+   "ihint_en": "City and services",
+   "crop": "0.6,0.8"
   },
   {
    "id": "jobs_manager",
@@ -2325,7 +2497,8 @@
    "hint_en": "Works in an office and runs things.",
    "similar": "jobs_accountant",
    "ihint_ru": "Город и сервис",
-   "ihint_en": "City and services"
+   "ihint_en": "City and services",
+   "crop": "0.2,0.8"
   },
   {
    "id": "jobs_singer",
@@ -2338,7 +2511,8 @@
    "hint_en": "Sings songs on stage.",
    "similar": "jobs_actor",
    "ihint_ru": "Творчество и сцена",
-   "ihint_en": "Arts and stage"
+   "ihint_en": "Arts and stage",
+   "crop": "0.4,0.8"
   },
   {
    "id": "jobs_artist",
@@ -2351,7 +2525,8 @@
    "hint_en": "Paints pictures.",
    "similar": "jobs_photographer",
    "ihint_ru": "Творчество и сцена",
-   "ihint_en": "Arts and stage"
+   "ihint_en": "Arts and stage",
+   "crop": "0.6,0.6"
   },
   {
    "id": "jobs_clown",
@@ -2364,7 +2539,8 @@
    "hint_en": "Makes people laugh at the circus.",
    "similar": "jobs_juggler",
    "ihint_ru": "Творчество и сцена",
-   "ihint_en": "Arts and stage"
+   "ihint_en": "Arts and stage",
+   "crop": "0.6,0.8"
   },
   {
    "id": "jobs_juggler",
@@ -2377,7 +2553,8 @@
    "hint_en": "Tosses and catches many objects at once.",
    "similar": "jobs_clown",
    "ihint_ru": "Творчество и сцена",
-   "ihint_en": "Arts and stage"
+   "ihint_en": "Arts and stage",
+   "crop": "0.6,0.8"
   },
   {
    "id": "jobs_dancer",
@@ -2390,7 +2567,8 @@
    "hint_en": "Dances on stage.",
    "similar": "jobs_singer",
    "ihint_ru": "Творчество и сцена",
-   "ihint_en": "Arts and stage"
+   "ihint_en": "Arts and stage",
+   "crop": "0.2,0.2"
   },
   {
    "id": "jobs_photographer",
@@ -2403,7 +2581,8 @@
    "hint_en": "Takes pictures of people and events.",
    "similar": "jobs_artist",
    "ihint_ru": "Творчество и сцена",
-   "ihint_en": "Arts and stage"
+   "ihint_en": "Arts and stage",
+   "crop": "0.4,0.4"
   },
   {
    "id": "jobs_director",
@@ -2416,7 +2595,8 @@
    "hint_en": "Directs the filming of a movie.",
    "similar": "jobs_actor",
    "ihint_ru": "Творчество и сцена",
-   "ihint_en": "Arts and stage"
+   "ihint_en": "Arts and stage",
+   "crop": "0.6,0.4"
   },
   {
    "id": "jobs_writer",
@@ -2429,7 +2609,8 @@
    "hint_en": "Writes books.",
    "similar": "jobs_journalist",
    "ihint_ru": "Творчество и сцена",
-   "ihint_en": "Arts and stage"
+   "ihint_en": "Arts and stage",
+   "crop": "0.4,0.6"
   },
   {
    "id": "jobs_journalist",
@@ -2442,7 +2623,8 @@
    "hint_en": "Writes the news.",
    "similar": "jobs_writer",
    "ihint_ru": "Творчество и сцена",
-   "ihint_en": "Arts and stage"
+   "ihint_en": "Arts and stage",
+   "crop": "0.6,0.4"
   },
   {
    "id": "jobs_actor",
@@ -2455,7 +2637,8 @@
    "hint_en": "Plays roles in theatre and films.",
    "similar": "jobs_singer",
    "ihint_ru": "Творчество и сцена",
-   "ihint_en": "Arts and stage"
+   "ihint_en": "Arts and stage",
+   "crop": "0.8,0.2"
   },
   {
    "id": "jobs_builder",
@@ -2468,7 +2651,8 @@
    "hint_en": "Builds houses.",
    "similar": "jobs_carpenter",
    "ihint_ru": "Ремёсла",
-   "ihint_en": "Manual trades"
+   "ihint_en": "Manual trades",
+   "crop": "0.4,0.8"
   },
   {
    "id": "jobs_farmer",
@@ -2481,7 +2665,8 @@
    "hint_en": "Grows crops and keeps animals.",
    "similar": "jobs_baker",
    "ihint_ru": "Ремёсла",
-   "ihint_en": "Manual trades"
+   "ihint_en": "Manual trades",
+   "crop": "0.6,0.8"
   },
   {
    "id": "jobs_mechanic",
@@ -2494,7 +2679,8 @@
    "hint_en": "Fixes cars.",
    "similar": "jobs_plumber",
    "ihint_ru": "Ремёсла",
-   "ihint_en": "Manual trades"
+   "ihint_en": "Manual trades",
+   "crop": "0.8,0.6"
   },
   {
    "id": "jobs_factory_worker",
@@ -2507,7 +2693,8 @@
    "hint_en": "Makes things in a factory.",
    "similar": "jobs_builder",
    "ihint_ru": "Ремёсла",
-   "ihint_en": "Manual trades"
+   "ihint_en": "Manual trades",
+   "crop": "0.6,0.8"
   },
   {
    "id": "jobs_cook",
@@ -2520,7 +2707,8 @@
    "hint_en": "Cooks food.",
    "similar": "jobs_baker",
    "ihint_ru": "Ремёсла",
-   "ihint_en": "Manual trades"
+   "ihint_en": "Manual trades",
+   "crop": "0.6,0.8"
   },
   {
    "id": "jobs_baker",
@@ -2533,7 +2721,8 @@
    "hint_en": "Bakes bread.",
    "similar": "jobs_cook",
    "ihint_ru": "Ремёсла",
-   "ihint_en": "Manual trades"
+   "ihint_en": "Manual trades",
+   "crop": "0.6,0.8"
   },
   {
    "id": "jobs_carpenter",
@@ -2546,7 +2735,8 @@
    "hint_en": "Makes things from wood.",
    "similar": "jobs_builder",
    "ihint_ru": "Ремёсла",
-   "ihint_en": "Manual trades"
+   "ihint_en": "Manual trades",
+   "crop": "0.8,0.8"
   },
   {
    "id": "jobs_miner",
@@ -2559,7 +2749,8 @@
    "hint_en": "Digs coal underground.",
    "similar": "jobs_builder",
    "ihint_ru": "Ремёсла",
-   "ihint_en": "Manual trades"
+   "ihint_en": "Manual trades",
+   "crop": "0.8,0.8"
   },
   {
    "id": "jobs_plumber",
@@ -2572,7 +2763,8 @@
    "hint_en": "Fixes pipes and taps.",
    "similar": "jobs_mechanic",
    "ihint_ru": "Ремёсла",
-   "ihint_en": "Manual trades"
+   "ihint_en": "Manual trades",
+   "crop": "0.6,0.8"
   },
   {
    "id": "jobs_tailor",
@@ -2585,7 +2777,8 @@
    "hint_en": "Sews clothes.",
    "similar": "jobs_hairdresser",
    "ihint_ru": "Ремёсла",
-   "ihint_en": "Manual trades"
+   "ihint_en": "Manual trades",
+   "crop": "0.6,0.8"
   },
   {
    "id": "jobs_diver",
@@ -2598,7 +2791,8 @@
    "hint_en": "Works underwater.",
    "similar": "jobs_sailor",
    "ihint_ru": "Ремёсла",
-   "ihint_en": "Manual trades"
+   "ihint_en": "Manual trades",
+   "crop": "0.2,0.8"
   },
   {
    "id": "jobs_programmer",
@@ -2611,7 +2805,8 @@
    "hint_en": "Writes computer programs.",
    "similar": "jobs_scientist",
    "ihint_ru": "Наука и техника",
-   "ihint_en": "Science and tech"
+   "ihint_en": "Science and tech",
+   "crop": "0.8,0.8"
   },
   {
    "id": "jobs_astronaut",
@@ -2624,7 +2819,8 @@
    "hint_en": "Flies into space.",
    "similar": "jobs_pilot",
    "ihint_ru": "Наука и техника",
-   "ihint_en": "Science and tech"
+   "ihint_en": "Science and tech",
+   "crop": "0.4,0.8"
   },
   {
    "id": "jobs_pilot",
@@ -2637,7 +2833,8 @@
    "hint_en": "Flies a plane.",
    "similar": "jobs_astronaut",
    "ihint_ru": "Наука и техника",
-   "ihint_en": "Science and tech"
+   "ihint_en": "Science and tech",
+   "crop": "0.8,0.2"
   },
   {
    "id": "jobs_scientist",
@@ -2650,7 +2847,8 @@
    "hint_en": "Makes discoveries in a lab.",
    "similar": "jobs_chemist",
    "ihint_ru": "Наука и техника",
-   "ihint_en": "Science and tech"
+   "ihint_en": "Science and tech",
+   "crop": "0.2,0.8"
   },
   {
    "id": "jobs_astronomer",
@@ -2663,7 +2861,8 @@
    "hint_en": "Studies stars and planets.",
    "similar": "jobs_astronaut",
    "ihint_ru": "Наука и техника",
-   "ihint_en": "Science and tech"
+   "ihint_en": "Science and tech",
+   "crop": "0.4,0.8"
   },
   {
    "id": "jobs_chemist",
@@ -2676,7 +2875,8 @@
    "hint_en": "Mixes substances in test tubes.",
    "similar": "jobs_scientist",
    "ihint_ru": "Наука и техника",
-   "ihint_en": "Science and tech"
+   "ihint_en": "Science and tech",
+   "crop": "0.4,0.8"
   },
   {
    "id": "transport_car",
@@ -2689,7 +2889,8 @@
    "hint_en": "Drives on the road on four wheels.",
    "similar": "transport_suv",
    "ihint_ru": "На колёсах",
-   "ihint_en": "On wheels"
+   "ihint_en": "On wheels",
+   "crop": "0.6,0.6"
   },
   {
    "id": "transport_bus",
@@ -2702,7 +2903,8 @@
    "hint_en": "A big vehicle for many passengers.",
    "similar": "transport_trolleybus",
    "ihint_ru": "На колёсах",
-   "ihint_en": "On wheels"
+   "ihint_en": "On wheels",
+   "crop": "0.6,0.6"
   },
   {
    "id": "transport_trolleybus",
@@ -2715,7 +2917,8 @@
    "hint_en": "Like a bus but powered by overhead wires.",
    "similar": "transport_tram",
    "ihint_ru": "На колёсах",
-   "ihint_en": "On wheels"
+   "ihint_en": "On wheels",
+   "crop": "0.4,0.6"
   },
   {
    "id": "transport_ambulance",
@@ -2728,7 +2931,8 @@
    "hint_en": "Rushes sick people to hospital with a siren.",
    "similar": "transport_fire_engine",
    "ihint_ru": "На колёсах",
-   "ihint_en": "On wheels"
+   "ihint_en": "On wheels",
+   "crop": "0.4,0.6"
   },
   {
    "id": "transport_fire_engine",
@@ -2741,7 +2945,8 @@
    "hint_en": "A red truck with a ladder and water.",
    "similar": "transport_ambulance",
    "ihint_ru": "На колёсах",
-   "ihint_en": "On wheels"
+   "ihint_en": "On wheels",
+   "crop": "0.8,0.6"
   },
   {
    "id": "transport_police_car",
@@ -2750,11 +2955,12 @@
    "emoji": "🚓",
    "ru": "полицейская машина",
    "en": "police car",
-   "hint_ru": "Машина с мигалкой, ловит нарушителей.",
-   "hint_en": "A car with flashing lights that chases offenders.",
+   "hint_ru": "Машина с мигалкой, которая ловит нарушителей.",
+   "hint_en": "A car with flashing lights that stops rule breakers.",
    "similar": "transport_ambulance",
    "ihint_ru": "На колёсах",
-   "ihint_en": "On wheels"
+   "ihint_en": "On wheels",
+   "crop": "0.8,0.6"
   },
   {
    "id": "transport_truck",
@@ -2767,7 +2973,8 @@
    "hint_en": "Carries heavy loads.",
    "similar": "transport_pickup",
    "ihint_ru": "На колёсах",
-   "ihint_en": "On wheels"
+   "ihint_en": "On wheels",
+   "crop": "0.8,0.6"
   },
   {
    "id": "transport_tractor",
@@ -2780,7 +2987,8 @@
    "hint_en": "Works in the farmer's field.",
    "similar": "transport_truck",
    "ihint_ru": "На колёсах",
-   "ihint_en": "On wheels"
+   "ihint_en": "On wheels",
+   "crop": "0.8,0.6"
   },
   {
    "id": "transport_race_car",
@@ -2793,7 +3001,8 @@
    "hint_en": "A very fast car for racing.",
    "similar": "transport_car",
    "ihint_ru": "На колёсах",
-   "ihint_en": "On wheels"
+   "ihint_en": "On wheels",
+   "crop": "0.8,0.4"
   },
   {
    "id": "transport_motorcycle",
@@ -2806,7 +3015,8 @@
    "hint_en": "Two wheels and an engine; you wear a helmet.",
    "similar": "transport_scooter",
    "ihint_ru": "На колёсах",
-   "ihint_en": "On wheels"
+   "ihint_en": "On wheels",
+   "crop": "0.4,0.6"
   },
   {
    "id": "transport_scooter",
@@ -2819,7 +3029,8 @@
    "hint_en": "A small motor scooter for the city.",
    "similar": "transport_motorcycle",
    "ihint_ru": "На колёсах",
-   "ihint_en": "On wheels"
+   "ihint_en": "On wheels",
+   "crop": "0.4,0.4"
   },
   {
    "id": "transport_bicycle",
@@ -2832,7 +3043,8 @@
    "hint_en": "Moves when you turn the pedals.",
    "similar": "transport_kick_scooter",
    "ihint_ru": "На колёсах",
-   "ihint_en": "On wheels"
+   "ihint_en": "On wheels",
+   "crop": "0.6,0.6"
   },
   {
    "id": "transport_kick_scooter",
@@ -2845,7 +3057,8 @@
    "hint_en": "You ride it by pushing with your foot.",
    "similar": "transport_skateboard",
    "ihint_ru": "На колёсах",
-   "ihint_en": "On wheels"
+   "ihint_en": "On wheels",
+   "crop": "0.5,0.5"
   },
   {
    "id": "transport_skateboard",
@@ -2858,7 +3071,8 @@
    "hint_en": "A board on wheels for tricks.",
    "similar": "transport_kick_scooter",
    "ihint_ru": "На колёсах",
-   "ihint_en": "On wheels"
+   "ihint_en": "On wheels",
+   "crop": "0.4,0.6"
   },
   {
    "id": "transport_minibus",
@@ -2871,7 +3085,8 @@
    "hint_en": "A small bus around the city.",
    "similar": "transport_bus",
    "ihint_ru": "На колёсах",
-   "ihint_en": "On wheels"
+   "ihint_en": "On wheels",
+   "crop": "0.6,0.6"
   },
   {
    "id": "transport_pickup",
@@ -2884,7 +3099,8 @@
    "hint_en": "A car with an open cargo bed at the back.",
    "similar": "transport_truck",
    "ihint_ru": "На колёсах",
-   "ihint_en": "On wheels"
+   "ihint_en": "On wheels",
+   "crop": "0.4,0.6"
   },
   {
    "id": "transport_suv",
@@ -2897,7 +3113,8 @@
    "hint_en": "A tall car for rough roads.",
    "similar": "transport_car",
    "ihint_ru": "На колёсах",
-   "ihint_en": "On wheels"
+   "ihint_en": "On wheels",
+   "crop": "0.6,0.4"
   },
   {
    "id": "transport_rickshaw",
@@ -2910,7 +3127,8 @@
    "hint_en": "A small three-wheeled taxi.",
    "similar": "transport_scooter",
    "ihint_ru": "На колёсах",
-   "ihint_en": "On wheels"
+   "ihint_en": "On wheels",
+   "crop": "0.4,0.4"
   },
   {
    "id": "transport_sled",
@@ -2923,7 +3141,8 @@
    "hint_en": "You slide down snowy hills on it.",
    "similar": "transport_skateboard",
    "ihint_ru": "На колёсах",
-   "ihint_en": "On wheels"
+   "ihint_en": "On wheels",
+   "crop": "0.6,0.4"
   },
   {
    "id": "transport_steam_train",
@@ -2936,7 +3155,8 @@
    "hint_en": "An old train that puffs steam.",
    "similar": "transport_train",
    "ihint_ru": "Рельсы и канаты",
-   "ihint_en": "Rails and ropes"
+   "ihint_en": "Rails and ropes",
+   "crop": "0.6,0.6"
   },
   {
    "id": "transport_train",
@@ -2949,7 +3169,8 @@
    "hint_en": "Travels on rails between cities.",
    "similar": "transport_metro",
    "ihint_ru": "Рельсы и канаты",
-   "ihint_en": "Rails and ropes"
+   "ihint_en": "Rails and ropes",
+   "crop": "0.8,0.4"
   },
   {
    "id": "transport_metro",
@@ -2962,7 +3183,8 @@
    "hint_en": "A train that runs underground.",
    "similar": "transport_tram",
    "ihint_ru": "Рельсы и канаты",
-   "ihint_en": "Rails and ropes"
+   "ihint_en": "Rails and ropes",
+   "crop": "0.8,0.4"
   },
   {
    "id": "transport_tram",
@@ -2975,7 +3197,8 @@
    "hint_en": "Runs on rails along the street.",
    "similar": "transport_trolleybus",
    "ihint_ru": "Рельсы и канаты",
-   "ihint_en": "Rails and ropes"
+   "ihint_en": "Rails and ropes",
+   "crop": "0.8,0.6"
   },
   {
    "id": "transport_monorail",
@@ -2988,7 +3211,8 @@
    "hint_en": "A train on a single rail above the ground.",
    "similar": "transport_metro",
    "ihint_ru": "Рельсы и канаты",
-   "ihint_en": "Rails and ropes"
+   "ihint_en": "Rails and ropes",
+   "crop": "0.8,0.4"
   },
   {
    "id": "transport_high_speed",
@@ -3001,7 +3225,8 @@
    "hint_en": "A very fast train with a pointed nose.",
    "similar": "transport_train",
    "ihint_ru": "Рельсы и канаты",
-   "ihint_en": "Rails and ropes"
+   "ihint_en": "Rails and ropes",
+   "crop": "0.8,0.4"
   },
   {
    "id": "transport_cable_car",
@@ -3014,7 +3239,8 @@
    "hint_en": "A cabin that rides a cable up the mountain.",
    "similar": "transport_monorail",
    "ihint_ru": "Рельсы и канаты",
-   "ihint_en": "Rails and ropes"
+   "ihint_en": "Rails and ropes",
+   "crop": "0.8,0.2"
   },
   {
    "id": "transport_helicopter",
@@ -3027,7 +3253,8 @@
    "hint_en": "Flies with a rotor on top.",
    "similar": "transport_airplane",
    "ihint_ru": "Воздух и космос",
-   "ihint_en": "Air and space"
+   "ihint_en": "Air and space",
+   "crop": "0.8,0.4"
   },
   {
    "id": "transport_airplane",
@@ -3040,7 +3267,8 @@
    "hint_en": "Flies with wings between countries.",
    "similar": "transport_helicopter",
    "ihint_ru": "Воздух и космос",
-   "ihint_en": "Air and space"
+   "ihint_en": "Air and space",
+   "crop": "0.6,0.6"
   },
   {
    "id": "transport_rocket",
@@ -3053,7 +3281,8 @@
    "hint_en": "Flies into space.",
    "similar": "transport_ufo",
    "ihint_ru": "Воздух и космос",
-   "ihint_en": "Air and space"
+   "ihint_en": "Air and space",
+   "crop": "0.4,0.8"
   },
   {
    "id": "transport_ufo",
@@ -3066,7 +3295,8 @@
    "hint_en": "An alien spaceship.",
    "similar": "transport_rocket",
    "ihint_ru": "Воздух и космос",
-   "ihint_en": "Air and space"
+   "ihint_en": "Air and space",
+   "crop": "0.6,0.6"
   },
   {
    "id": "transport_parachute",
@@ -3079,7 +3309,8 @@
    "hint_en": "You jump out of a plane with it.",
    "similar": "transport_airplane",
    "ihint_ru": "Воздух и космос",
-   "ihint_en": "Air and space"
+   "ihint_en": "Air and space",
+   "crop": "0.4,0.2"
   },
   {
    "id": "transport_satellite",
@@ -3092,7 +3323,8 @@
    "hint_en": "Orbits Earth and sends signals.",
    "similar": "transport_rocket",
    "ihint_ru": "Воздух и космос",
-   "ihint_en": "Air and space"
+   "ihint_en": "Air and space",
+   "crop": "0.4,0.4"
   },
   {
    "id": "transport_sailboat",
@@ -3105,7 +3337,8 @@
    "hint_en": "A boat pushed by the wind.",
    "similar": "transport_speedboat",
    "ihint_ru": "Вода",
-   "ihint_en": "Water"
+   "ihint_en": "Water",
+   "crop": "0.6,0.6"
   },
   {
    "id": "transport_speedboat",
@@ -3118,7 +3351,8 @@
    "hint_en": "A fast motor boat.",
    "similar": "transport_sailboat",
    "ihint_ru": "Вода",
-   "ihint_en": "Water"
+   "ihint_en": "Water",
+   "crop": "0.4,0.6"
   },
   {
    "id": "transport_cruise_ship",
@@ -3131,7 +3365,8 @@
    "hint_en": "A huge ship for holidays at sea.",
    "similar": "transport_ship",
    "ihint_ru": "Вода",
-   "ihint_en": "Water"
+   "ihint_en": "Water",
+   "crop": "0.6,0.6"
   },
   {
    "id": "transport_ferry",
@@ -3144,7 +3379,8 @@
    "hint_en": "Carries people and cars across water.",
    "similar": "transport_ship",
    "ihint_ru": "Вода",
-   "ihint_en": "Water"
+   "ihint_en": "Water",
+   "crop": "0.4,0.6"
   },
   {
    "id": "transport_ship",
@@ -3157,7 +3393,8 @@
    "hint_en": "A big vessel that sails the sea.",
    "similar": "transport_cruise_ship",
    "ihint_ru": "Вода",
-   "ihint_en": "Water"
+   "ihint_en": "Water",
+   "crop": "0.6,0.4"
   },
   {
    "id": "transport_canoe",
@@ -3170,7 +3407,8 @@
    "hint_en": "A narrow boat you paddle.",
    "similar": "transport_sailboat",
    "ihint_ru": "Вода",
-   "ihint_en": "Water"
+   "ihint_en": "Water",
+   "crop": "0.6,0.6"
   },
   {
    "id": "transport_ring_buoy",
@@ -3183,7 +3421,8 @@
    "hint_en": "Thrown to someone drowning.",
    "similar": "transport_canoe",
    "ihint_ru": "Вода",
-   "ihint_en": "Water"
+   "ihint_en": "Water",
+   "crop": "0.2,0.6"
   },
   {
    "id": "transport_fuel",
@@ -3196,7 +3435,8 @@
    "hint_en": "Where you fill the car with fuel.",
    "similar": "transport_parking",
    "ihint_ru": "В пути",
-   "ihint_en": "On the way"
+   "ihint_en": "On the way",
+   "crop": "0.8,0.4"
   },
   {
    "id": "transport_traffic_light",
@@ -3209,7 +3449,8 @@
    "hint_en": "Red means stop, green means go.",
    "similar": "transport_stop_sign",
    "ihint_ru": "В пути",
-   "ihint_en": "On the way"
+   "ihint_en": "On the way",
+   "crop": "0.4,0.4"
   },
   {
    "id": "transport_stop_sign",
@@ -3222,7 +3463,8 @@
    "hint_en": "A red road sign telling you to stop.",
    "similar": "transport_traffic_light",
    "ihint_ru": "В пути",
-   "ihint_en": "On the way"
+   "ihint_en": "On the way",
+   "crop": "0.4,0.2"
   },
   {
    "id": "transport_parking",
@@ -3235,7 +3477,8 @@
    "hint_en": "Where you leave your car.",
    "similar": "transport_fuel",
    "ihint_ru": "В пути",
-   "ihint_en": "On the way"
+   "ihint_en": "On the way",
+   "crop": "0.8,0.4"
   },
   {
    "id": "transport_bus_stop",
@@ -3248,7 +3491,8 @@
    "hint_en": "Where you wait for the bus.",
    "similar": "transport_parking",
    "ihint_ru": "В пути",
-   "ihint_en": "On the way"
+   "ihint_en": "On the way",
+   "crop": "0.8,0.6"
   },
   {
    "id": "transport_road_works",
@@ -3261,7 +3505,8 @@
    "hint_en": "The road is being repaired here.",
    "similar": "transport_stop_sign",
    "ihint_ru": "В пути",
-   "ihint_en": "On the way"
+   "ihint_en": "On the way",
+   "crop": "0.8,0.6"
   },
   {
    "id": "transport_motorway",
@@ -3274,7 +3519,8 @@
    "hint_en": "A wide road between cities.",
    "similar": "transport_road_works",
    "ihint_ru": "В пути",
-   "ihint_en": "On the way"
+   "ihint_en": "On the way",
+   "crop": "0.6,0.6"
   },
   {
    "id": "transport_ticket",
@@ -3287,7 +3533,8 @@
    "hint_en": "You need it to board the train.",
    "similar": "transport_map",
    "ihint_ru": "В пути",
-   "ihint_en": "On the way"
+   "ihint_en": "On the way",
+   "crop": "0.6,0.4"
   },
   {
    "id": "transport_map",
@@ -3300,7 +3547,8 @@
    "hint_en": "Shows you the way.",
    "similar": "transport_compass",
    "ihint_ru": "В пути",
-   "ihint_en": "On the way"
+   "ihint_en": "On the way",
+   "crop": "0.8,0.4"
   },
   {
    "id": "transport_compass",
@@ -3313,7 +3561,8 @@
    "hint_en": "Its needle always points north.",
    "similar": "transport_map",
    "ihint_ru": "В пути",
-   "ihint_en": "On the way"
+   "ihint_en": "On the way",
+   "crop": "0.4,0.8"
   },
   {
    "id": "transport_siren",
@@ -3326,7 +3575,8 @@
    "hint_en": "Flashes and wails on emergency vehicles.",
    "similar": "transport_traffic_light",
    "ihint_ru": "В пути",
-   "ihint_en": "On the way"
+   "ihint_en": "On the way",
+   "crop": "0.6,0.6"
   },
   {
    "id": "sport_football",
@@ -3339,7 +3589,8 @@
    "hint_en": "Two teams kick a ball into a goal.",
    "similar": "sport_rugby",
    "ihint_ru": "Игры с мячом",
-   "ihint_en": "Ball games"
+   "ihint_en": "Ball games",
+   "crop": "0.8,0.6"
   },
   {
    "id": "sport_basketball",
@@ -3352,7 +3603,8 @@
    "hint_en": "You throw the ball through a hoop.",
    "similar": "sport_volleyball",
    "ihint_ru": "Игры с мячом",
-   "ihint_en": "Ball games"
+   "ihint_en": "Ball games",
+   "crop": "0.6,0.2"
   },
   {
    "id": "sport_american_football",
@@ -3365,7 +3617,8 @@
    "hint_en": "An oval ball and players in helmets.",
    "similar": "sport_rugby",
    "ihint_ru": "Игры с мячом",
-   "ihint_en": "Ball games"
+   "ihint_en": "Ball games",
+   "crop": "0.6,0.8"
   },
   {
    "id": "sport_baseball",
@@ -3378,7 +3631,8 @@
    "hint_en": "You hit the ball with a bat and run the bases.",
    "similar": "sport_cricket",
    "ihint_ru": "Игры с мячом",
-   "ihint_en": "Ball games"
+   "ihint_en": "Ball games",
+   "crop": "0.8,0.6"
   },
   {
    "id": "sport_tennis",
@@ -3391,7 +3645,8 @@
    "hint_en": "You hit a ball over a net with a racket.",
    "similar": "sport_badminton",
    "ihint_ru": "Игры с мячом",
-   "ihint_en": "Ball games"
+   "ihint_en": "Ball games",
+   "crop": "0.6,0.4"
   },
   {
    "id": "sport_volleyball",
@@ -3400,11 +3655,12 @@
    "emoji": "🏐",
    "ru": "волейбол",
    "en": "volleyball",
-   "hint_ru": "Мяч отбивают руками через высокую сетку.",
-   "hint_en": "You hit the ball with your hands over a high net.",
+   "hint_ru": "Мяч бьют руками через высокую сетку.",
+   "hint_en": "You hit the ball with your hands over a net.",
    "similar": "sport_basketball",
    "ihint_ru": "Игры с мячом",
-   "ihint_en": "Ball games"
+   "ihint_en": "Ball games",
+   "crop": "0.4,0.8"
   },
   {
    "id": "sport_rugby",
@@ -3417,7 +3673,8 @@
    "hint_en": "Players carry an oval ball to the line.",
    "similar": "sport_american_football",
    "ihint_ru": "Игры с мячом",
-   "ihint_en": "Ball games"
+   "ihint_en": "Ball games",
+   "crop": "0.6,0.8"
   },
   {
    "id": "sport_bowling",
@@ -3430,7 +3687,8 @@
    "hint_en": "You knock down pins with a ball.",
    "similar": "sport_billiards",
    "ihint_ru": "Игры с мячом",
-   "ihint_en": "Ball games"
+   "ihint_en": "Ball games",
+   "crop": "0.8,0.6"
   },
   {
    "id": "sport_cricket",
@@ -3443,7 +3701,8 @@
    "hint_en": "An English game with a bat and wickets.",
    "similar": "sport_baseball",
    "ihint_ru": "Игры с мячом",
-   "ihint_en": "Ball games"
+   "ihint_en": "Ball games",
+   "crop": "0.6,0.4"
   },
   {
    "id": "sport_field_hockey",
@@ -3456,7 +3715,8 @@
    "hint_en": "Players hit a ball with sticks on grass.",
    "similar": "sport_ice_hockey",
    "ihint_ru": "Игры с мячом",
-   "ihint_en": "Ball games"
+   "ihint_en": "Ball games",
+   "crop": "0.4,0.6"
   },
   {
    "id": "sport_ping_pong",
@@ -3469,7 +3729,8 @@
    "hint_en": "A small ball and paddles over a table.",
    "similar": "sport_tennis",
    "ihint_ru": "Игры с мячом",
-   "ihint_en": "Ball games"
+   "ihint_en": "Ball games",
+   "crop": "0.4,0.6"
   },
   {
    "id": "sport_badminton",
@@ -3482,7 +3743,8 @@
    "hint_en": "You hit a shuttlecock with rackets.",
    "similar": "sport_tennis",
    "ihint_ru": "Игры с мячом",
-   "ihint_en": "Ball games"
+   "ihint_en": "Ball games",
+   "crop": "0.5,0.5"
   },
   {
    "id": "sport_golf",
@@ -3495,7 +3757,8 @@
    "hint_en": "You hit a ball into a hole with a club.",
    "similar": "sport_billiards",
    "ihint_ru": "Игры с мячом",
-   "ihint_en": "Ball games"
+   "ihint_en": "Ball games",
+   "crop": "0.6,0.8"
   },
   {
    "id": "sport_water_polo",
@@ -3508,7 +3771,8 @@
    "hint_en": "A ball game played in a pool.",
    "similar": "sport_handball",
    "ihint_ru": "Игры с мячом",
-   "ihint_en": "Ball games"
+   "ihint_en": "Ball games",
+   "crop": "0.2,0.6"
   },
   {
    "id": "sport_handball",
@@ -3521,7 +3785,8 @@
    "hint_en": "You throw the ball into a goal by hand.",
    "similar": "sport_water_polo",
    "ihint_ru": "Игры с мячом",
-   "ihint_en": "Ball games"
+   "ihint_en": "Ball games",
+   "crop": "0.6,0.4"
   },
   {
    "id": "sport_lacrosse",
@@ -3534,7 +3799,8 @@
    "hint_en": "You catch the ball with a netted stick.",
    "similar": "sport_field_hockey",
    "ihint_ru": "Игры с мячом",
-   "ihint_en": "Ball games"
+   "ihint_en": "Ball games",
+   "crop": "0.6,0.4"
   },
   {
    "id": "sport_billiards",
@@ -3547,7 +3813,8 @@
    "hint_en": "You pot balls into pockets with a cue.",
    "similar": "sport_bowling",
    "ihint_ru": "Игры с мячом",
-   "ihint_en": "Ball games"
+   "ihint_en": "Ball games",
+   "crop": "0.8,0.6"
   },
   {
    "id": "sport_ice_hockey",
@@ -3560,7 +3827,8 @@
    "hint_en": "Players hit a puck with sticks on ice.",
    "similar": "sport_curling",
    "ihint_ru": "Зимний спорт",
-   "ihint_en": "Winter sports"
+   "ihint_en": "Winter sports",
+   "crop": "0.8,0.4"
   },
   {
    "id": "sport_skating",
@@ -3573,7 +3841,8 @@
    "hint_en": "You glide on ice on blades.",
    "similar": "sport_ice_hockey",
    "ihint_ru": "Зимний спорт",
-   "ihint_en": "Winter sports"
+   "ihint_en": "Winter sports",
+   "crop": "0.6,0.8"
   },
   {
    "id": "sport_skiing",
@@ -3586,7 +3855,8 @@
    "hint_en": "You glide over snow with poles.",
    "similar": "sport_snowboard",
    "ihint_ru": "Зимний спорт",
-   "ihint_en": "Winter sports"
+   "ihint_en": "Winter sports",
+   "crop": "0.4,0.8"
   },
   {
    "id": "sport_curling",
@@ -3599,7 +3869,8 @@
    "hint_en": "A stone slides on ice while players sweep.",
    "similar": "sport_ice_hockey",
    "ihint_ru": "Зимний спорт",
-   "ihint_en": "Winter sports"
+   "ihint_en": "Winter sports",
+   "crop": "0.8,0.6"
   },
   {
    "id": "sport_snowboard",
@@ -3612,7 +3883,8 @@
    "hint_en": "You ride down a mountain on one board.",
    "similar": "sport_skiing",
    "ihint_ru": "Зимний спорт",
-   "ihint_en": "Winter sports"
+   "ihint_en": "Winter sports",
+   "crop": "0.2,0.4"
   },
   {
    "id": "sport_boxing",
@@ -3625,7 +3897,8 @@
    "hint_en": "Fighting with gloves in a ring.",
    "similar": "sport_karate",
    "ihint_ru": "Единоборства",
-   "ihint_en": "Combat sports"
+   "ihint_en": "Combat sports",
+   "crop": "0.4,0.4"
   },
   {
    "id": "sport_karate",
@@ -3634,11 +3907,12 @@
    "emoji": "🥋",
    "ru": "карате",
    "en": "karate",
-   "hint_ru": "Бой руками и ногами в кимоно с поясом.",
+   "hint_ru": "Бой руками и ногами в белой форме с поясом.",
    "hint_en": "Fighting with hands and feet in a belted uniform.",
    "similar": "sport_wrestling",
    "ihint_ru": "Единоборства",
-   "ihint_en": "Combat sports"
+   "ihint_en": "Combat sports",
+   "crop": "0.5,0.5"
   },
   {
    "id": "sport_wrestling",
@@ -3651,7 +3925,8 @@
    "hint_en": "Opponents grab and throw each other.",
    "similar": "sport_karate",
    "ihint_ru": "Единоборства",
-   "ihint_en": "Combat sports"
+   "ihint_en": "Combat sports",
+   "crop": "0.4,0.8"
   },
   {
    "id": "sport_fencing",
@@ -3664,7 +3939,8 @@
    "hint_en": "Sword fighting in a mask.",
    "similar": "sport_boxing",
    "ihint_ru": "Единоборства",
-   "ihint_en": "Combat sports"
+   "ihint_en": "Combat sports",
+   "crop": "0.6,0.4"
   },
   {
    "id": "sport_weightlifting",
@@ -3677,7 +3953,8 @@
    "hint_en": "Lifting a heavy barbell.",
    "similar": "sport_fitness",
    "ihint_ru": "Тело и движение",
-   "ihint_en": "Body and movement"
+   "ihint_en": "Body and movement",
+   "crop": "0.6,0.4"
   },
   {
    "id": "sport_gymnastics",
@@ -3690,7 +3967,8 @@
    "hint_en": "Flips, cartwheels and flexibility.",
    "similar": "sport_ballet",
    "ihint_ru": "Тело и движение",
-   "ihint_en": "Body and movement"
+   "ihint_en": "Body and movement",
+   "crop": "0.8,0.8"
   },
   {
    "id": "sport_yoga",
@@ -3703,7 +3981,8 @@
    "hint_en": "Calm poses and breathing.",
    "similar": "sport_gymnastics",
    "ihint_ru": "Тело и движение",
-   "ihint_en": "Body and movement"
+   "ihint_en": "Body and movement",
+   "crop": "0.6,0.8"
   },
   {
    "id": "sport_running",
@@ -3716,7 +3995,8 @@
    "hint_en": "Moving fast on foot, short or long distance.",
    "similar": "sport_cycling",
    "ihint_ru": "Тело и движение",
-   "ihint_en": "Body and movement"
+   "ihint_en": "Body and movement",
+   "crop": "0.6,0.4"
   },
   {
    "id": "sport_climbing",
@@ -3729,7 +4009,8 @@
    "hint_en": "Going up a rock wall with hands and feet.",
    "similar": "sport_gymnastics",
    "ihint_ru": "Тело и движение",
-   "ihint_en": "Body and movement"
+   "ihint_en": "Body and movement",
+   "crop": "0.8,0.2"
   },
   {
    "id": "sport_cycling",
@@ -3742,7 +4023,8 @@
    "hint_en": "Racing on a bicycle.",
    "similar": "sport_running",
    "ihint_ru": "Тело и движение",
-   "ihint_en": "Body and movement"
+   "ihint_en": "Body and movement",
+   "crop": "0.4,0.6"
   },
   {
    "id": "sport_swimming",
@@ -3755,7 +4037,8 @@
    "hint_en": "Racing in a pool.",
    "similar": "sport_surfing",
    "ihint_ru": "Тело и движение",
-   "ihint_en": "Body and movement"
+   "ihint_en": "Body and movement",
+   "crop": "0.2,0.4"
   },
   {
    "id": "sport_surfing",
@@ -3768,7 +4051,8 @@
    "hint_en": "Riding waves on a board.",
    "similar": "sport_swimming",
    "ihint_ru": "Тело и движение",
-   "ihint_en": "Body and movement"
+   "ihint_en": "Body and movement",
+   "crop": "0.8,0.6"
   },
   {
    "id": "sport_rowing",
@@ -3781,7 +4065,8 @@
    "hint_en": "Moving a boat with oars.",
    "similar": "sport_swimming",
    "ihint_ru": "Тело и движение",
-   "ihint_en": "Body and movement"
+   "ihint_en": "Body and movement",
+   "crop": "0.2,0.6"
   },
   {
    "id": "sport_roller_skates",
@@ -3794,7 +4079,8 @@
    "hint_en": "Boots with wheels.",
    "similar": "sport_running",
    "ihint_ru": "Тело и движение",
-   "ihint_en": "Body and movement"
+   "ihint_en": "Body and movement",
+   "crop": "0.8,0.4"
   },
   {
    "id": "sport_ballet",
@@ -3807,7 +4093,8 @@
    "hint_en": "Dance on stage in pointe shoes.",
    "similar": "sport_gymnastics",
    "ihint_ru": "Тело и движение",
-   "ihint_en": "Body and movement"
+   "ihint_en": "Body and movement",
+   "crop": "0.4,0.2"
   },
   {
    "id": "sport_fitness",
@@ -3820,7 +4107,8 @@
    "hint_en": "Gym workouts for strength and shape.",
    "similar": "sport_weightlifting",
    "ihint_ru": "Тело и движение",
-   "ihint_en": "Body and movement"
+   "ihint_en": "Body and movement",
+   "crop": "0.8,0.8"
   },
   {
    "id": "sport_horse_racing",
@@ -3833,7 +4121,8 @@
    "hint_en": "Races on horseback.",
    "similar": "sport_cycling",
    "ihint_ru": "Тело и движение",
-   "ihint_en": "Body and movement"
+   "ihint_en": "Body and movement",
+   "crop": "0.8,0.8"
   },
   {
    "id": "sport_archery",
@@ -3846,7 +4135,8 @@
    "hint_en": "Shooting arrows at a target.",
    "similar": "sport_darts",
    "ihint_ru": "Тело и движение",
-   "ihint_en": "Body and movement"
+   "ihint_en": "Body and movement",
+   "crop": "0.8,0.4"
   },
   {
    "id": "sport_darts",
@@ -3859,7 +4149,8 @@
    "hint_en": "Throwing small arrows at a round board.",
    "similar": "sport_archery",
    "ihint_ru": "Тело и движение",
-   "ihint_en": "Body and movement"
+   "ihint_en": "Body and movement",
+   "crop": "0.8,0.2"
   },
   {
    "id": "sport_frisbee",
@@ -3872,7 +4163,8 @@
    "hint_en": "Throwing a flying disc to each other.",
    "similar": "sport_boomerang",
    "ihint_ru": "Тело и движение",
-   "ihint_en": "Body and movement"
+   "ihint_en": "Body and movement",
+   "crop": "0.8,0.8"
   },
   {
    "id": "sport_boomerang",
@@ -3885,7 +4177,8 @@
    "hint_en": "Comes back when you throw it.",
    "similar": "sport_frisbee",
    "ihint_ru": "Тело и движение",
-   "ihint_en": "Body and movement"
+   "ihint_en": "Body and movement",
+   "crop": "0.8,0.8"
   },
   {
    "id": "sport_trophy",
@@ -3898,7 +4191,8 @@
    "hint_en": "Given to the winner.",
    "similar": "sport_gold_medal",
    "ihint_ru": "Соревнования",
-   "ihint_en": "Competitions"
+   "ihint_en": "Competitions",
+   "crop": "0.6,0.8"
   },
   {
    "id": "sport_gold_medal",
@@ -3911,7 +4205,8 @@
    "hint_en": "The award for first place.",
    "similar": "sport_trophy",
    "ihint_ru": "Соревнования",
-   "ihint_en": "Competitions"
+   "ihint_en": "Competitions",
+   "crop": "0.6,0.8"
   },
   {
    "id": "sport_stadium",
@@ -3924,7 +4219,8 @@
    "hint_en": "A big arena with stands.",
    "similar": "sport_goal",
    "ihint_ru": "Соревнования",
-   "ihint_en": "Competitions"
+   "ihint_en": "Competitions",
+   "crop": "0.8,0.4"
   },
   {
    "id": "sport_finish",
@@ -3937,7 +4233,8 @@
    "hint_en": "The end of a race, a checkered flag.",
    "similar": "sport_stopwatch",
    "ihint_ru": "Соревнования",
-   "ihint_en": "Competitions"
+   "ihint_en": "Competitions",
+   "crop": "0.4,0.4"
   },
   {
    "id": "sport_stopwatch",
@@ -3950,7 +4247,8 @@
    "hint_en": "Times the race.",
    "similar": "sport_finish",
    "ihint_ru": "Соревнования",
-   "ihint_en": "Competitions"
+   "ihint_en": "Competitions",
+   "crop": "0.6,0.8"
   },
   {
    "id": "sport_goal",
@@ -3963,7 +4261,8 @@
    "hint_en": "Where you need to score.",
    "similar": "sport_stadium",
    "ihint_ru": "Соревнования",
-   "ihint_en": "Competitions"
+   "ihint_en": "Competitions",
+   "crop": "0.2,0.4"
   },
   {
    "id": "sport_fan",
@@ -3976,7 +4275,8 @@
    "hint_en": "Cheers and supports the team.",
    "similar": "sport_stadium",
    "ihint_ru": "Соревнования",
-   "ihint_en": "Competitions"
+   "ihint_en": "Competitions",
+   "crop": "0.6,0.6"
   },
   {
    "id": "places_house",
@@ -3989,7 +4289,8 @@
    "hint_en": "A building where a family lives.",
    "similar": "places_cottage",
    "ihint_ru": "Улицы и районы",
-   "ihint_en": "Around town"
+   "ihint_en": "Around town",
+   "crop": "0.6,0.8"
   },
   {
    "id": "places_office",
@@ -4002,7 +4303,8 @@
    "hint_en": "Where people work at computers.",
    "similar": "places_bank",
    "ihint_ru": "Улицы и районы",
-   "ihint_en": "Around town"
+   "ihint_en": "Around town",
+   "crop": "0.8,0.8"
   },
   {
    "id": "places_hospital",
@@ -4015,7 +4317,8 @@
    "hint_en": "Where sick people are treated.",
    "similar": "places_school",
    "ihint_ru": "Улицы и районы",
-   "ihint_en": "Around town"
+   "ihint_en": "Around town",
+   "crop": "0.8,0.6"
   },
   {
    "id": "places_bank",
@@ -4028,7 +4331,8 @@
    "hint_en": "Where money is kept.",
    "similar": "places_atm",
    "ihint_ru": "Улицы и районы",
-   "ihint_en": "Around town"
+   "ihint_en": "Around town",
+   "crop": "0.8,0.8"
   },
   {
    "id": "places_hotel",
@@ -4041,7 +4345,8 @@
    "hint_en": "Where you stay on a trip.",
    "similar": "places_house",
    "ihint_ru": "Улицы и районы",
-   "ihint_en": "Around town"
+   "ihint_en": "Around town",
+   "crop": "0.4,0.8"
   },
   {
    "id": "places_shop",
@@ -4054,7 +4359,8 @@
    "hint_en": "Where you buy groceries near home.",
    "similar": "places_supermarket",
    "ihint_ru": "Улицы и районы",
-   "ihint_en": "Around town"
+   "ihint_en": "Around town",
+   "crop": "0.2,0.6"
   },
   {
    "id": "places_school",
@@ -4067,7 +4373,8 @@
    "hint_en": "Where children go to learn.",
    "similar": "places_university",
    "ihint_ru": "Улицы и районы",
-   "ihint_en": "Around town"
+   "ihint_en": "Around town",
+   "crop": "0.8,0.8"
   },
   {
    "id": "places_tower",
@@ -4080,7 +4387,8 @@
    "hint_en": "A very tall tower with antennas.",
    "similar": "places_bridge",
    "ihint_ru": "Здания и сооружения",
-   "ihint_en": "Buildings and landmarks"
+   "ihint_en": "Buildings and landmarks",
+   "crop": "0.5,0.5"
   },
   {
    "id": "places_mall",
@@ -4093,7 +4401,8 @@
    "hint_en": "Many shops in one building.",
    "similar": "places_supermarket",
    "ihint_ru": "Улицы и районы",
-   "ihint_en": "Around town"
+   "ihint_en": "Around town",
+   "crop": "0.8,0.6"
   },
   {
    "id": "places_post_office",
@@ -4106,7 +4415,8 @@
    "hint_en": "Where you send letters and parcels.",
    "similar": "places_bank",
    "ihint_ru": "Улицы и районы",
-   "ihint_en": "Around town"
+   "ihint_en": "Around town",
+   "crop": "0.8,0.6"
   },
   {
    "id": "places_station",
@@ -4119,7 +4429,8 @@
    "hint_en": "Where you board a train.",
    "similar": "places_airport",
    "ihint_ru": "Улицы и районы",
-   "ihint_en": "Around town"
+   "ihint_en": "Around town",
+   "crop": "0.8,0.6"
   },
   {
    "id": "places_airport",
@@ -4132,7 +4443,8 @@
    "hint_en": "Where planes take off.",
    "similar": "places_station",
    "ihint_ru": "Улицы и районы",
-   "ihint_en": "Around town"
+   "ihint_en": "Around town",
+   "crop": "0.2,0.6"
   },
   {
    "id": "places_cinema",
@@ -4145,7 +4457,8 @@
    "hint_en": "Where you watch films on a big screen.",
    "similar": "places_karaoke",
    "ihint_ru": "Отдых и развлечения",
-   "ihint_en": "Leisure and fun"
+   "ihint_en": "Leisure and fun",
+   "crop": "0.6,0.2"
   },
   {
    "id": "places_barbershop",
@@ -4158,7 +4471,8 @@
    "hint_en": "Where you get a haircut.",
    "similar": "places_shop",
    "ihint_ru": "Улицы и районы",
-   "ihint_en": "Around town"
+   "ihint_en": "Around town",
+   "crop": "0.2,0.4"
   },
   {
    "id": "places_atm",
@@ -4171,7 +4485,8 @@
    "hint_en": "A machine that gives out cash.",
    "similar": "places_bank",
    "ihint_ru": "Улицы и районы",
-   "ihint_en": "Around town"
+   "ihint_en": "Around town",
+   "crop": "0.6,0.2"
   },
   {
    "id": "places_city",
@@ -4184,7 +4499,8 @@
    "hint_en": "Lots of buildings, streets and people.",
    "similar": "places_village",
    "ihint_ru": "Улицы и районы",
-   "ihint_en": "Around town"
+   "ihint_en": "Around town",
+   "crop": "0.8,0.6"
   },
   {
    "id": "places_supermarket",
@@ -4197,7 +4513,8 @@
    "hint_en": "A big store where you take a trolley.",
    "similar": "places_mall",
    "ihint_ru": "Улицы и районы",
-   "ihint_en": "Around town"
+   "ihint_en": "Around town",
+   "crop": "0.2,0.6"
   },
   {
    "id": "places_university",
@@ -4210,7 +4527,8 @@
    "hint_en": "Where students study.",
    "similar": "places_school",
    "ihint_ru": "Улицы и районы",
-   "ihint_en": "Around town"
+   "ihint_en": "Around town",
+   "crop": "0.8,0.6"
   },
   {
    "id": "places_elevator",
@@ -4223,7 +4541,8 @@
    "hint_en": "Takes you to your floor.",
    "similar": "places_tower",
    "ihint_ru": "Улицы и районы",
-   "ihint_en": "Around town"
+   "ihint_en": "Around town",
+   "crop": "0.4,0.2"
   },
   {
    "id": "places_flower_shop",
@@ -4236,7 +4555,8 @@
    "hint_en": "Where you buy bouquets.",
    "similar": "places_shop",
    "ihint_ru": "Улицы и районы",
-   "ihint_en": "Around town"
+   "ihint_en": "Around town",
+   "crop": "0.2,0.6"
   },
   {
    "id": "places_ferris_wheel",
@@ -4249,7 +4569,8 @@
    "hint_en": "A giant wheel with cabins above the city.",
    "similar": "places_roller_coaster",
    "ihint_ru": "Отдых и развлечения",
-   "ihint_en": "Leisure and fun"
+   "ihint_en": "Leisure and fun",
+   "crop": "0.2,0.8"
   },
   {
    "id": "places_roller_coaster",
@@ -4262,7 +4583,8 @@
    "hint_en": "A thrilling ride that takes your breath away.",
    "similar": "places_ferris_wheel",
    "ihint_ru": "Отдых и развлечения",
-   "ihint_en": "Leisure and fun"
+   "ihint_en": "Leisure and fun",
+   "crop": "0.8,0.8"
   },
   {
    "id": "places_carousel",
@@ -4275,7 +4597,8 @@
    "hint_en": "Horses go round to music.",
    "similar": "places_ferris_wheel",
    "ihint_ru": "Отдых и развлечения",
-   "ihint_en": "Leisure and fun"
+   "ihint_en": "Leisure and fun",
+   "crop": "0.6,0.8"
   },
   {
    "id": "places_circus",
@@ -4288,7 +4611,8 @@
    "hint_en": "Clowns, acrobats and a big tent.",
    "similar": "places_carousel",
    "ihint_ru": "Отдых и развлечения",
-   "ihint_en": "Leisure and fun"
+   "ihint_en": "Leisure and fun",
+   "crop": "0.2,0.6"
   },
   {
    "id": "places_playground",
@@ -4301,7 +4625,8 @@
    "hint_en": "Slides and swings in the yard.",
    "similar": "places_park",
    "ihint_ru": "Отдых и развлечения",
-   "ihint_en": "Leisure and fun"
+   "ihint_en": "Leisure and fun",
+   "crop": "0.2,0.6"
   },
   {
    "id": "places_karaoke",
@@ -4314,7 +4639,8 @@
    "hint_en": "You sing along to lyrics on a screen.",
    "similar": "places_cinema",
    "ihint_ru": "Отдых и развлечения",
-   "ihint_en": "Leisure and fun"
+   "ihint_en": "Leisure and fun",
+   "crop": "0.6,0.4"
   },
   {
    "id": "places_aquarium",
@@ -4327,7 +4653,8 @@
    "hint_en": "Huge tanks with fish and sharks.",
    "similar": "places_museum",
    "ihint_ru": "Отдых и развлечения",
-   "ihint_en": "Leisure and fun"
+   "ihint_en": "Leisure and fun",
+   "crop": "0.8,0.2"
   },
   {
    "id": "places_sauna",
@@ -4340,7 +4667,8 @@
    "hint_en": "A hot steamy room.",
    "similar": "places_hot_springs",
    "ihint_ru": "Отдых и развлечения",
-   "ihint_en": "Leisure and fun"
+   "ihint_en": "Leisure and fun",
+   "crop": "0.8,0.8"
   },
   {
    "id": "places_hot_springs",
@@ -4353,7 +4681,8 @@
    "hint_en": "Warm water straight from the ground.",
    "similar": "places_sauna",
    "ihint_ru": "Отдых и развлечения",
-   "ihint_en": "Leisure and fun"
+   "ihint_en": "Leisure and fun",
+   "crop": "0.8,0.6"
   },
   {
    "id": "places_beach",
@@ -4366,7 +4695,8 @@
    "hint_en": "Sand, sea and umbrellas.",
    "similar": "places_island",
    "ihint_ru": "Отдых и развлечения",
-   "ihint_en": "Leisure and fun"
+   "ihint_en": "Leisure and fun",
+   "crop": "0.8,0.4"
   },
   {
    "id": "places_island",
@@ -4379,7 +4709,8 @@
    "hint_en": "Land surrounded by water on all sides.",
    "similar": "places_beach",
    "ihint_ru": "Отдых и развлечения",
-   "ihint_en": "Leisure and fun"
+   "ihint_en": "Leisure and fun",
+   "crop": "0.2,0.4"
   },
   {
    "id": "places_campsite",
@@ -4392,7 +4723,8 @@
    "hint_en": "A place for tents outdoors.",
    "similar": "places_park",
    "ihint_ru": "Отдых и развлечения",
-   "ihint_en": "Leisure and fun"
+   "ihint_en": "Leisure and fun",
+   "crop": "0.8,0.6"
   },
   {
    "id": "places_park",
@@ -4405,7 +4737,8 @@
    "hint_en": "Trees, paths and benches.",
    "similar": "places_playground",
    "ihint_ru": "Отдых и развлечения",
-   "ihint_en": "Leisure and fun"
+   "ihint_en": "Leisure and fun",
+   "crop": "0.8,0.6"
   },
   {
    "id": "places_museum",
@@ -4418,7 +4751,8 @@
    "hint_en": "Where old objects and paintings are kept.",
    "similar": "places_aquarium",
    "ihint_ru": "Отдых и развлечения",
-   "ihint_en": "Leisure and fun"
+   "ihint_en": "Leisure and fun",
+   "crop": "0.8,0.4"
   },
   {
    "id": "places_fountain",
@@ -4431,7 +4765,8 @@
    "hint_en": "Jets of water on a square.",
    "similar": "places_park",
    "ihint_ru": "Отдых и развлечения",
-   "ihint_en": "Leisure and fun"
+   "ihint_en": "Leisure and fun",
+   "crop": "0.8,0.6"
   },
   {
    "id": "places_castle",
@@ -4444,7 +4779,8 @@
    "hint_en": "A stone fortress with towers.",
    "similar": "places_tower",
    "ihint_ru": "Здания и сооружения",
-   "ihint_en": "Buildings and landmarks"
+   "ihint_en": "Buildings and landmarks",
+   "crop": "0.2,0.6"
   },
   {
    "id": "places_church",
@@ -4457,7 +4793,8 @@
    "hint_en": "A building with a spire where people pray.",
    "similar": "places_temple",
    "ihint_ru": "Здания и сооружения",
-   "ihint_en": "Buildings and landmarks"
+   "ihint_en": "Buildings and landmarks",
+   "crop": "0.4,0.8"
   },
   {
    "id": "places_mosque",
@@ -4470,7 +4807,8 @@
    "hint_en": "A building with minarets where people pray.",
    "similar": "places_church",
    "ihint_ru": "Здания и сооружения",
-   "ihint_en": "Buildings and landmarks"
+   "ihint_en": "Buildings and landmarks",
+   "crop": "0.2,0.6"
   },
   {
    "id": "places_temple",
@@ -4483,7 +4821,8 @@
    "hint_en": "An ancient building for worship.",
    "similar": "places_church",
    "ihint_ru": "Здания и сооружения",
-   "ihint_en": "Buildings and landmarks"
+   "ihint_en": "Buildings and landmarks",
+   "crop": "0.2,0.4"
   },
   {
    "id": "places_bridge",
@@ -4496,7 +4835,8 @@
    "hint_en": "Leads across a river.",
    "similar": "places_tower",
    "ihint_ru": "Здания и сооружения",
-   "ihint_en": "Buildings and landmarks"
+   "ihint_en": "Buildings and landmarks",
+   "crop": "0.2,0.6"
   },
   {
    "id": "places_factory",
@@ -4509,7 +4849,8 @@
    "hint_en": "Where things are made; smoke rises from chimneys.",
    "similar": "places_construction",
    "ihint_ru": "Здания и сооружения",
-   "ihint_en": "Buildings and landmarks"
+   "ihint_en": "Buildings and landmarks",
+   "crop": "0.6,0.8"
   },
   {
    "id": "places_construction",
@@ -4522,7 +4863,8 @@
    "hint_en": "Where a building goes up with a crane.",
    "similar": "places_factory",
    "ihint_ru": "Здания и сооружения",
-   "ihint_en": "Buildings and landmarks"
+   "ihint_en": "Buildings and landmarks",
+   "crop": "0.6,0.8"
   },
   {
    "id": "places_abandoned",
@@ -4536,7 +4878,8 @@
    "similar": "places_hut",
    "ihint_ru": "Здания и сооружения",
    "ihint_en": "Buildings and landmarks",
-   "nokids": true
+   "nokids": true,
+   "crop": "0.6,0.2"
   },
   {
    "id": "places_cottage",
@@ -4549,7 +4892,8 @@
    "hint_en": "A house outside the city with a garden.",
    "similar": "places_house",
    "ihint_ru": "Здания и сооружения",
-   "ihint_en": "Buildings and landmarks"
+   "ihint_en": "Buildings and landmarks",
+   "crop": "0.8,0.6"
   },
   {
    "id": "places_hut",
@@ -4562,7 +4906,8 @@
    "hint_en": "A small simple house made of branches.",
    "similar": "places_abandoned",
    "ihint_ru": "Здания и сооружения",
-   "ihint_en": "Buildings and landmarks"
+   "ihint_en": "Buildings and landmarks",
+   "crop": "0.6,0.4"
   },
   {
    "id": "places_statue",
@@ -4575,7 +4920,8 @@
    "hint_en": "A stone figure on a square.",
    "similar": "places_tower",
    "ihint_ru": "Здания и сооружения",
-   "ihint_en": "Buildings and landmarks"
+   "ihint_en": "Buildings and landmarks",
+   "crop": "0.6,0.6"
   },
   {
    "id": "places_railway",
@@ -4588,7 +4934,8 @@
    "hint_en": "Tracks that trains run on.",
    "similar": "places_bridge",
    "ihint_ru": "Здания и сооружения",
-   "ihint_en": "Buildings and landmarks"
+   "ihint_en": "Buildings and landmarks",
+   "crop": "0.6,0.4"
   },
   {
    "id": "places_village",
@@ -4601,7 +4948,8 @@
    "hint_en": "A few houses in the countryside.",
    "similar": "places_city",
    "ihint_ru": "Здания и сооружения",
-   "ihint_en": "Buildings and landmarks"
+   "ihint_en": "Buildings and landmarks",
+   "crop": "0.8,0.6"
   },
   {
    "id": "places_customs",
@@ -4615,7 +4963,8 @@
    "similar": "places_airport",
    "ihint_ru": "Здания и сооружения",
    "ihint_en": "Buildings and landmarks",
-   "nokids": true
+   "nokids": true,
+   "crop": "0.8,0.6"
   },
   {
    "id": "places_wedding",
@@ -4628,7 +4977,8 @@
    "hint_en": "Where people get married.",
    "similar": "places_church",
    "ihint_ru": "Здания и сооружения",
-   "ihint_en": "Buildings and landmarks"
+   "ihint_en": "Buildings and landmarks",
+   "crop": "0.6,0.8"
   },
   {
    "id": "nature_sun",
@@ -4641,7 +4991,8 @@
    "hint_en": "Shines and warms us during the day.",
    "similar": "nature_moon",
    "ihint_ru": "Небо и космос",
-   "ihint_en": "Sky and space"
+   "ihint_en": "Sky and space",
+   "crop": "0.8,0.4"
   },
   {
    "id": "nature_moon",
@@ -4654,7 +5005,8 @@
    "hint_en": "Shines at night and changes shape.",
    "similar": "nature_sun",
    "ihint_ru": "Небо и космос",
-   "ihint_en": "Sky and space"
+   "ihint_en": "Sky and space",
+   "crop": "0.4,0.8"
   },
   {
    "id": "nature_star",
@@ -4667,7 +5019,8 @@
    "hint_en": "Twinkles in the night sky.",
    "similar": "nature_shooting_star",
    "ihint_ru": "Небо и космос",
-   "ihint_en": "Sky and space"
+   "ihint_en": "Sky and space",
+   "crop": "0.4,0.6"
   },
   {
    "id": "nature_earth",
@@ -4680,7 +5033,8 @@
    "hint_en": "Our planet.",
    "similar": "nature_planet",
    "ihint_ru": "Небо и космос",
-   "ihint_en": "Sky and space"
+   "ihint_en": "Sky and space",
+   "crop": "0.8,0.4"
   },
   {
    "id": "nature_planet",
@@ -4693,7 +5047,8 @@
    "hint_en": "A planet with rings.",
    "similar": "nature_earth",
    "ihint_ru": "Небо и космос",
-   "ihint_en": "Sky and space"
+   "ihint_en": "Sky and space",
+   "crop": "0.8,0.4"
   },
   {
    "id": "nature_comet",
@@ -4706,7 +5061,8 @@
    "hint_en": "Flies across the sky with a fiery tail.",
    "similar": "nature_shooting_star",
    "ihint_ru": "Небо и космос",
-   "ihint_en": "Sky and space"
+   "ihint_en": "Sky and space",
+   "crop": "0.6,0.4"
   },
   {
    "id": "nature_milky_way",
@@ -4719,7 +5075,8 @@
    "hint_en": "Our galaxy, a band of stars.",
    "similar": "nature_star",
    "ihint_ru": "Небо и космос",
-   "ihint_en": "Sky and space"
+   "ihint_en": "Sky and space",
+   "crop": "0.6,0.4"
   },
   {
    "id": "nature_sunrise",
@@ -4732,7 +5089,8 @@
    "hint_en": "The sun rising in the morning.",
    "similar": "nature_sun",
    "ihint_ru": "Небо и космос",
-   "ihint_en": "Sky and space"
+   "ihint_en": "Sky and space",
+   "crop": "0.6,0.4"
   },
   {
    "id": "nature_shooting_star",
@@ -4745,7 +5103,8 @@
    "hint_en": "Make a wish when you see one.",
    "similar": "nature_comet",
    "ihint_ru": "Небо и космос",
-   "ihint_en": "Sky and space"
+   "ihint_en": "Sky and space",
+   "crop": "0.2,0.6"
   },
   {
    "id": "nature_eclipse",
@@ -4758,7 +5117,8 @@
    "hint_en": "The moon covers the sun.",
    "similar": "nature_moon",
    "ihint_ru": "Небо и космос",
-   "ihint_en": "Sky and space"
+   "ihint_en": "Sky and space",
+   "crop": "0.8,0.6"
   },
   {
    "id": "nature_cloud",
@@ -4771,7 +5131,8 @@
    "hint_en": "White and fluffy, floats in the sky.",
    "similar": "nature_fog",
    "ihint_ru": "Погода",
-   "ihint_en": "Weather"
+   "ihint_en": "Weather",
+   "crop": "0.8,0.6"
   },
   {
    "id": "nature_rain",
@@ -4784,7 +5145,8 @@
    "hint_en": "Water falling from the sky in drops.",
    "similar": "nature_snowfall",
    "ihint_ru": "Погода",
-   "ihint_en": "Weather"
+   "ihint_en": "Weather",
+   "crop": "0.6,0.2"
   },
   {
    "id": "nature_thunderstorm",
@@ -4797,7 +5159,8 @@
    "hint_en": "Heavy rain with thunder and lightning.",
    "similar": "nature_lightning",
    "ihint_ru": "Погода",
-   "ihint_en": "Weather"
+   "ihint_en": "Weather",
+   "crop": "0.6,0.2"
   },
   {
    "id": "nature_lightning",
@@ -4810,7 +5173,8 @@
    "hint_en": "A bright flash in the sky during a storm.",
    "similar": "nature_thunderstorm",
    "ihint_ru": "Погода",
-   "ihint_en": "Weather"
+   "ihint_en": "Weather",
+   "crop": "0.4,0.8"
   },
   {
    "id": "nature_snowflake",
@@ -4823,7 +5187,8 @@
    "hint_en": "A six-pointed ice crystal.",
    "similar": "nature_snowfall",
    "ihint_ru": "Погода",
-   "ihint_en": "Weather"
+   "ihint_en": "Weather",
+   "crop": "0.6,0.2"
   },
   {
    "id": "nature_snowman",
@@ -4836,7 +5201,8 @@
    "hint_en": "Made of snow with a carrot nose.",
    "similar": "nature_snowflake",
    "ihint_ru": "Погода",
-   "ihint_en": "Weather"
+   "ihint_en": "Weather",
+   "crop": "0.6,0.8"
   },
   {
    "id": "nature_rainbow",
@@ -4849,7 +5215,8 @@
    "hint_en": "A colourful arc after the rain.",
    "similar": "nature_sunrise",
    "ihint_ru": "Погода",
-   "ihint_en": "Weather"
+   "ihint_en": "Weather",
+   "crop": "0.8,0.4"
   },
   {
    "id": "nature_tornado",
@@ -4862,7 +5229,8 @@
    "hint_en": "A spinning column of wind up to the sky.",
    "similar": "nature_hurricane",
    "ihint_ru": "Погода",
-   "ihint_en": "Weather"
+   "ihint_en": "Weather",
+   "crop": "0.6,0.2"
   },
   {
    "id": "nature_fog",
@@ -4875,7 +5243,8 @@
    "hint_en": "A white haze; you can't see anything.",
    "similar": "nature_cloud",
    "ihint_ru": "Погода",
-   "ihint_en": "Weather"
+   "ihint_en": "Weather",
+   "crop": "0.2,0.8"
   },
   {
    "id": "nature_wind",
@@ -4888,7 +5257,8 @@
    "hint_en": "Blows and shakes the trees.",
    "similar": "nature_tornado",
    "ihint_ru": "Погода",
-   "ihint_en": "Weather"
+   "ihint_en": "Weather",
+   "crop": "0.6,0.6"
   },
   {
    "id": "nature_snowfall",
@@ -4901,7 +5271,8 @@
    "hint_en": "Snow falling from the sky.",
    "similar": "nature_rain",
    "ihint_ru": "Погода",
-   "ihint_en": "Weather"
+   "ihint_en": "Weather",
+   "crop": "0.5,0.5"
   },
   {
    "id": "nature_heat",
@@ -4914,7 +5285,8 @@
    "hint_en": "Very hot; the thermometer is high.",
    "similar": "nature_sun",
    "ihint_ru": "Погода",
-   "ihint_en": "Weather"
+   "ihint_en": "Weather",
+   "crop": "0.6,0.4"
   },
   {
    "id": "nature_hurricane",
@@ -4923,11 +5295,12 @@
    "emoji": "🌀",
    "ru": "ураган",
    "en": "hurricane",
-   "hint_ru": "Сильнейший ветер с дождём над морем.",
-   "hint_en": "A powerful storm with wind and rain over the sea.",
+   "hint_ru": "Очень сильный ветер с дождём над морем.",
+   "hint_en": "A very strong storm with wind and rain.",
    "similar": "nature_tornado",
    "ihint_ru": "Погода",
-   "ihint_en": "Weather"
+   "ihint_en": "Weather",
+   "crop": "0.8,0.8"
   },
   {
    "id": "nature_wave",
@@ -4940,7 +5313,8 @@
    "hint_en": "Water rises and crashes on the shore.",
    "similar": "nature_drop",
    "ihint_ru": "Земля и вода",
-   "ihint_en": "Land and water"
+   "ihint_en": "Land and water",
+   "crop": "0.8,0.8"
   },
   {
    "id": "nature_drop",
@@ -4953,7 +5327,8 @@
    "hint_en": "A tiny bit of water.",
    "similar": "nature_wave",
    "ihint_ru": "Земля и вода",
-   "ihint_en": "Land and water"
+   "ihint_en": "Land and water",
+   "crop": "0.4,0.6"
   },
   {
    "id": "nature_fire",
@@ -4966,7 +5341,8 @@
    "hint_en": "Hot and bright; wood burns in it.",
    "similar": "nature_volcano",
    "ihint_ru": "Земля и вода",
-   "ihint_en": "Land and water"
+   "ihint_en": "Land and water",
+   "crop": "0.6,0.8"
   },
   {
    "id": "nature_volcano",
@@ -4979,7 +5355,8 @@
    "hint_en": "A mountain that pours out lava.",
    "similar": "nature_mountain",
    "ihint_ru": "Земля и вода",
-   "ihint_en": "Land and water"
+   "ihint_en": "Land and water",
+   "crop": "0.6,0.2"
   },
   {
    "id": "nature_mountain",
@@ -4992,7 +5369,8 @@
    "hint_en": "A very high hill.",
    "similar": "nature_volcano",
    "ihint_ru": "Земля и вода",
-   "ihint_en": "Land and water"
+   "ihint_en": "Land and water",
+   "crop": "0.8,0.8"
   },
   {
    "id": "nature_desert",
@@ -5005,7 +5383,8 @@
    "hint_en": "Sand, heat and almost no water.",
    "similar": "nature_mountain",
    "ihint_ru": "Земля и вода",
-   "ihint_en": "Land and water"
+   "ihint_en": "Land and water",
+   "crop": "0.2,0.8"
   },
   {
    "id": "nature_rock",
@@ -5018,7 +5397,8 @@
    "hint_en": "Hard and heavy, lies on the ground.",
    "similar": "nature_diamond",
    "ihint_ru": "Земля и вода",
-   "ihint_en": "Land and water"
+   "ihint_en": "Land and water",
+   "crop": "0.8,0.6"
   },
   {
    "id": "nature_shell",
@@ -5031,7 +5411,8 @@
    "hint_en": "Found on the seashore.",
    "similar": "nature_coral",
    "ihint_ru": "Земля и вода",
-   "ihint_en": "Land and water"
+   "ihint_en": "Land and water",
+   "crop": "0.4,0.8"
   },
   {
    "id": "nature_coral",
@@ -5044,7 +5425,8 @@
    "hint_en": "A living reef in warm seas.",
    "similar": "nature_shell",
    "ihint_ru": "Земля и вода",
-   "ihint_en": "Land and water"
+   "ihint_en": "Land and water",
+   "crop": "0.2,0.6"
   },
   {
    "id": "nature_diamond",
@@ -5057,7 +5439,8 @@
    "hint_en": "The hardest and most precious stone.",
    "similar": "nature_rock",
    "ihint_ru": "Земля и вода",
-   "ihint_en": "Land and water"
+   "ihint_en": "Land and water",
+   "crop": "0.4,0.6"
   },
   {
    "id": "nature_tree",
@@ -5070,7 +5453,8 @@
    "hint_en": "A trunk, branches and leaves.",
    "similar": "nature_fir",
    "ihint_ru": "Растения",
-   "ihint_en": "Plants"
+   "ihint_en": "Plants",
+   "crop": "0.6,0.2"
   },
   {
    "id": "nature_fir",
@@ -5083,7 +5467,8 @@
    "hint_en": "An evergreen tree with needles.",
    "similar": "nature_tree",
    "ihint_ru": "Растения",
-   "ihint_en": "Plants"
+   "ihint_en": "Plants",
+   "crop": "0.4,0.8"
   },
   {
    "id": "nature_palm",
@@ -5096,7 +5481,8 @@
    "hint_en": "Grows in the south; coconuts grow on it.",
    "similar": "nature_cactus",
    "ihint_ru": "Растения",
-   "ihint_en": "Plants"
+   "ihint_en": "Plants",
+   "crop": "0.5,0.5"
   },
   {
    "id": "nature_cactus",
@@ -5109,7 +5495,8 @@
    "hint_en": "A prickly desert plant.",
    "similar": "nature_palm",
    "ihint_ru": "Растения",
-   "ihint_en": "Plants"
+   "ihint_en": "Plants",
+   "crop": "0.6,0.6"
   },
   {
    "id": "nature_sunflower",
@@ -5122,7 +5509,8 @@
    "hint_en": "A big yellow flower with seeds.",
    "similar": "nature_chamomile",
    "ihint_ru": "Растения",
-   "ihint_en": "Plants"
+   "ihint_en": "Plants",
+   "crop": "0.4,0.2"
   },
   {
    "id": "nature_rose",
@@ -5135,7 +5523,8 @@
    "hint_en": "A red flower with thorns.",
    "similar": "nature_tulip",
    "ihint_ru": "Растения",
-   "ihint_en": "Plants"
+   "ihint_en": "Plants",
+   "crop": "0.6,0.2"
   },
   {
    "id": "nature_tulip",
@@ -5148,7 +5537,8 @@
    "hint_en": "A cup-shaped spring flower.",
    "similar": "nature_rose",
    "ihint_ru": "Растения",
-   "ihint_en": "Plants"
+   "ihint_en": "Plants",
+   "crop": "0.6,0.2"
   },
   {
    "id": "nature_chamomile",
@@ -5161,7 +5551,8 @@
    "hint_en": "White petals and a yellow centre.",
    "similar": "nature_sunflower",
    "ihint_ru": "Растения",
-   "ihint_en": "Plants"
+   "ihint_en": "Plants",
+   "crop": "0.4,0.6"
   },
   {
    "id": "nature_sakura",
@@ -5174,7 +5565,8 @@
    "hint_en": "A Japanese cherry tree with pink blossom.",
    "similar": "nature_tulip",
    "ihint_ru": "Растения",
-   "ihint_en": "Plants"
+   "ihint_en": "Plants",
+   "crop": "0.6,0.2"
   },
   {
    "id": "nature_maple_leaf",
@@ -5187,7 +5579,8 @@
    "hint_en": "A pointed leaf that turns red in autumn.",
    "similar": "nature_leaf",
    "ihint_ru": "Растения",
-   "ihint_en": "Plants"
+   "ihint_en": "Plants",
+   "crop": "0.6,0.6"
   },
   {
    "id": "nature_fallen_leaves",
@@ -5200,7 +5593,8 @@
    "hint_en": "Leaves falling from trees in autumn.",
    "similar": "nature_maple_leaf",
    "ihint_ru": "Растения",
-   "ihint_en": "Plants"
+   "ihint_en": "Plants",
+   "crop": "0.5,0.5"
   },
   {
    "id": "nature_clover",
@@ -5213,7 +5607,8 @@
    "hint_en": "A four-leaf one brings luck.",
    "similar": "nature_grass",
    "ihint_ru": "Растения",
-   "ihint_en": "Plants"
+   "ihint_en": "Plants",
+   "crop": "0.6,0.2"
   },
   {
    "id": "nature_wheat",
@@ -5226,7 +5621,8 @@
    "hint_en": "Ears of grain used to make flour.",
    "similar": "nature_grass",
    "ihint_ru": "Растения",
-   "ihint_en": "Plants"
+   "ihint_en": "Plants",
+   "crop": "0.6,0.2"
   },
   {
    "id": "nature_sprout",
@@ -5239,7 +5635,8 @@
    "hint_en": "A tiny plant just out of the seed.",
    "similar": "nature_grass",
    "ihint_ru": "Растения",
-   "ihint_en": "Plants"
+   "ihint_en": "Plants",
+   "crop": "0.5,0.5"
   },
   {
    "id": "nature_grass",
@@ -5252,7 +5649,8 @@
    "hint_en": "Green and grows in meadows.",
    "similar": "nature_clover",
    "ihint_ru": "Растения",
-   "ihint_en": "Plants"
+   "ihint_en": "Plants",
+   "crop": "0.6,0.4"
   },
   {
    "id": "nature_chestnut",
@@ -5265,7 +5663,8 @@
    "hint_en": "A shiny nut in a spiky husk.",
    "similar": "nature_maple_leaf",
    "ihint_ru": "Растения",
-   "ihint_en": "Plants"
+   "ihint_en": "Plants",
+   "crop": "0.4,0.4"
   },
   {
    "id": "nature_leaf",
@@ -5278,7 +5677,8 @@
    "hint_en": "Green and carried by the wind.",
    "similar": "nature_maple_leaf",
    "ihint_ru": "Растения",
-   "ihint_en": "Plants"
+   "ihint_en": "Plants",
+   "crop": "0.8,0.4"
   },
   {
    "id": "clothes_tshirt",
@@ -5291,7 +5691,8 @@
    "hint_en": "Light top with short sleeves.",
    "similar": "clothes_shirt",
    "ihint_ru": "Одежда",
-   "ihint_en": "Clothing"
+   "ihint_en": "Clothing",
+   "crop": "0.2,0.4"
   },
   {
    "id": "clothes_jeans",
@@ -5304,7 +5705,8 @@
    "hint_en": "Blue trousers made of denim.",
    "similar": "clothes_shorts",
    "ihint_ru": "Одежда",
-   "ihint_en": "Clothing"
+   "ihint_en": "Clothing",
+   "crop": "0.6,0.2"
   },
   {
    "id": "clothes_dress",
@@ -5317,7 +5719,8 @@
    "hint_en": "A one-piece garment from shoulders to knees.",
    "similar": "clothes_blouse",
    "ihint_ru": "Одежда",
-   "ihint_en": "Clothing"
+   "ihint_en": "Clothing",
+   "crop": "0.4,0.8"
   },
   {
    "id": "clothes_shirt",
@@ -5330,7 +5733,8 @@
    "hint_en": "Has a collar and buttons; worn with a tie.",
    "similar": "clothes_tshirt",
    "ihint_ru": "Одежда",
-   "ihint_en": "Clothing"
+   "ihint_en": "Clothing",
+   "crop": "0.8,0.6"
   },
   {
    "id": "clothes_coat",
@@ -5343,7 +5747,8 @@
    "hint_en": "Warm long outerwear.",
    "similar": "clothes_vest",
    "ihint_ru": "Одежда",
-   "ihint_en": "Clothing"
+   "ihint_en": "Clothing",
+   "crop": "0.4,0.2"
   },
   {
    "id": "clothes_lab_coat",
@@ -5356,7 +5761,8 @@
    "hint_en": "White, worn by doctors and scientists.",
    "similar": "clothes_coat",
    "ihint_ru": "Одежда",
-   "ihint_en": "Clothing"
+   "ihint_en": "Clothing",
+   "crop": "0.8,0.6"
   },
   {
    "id": "clothes_vest",
@@ -5369,7 +5775,8 @@
    "hint_en": "Bright reflective vest for road workers.",
    "similar": "clothes_coat",
    "ihint_ru": "Одежда",
-   "ihint_en": "Clothing"
+   "ihint_en": "Clothing",
+   "crop": "0.6,0.2"
   },
   {
    "id": "clothes_blouse",
@@ -5382,7 +5789,8 @@
    "hint_en": "A light women's shirt.",
    "similar": "clothes_dress",
    "ihint_ru": "Одежда",
-   "ihint_en": "Clothing"
+   "ihint_en": "Clothing",
+   "crop": "0.2,0.6"
   },
   {
    "id": "clothes_shorts",
@@ -5395,7 +5803,8 @@
    "hint_en": "Short trousers for summer.",
    "similar": "clothes_jeans",
    "ihint_ru": "Одежда",
-   "ihint_en": "Clothing"
+   "ihint_en": "Clothing",
+   "crop": "0.8,0.6"
   },
   {
    "id": "clothes_swimsuit",
@@ -5408,7 +5817,8 @@
    "hint_en": "You swim in it at the pool.",
    "similar": "clothes_bikini",
    "ihint_ru": "Одежда",
-   "ihint_en": "Clothing"
+   "ihint_en": "Clothing",
+   "crop": "0.6,0.4"
   },
   {
    "id": "clothes_swim_briefs",
@@ -5421,7 +5831,8 @@
    "hint_en": "Men's swimwear.",
    "similar": "clothes_swimsuit",
    "ihint_ru": "Одежда",
-   "ihint_en": "Clothing"
+   "ihint_en": "Clothing",
+   "crop": "0.6,0.6"
   },
   {
    "id": "clothes_bikini",
@@ -5434,7 +5845,8 @@
    "hint_en": "A two-piece swimsuit.",
    "similar": "clothes_swimsuit",
    "ihint_ru": "Одежда",
-   "ihint_en": "Clothing"
+   "ihint_en": "Clothing",
+   "crop": "0.6,0.6"
   },
   {
    "id": "clothes_kimono",
@@ -5447,7 +5859,8 @@
    "hint_en": "Japanese robe with wide sleeves.",
    "similar": "clothes_sari",
    "ihint_ru": "Одежда",
-   "ihint_en": "Clothing"
+   "ihint_en": "Clothing",
+   "crop": "0.6,0.4"
   },
   {
    "id": "clothes_sari",
@@ -5460,7 +5873,8 @@
    "hint_en": "Indian garment made of a long cloth.",
    "similar": "clothes_kimono",
    "ihint_ru": "Одежда",
-   "ihint_en": "Clothing"
+   "ihint_en": "Clothing",
+   "crop": "0.6,0.4"
   },
   {
    "id": "clothes_tank_top",
@@ -5473,7 +5887,8 @@
    "hint_en": "Sleeveless sports top.",
    "similar": "clothes_tshirt",
    "ihint_ru": "Одежда",
-   "ihint_en": "Clothing"
+   "ihint_en": "Clothing",
+   "crop": "0.4,0.8"
   },
   {
    "id": "clothes_socks",
@@ -5486,7 +5901,8 @@
    "hint_en": "You put them on before shoes.",
    "similar": "clothes_gloves",
    "ihint_ru": "Одежда",
-   "ihint_en": "Clothing"
+   "ihint_en": "Clothing",
+   "crop": "0.6,0.6"
   },
   {
    "id": "clothes_gloves",
@@ -5499,7 +5915,8 @@
    "hint_en": "Keep your hands warm in winter.",
    "similar": "clothes_scarf",
    "ihint_ru": "Одежда",
-   "ihint_en": "Clothing"
+   "ihint_en": "Clothing",
+   "crop": "0.8,0.4"
   },
   {
    "id": "clothes_scarf",
@@ -5512,7 +5929,8 @@
    "hint_en": "Wrapped around your neck in the cold.",
    "similar": "clothes_gloves",
    "ihint_ru": "Одежда",
-   "ihint_en": "Clothing"
+   "ihint_en": "Clothing",
+   "crop": "0.6,0.6"
   },
   {
    "id": "clothes_sun_hat",
@@ -5525,7 +5943,8 @@
    "hint_en": "A wide brim protects from the sun.",
    "similar": "clothes_cap",
    "ihint_ru": "Головные уборы",
-   "ihint_en": "Headwear"
+   "ihint_en": "Headwear",
+   "crop": "0.2,0.6"
   },
   {
    "id": "clothes_top_hat",
@@ -5538,7 +5957,8 @@
    "hint_en": "A magician's tall black hat.",
    "similar": "clothes_sun_hat",
    "ihint_ru": "Головные уборы",
-   "ihint_en": "Headwear"
+   "ihint_en": "Headwear",
+   "crop": "0.5,0.5"
   },
   {
    "id": "clothes_cap",
@@ -5551,7 +5971,8 @@
    "hint_en": "A hat with a visor.",
    "similar": "clothes_sun_hat",
    "ihint_ru": "Головные уборы",
-   "ihint_en": "Headwear"
+   "ihint_en": "Headwear",
+   "crop": "0.8,0.4"
   },
   {
    "id": "clothes_helmet",
@@ -5564,7 +5985,8 @@
    "hint_en": "Protects your head on a building site.",
    "similar": "clothes_cap",
    "ihint_ru": "Головные уборы",
-   "ihint_en": "Headwear"
+   "ihint_en": "Headwear",
+   "crop": "0.8,0.6"
   },
   {
    "id": "clothes_crown",
@@ -5577,7 +5999,8 @@
    "hint_en": "Kings wear it.",
    "similar": "clothes_top_hat",
    "ihint_ru": "Головные уборы",
-   "ihint_en": "Headwear"
+   "ihint_en": "Headwear",
+   "crop": "0.2,0.6"
   },
   {
    "id": "clothes_sneakers",
@@ -5590,7 +6013,8 @@
    "hint_en": "Sports shoes for running.",
    "similar": "clothes_shoes",
    "ihint_ru": "Обувь",
-   "ihint_en": "Footwear"
+   "ihint_en": "Footwear",
+   "crop": "0.8,0.6"
   },
   {
    "id": "clothes_shoes",
@@ -5603,7 +6027,8 @@
    "hint_en": "Smart leather footwear.",
    "similar": "clothes_sneakers",
    "ihint_ru": "Обувь",
-   "ihint_en": "Footwear"
+   "ihint_en": "Footwear",
+   "crop": "0.2,0.6"
   },
   {
    "id": "clothes_high_heels",
@@ -5616,7 +6041,8 @@
    "hint_en": "Women's shoes with tall heels.",
    "similar": "clothes_flats",
    "ihint_ru": "Обувь",
-   "ihint_en": "Footwear"
+   "ihint_en": "Footwear",
+   "crop": "0.4,0.4"
   },
   {
    "id": "clothes_sandals",
@@ -5629,7 +6055,8 @@
    "hint_en": "Open summer shoes with straps.",
    "similar": "clothes_flip_flops",
    "ihint_ru": "Обувь",
-   "ihint_en": "Footwear"
+   "ihint_en": "Footwear",
+   "crop": "0.6,0.4"
   },
   {
    "id": "clothes_flip_flops",
@@ -5642,7 +6069,8 @@
    "hint_en": "Beach shoes held between the toes.",
    "similar": "clothes_sandals",
    "ihint_ru": "Обувь",
-   "ihint_en": "Footwear"
+   "ihint_en": "Footwear",
+   "crop": "0.6,0.6"
   },
   {
    "id": "clothes_boots",
@@ -5655,7 +6083,8 @@
    "hint_en": "Tall shoes up to the knees.",
    "similar": "clothes_hiking_boots",
    "ihint_ru": "Обувь",
-   "ihint_en": "Footwear"
+   "ihint_en": "Footwear",
+   "crop": "0.6,0.2"
   },
   {
    "id": "clothes_hiking_boots",
@@ -5668,7 +6097,8 @@
    "hint_en": "Sturdy shoes for hiking.",
    "similar": "clothes_boots",
    "ihint_ru": "Обувь",
-   "ihint_en": "Footwear"
+   "ihint_en": "Footwear",
+   "crop": "0.8,0.4"
   },
   {
    "id": "clothes_flats",
@@ -5681,7 +6111,8 @@
    "hint_en": "Light shoes without heels.",
    "similar": "clothes_high_heels",
    "ihint_ru": "Обувь",
-   "ihint_en": "Footwear"
+   "ihint_en": "Footwear",
+   "crop": "0.4,0.6"
   },
   {
    "id": "clothes_laces",
@@ -5694,7 +6125,8 @@
    "hint_en": "You tie them in a bow on your shoes.",
    "similar": "clothes_sneakers",
    "ihint_ru": "Обувь",
-   "ihint_en": "Footwear"
+   "ihint_en": "Footwear",
+   "crop": "0.4,0.6"
   },
   {
    "id": "clothes_ring",
@@ -5707,7 +6139,8 @@
    "hint_en": "Worn on a finger.",
    "similar": "clothes_beads",
    "ihint_ru": "Аксессуары",
-   "ihint_en": "Accessories"
+   "ihint_en": "Accessories",
+   "crop": "0.4,0.4"
   },
   {
    "id": "clothes_glasses",
@@ -5720,7 +6153,8 @@
    "hint_en": "Help you see better.",
    "similar": "clothes_sunglasses",
    "ihint_ru": "Аксессуары",
-   "ihint_en": "Accessories"
+   "ihint_en": "Accessories",
+   "crop": "0.5,0.5"
   },
   {
    "id": "clothes_sunglasses",
@@ -5733,7 +6167,8 @@
    "hint_en": "Protect your eyes from the sun.",
    "similar": "clothes_glasses",
    "ihint_ru": "Аксессуары",
-   "ihint_en": "Accessories"
+   "ihint_en": "Accessories",
+   "crop": "0.5,0.5"
   },
   {
    "id": "clothes_goggles",
@@ -5746,7 +6181,8 @@
    "hint_en": "Fit tightly to protect your eyes.",
    "similar": "clothes_sunglasses",
    "ihint_ru": "Аксессуары",
-   "ihint_en": "Accessories"
+   "ihint_en": "Accessories",
+   "crop": "0.8,0.4"
   },
   {
    "id": "clothes_handbag",
@@ -5759,7 +6195,8 @@
    "hint_en": "You carry things in it.",
    "similar": "clothes_purse",
    "ihint_ru": "Аксессуары",
-   "ihint_en": "Accessories"
+   "ihint_en": "Accessories",
+   "crop": "0.4,0.8"
   },
   {
    "id": "clothes_purse",
@@ -5772,7 +6209,8 @@
    "hint_en": "Where you keep money.",
    "similar": "clothes_handbag",
    "ihint_ru": "Аксессуары",
-   "ihint_en": "Accessories"
+   "ihint_en": "Accessories",
+   "crop": "0.4,0.4"
   },
   {
    "id": "clothes_backpack",
@@ -5785,7 +6223,8 @@
    "hint_en": "Worn on your back to school.",
    "similar": "clothes_briefcase",
    "ihint_ru": "Аксессуары",
-   "ihint_en": "Accessories"
+   "ihint_en": "Accessories",
+   "crop": "0.4,0.4"
   },
   {
    "id": "clothes_briefcase",
@@ -5798,7 +6237,8 @@
    "hint_en": "A business bag for papers.",
    "similar": "clothes_backpack",
    "ihint_ru": "Аксессуары",
-   "ihint_en": "Accessories"
+   "ihint_en": "Accessories",
+   "crop": "0.4,0.6"
   },
   {
    "id": "clothes_bow",
@@ -5811,7 +6251,8 @@
    "hint_en": "A ribbon tied nicely.",
    "similar": "clothes_beads",
    "ihint_ru": "Аксессуары",
-   "ihint_en": "Accessories"
+   "ihint_en": "Accessories",
+   "crop": "0.2,0.4"
   },
   {
    "id": "clothes_lipstick",
@@ -5824,7 +6265,8 @@
    "hint_en": "Used to colour lips.",
    "similar": "clothes_nail_polish",
    "ihint_ru": "Аксессуары",
-   "ihint_en": "Accessories"
+   "ihint_en": "Accessories",
+   "crop": "0.5,0.5"
   },
   {
    "id": "clothes_nail_polish",
@@ -5837,7 +6279,8 @@
    "hint_en": "Used to paint nails.",
    "similar": "clothes_lipstick",
    "ihint_ru": "Аксессуары",
-   "ihint_en": "Accessories"
+   "ihint_en": "Accessories",
+   "crop": "0.6,0.6"
   },
   {
    "id": "clothes_watch",
@@ -5850,7 +6293,8 @@
    "hint_en": "Worn on the wrist to tell the time.",
    "similar": "clothes_ring",
    "ihint_ru": "Аксессуары",
-   "ihint_en": "Accessories"
+   "ihint_en": "Accessories",
+   "crop": "0.4,0.8"
   },
   {
    "id": "clothes_beads",
@@ -5863,7 +6307,8 @@
    "hint_en": "Small balls on a string worn around the neck.",
    "similar": "clothes_ring",
    "ihint_ru": "Аксессуары",
-   "ihint_en": "Accessories"
+   "ihint_en": "Accessories",
+   "crop": "0.4,0.6"
   },
   {
    "id": "clothes_shopping_bag",
@@ -5876,7 +6321,8 @@
    "hint_en": "You leave the shop with them.",
    "similar": "clothes_handbag",
    "ihint_ru": "Аксессуары",
-   "ihint_en": "Accessories"
+   "ihint_en": "Accessories",
+   "crop": "0.8,0.6"
   },
   {
    "id": "clothes_label",
@@ -5889,7 +6335,8 @@
    "hint_en": "Shows the price and size.",
    "similar": "clothes_button",
    "ihint_ru": "Аксессуары",
-   "ihint_en": "Accessories"
+   "ihint_en": "Accessories",
+   "crop": "0.4,0.8"
   },
   {
    "id": "clothes_button",
@@ -5902,7 +6349,8 @@
    "hint_en": "Fastens a shirt.",
    "similar": "clothes_label",
    "ihint_ru": "Аксессуары",
-   "ihint_en": "Accessories"
+   "ihint_en": "Accessories",
+   "crop": "0.8,0.4"
   },
   {
    "id": "clothes_pouch",
@@ -5915,7 +6363,8 @@
    "hint_en": "A small bag for little things.",
    "similar": "clothes_purse",
    "ihint_ru": "Аксессуары",
-   "ihint_en": "Accessories"
+   "ihint_en": "Accessories",
+   "crop": "0.6,0.4"
   },
   {
    "id": "clothes_amulet",
@@ -5928,7 +6377,8 @@
    "hint_en": "A blue \"eye\" charm for protection.",
    "similar": "clothes_beads",
    "ihint_ru": "Аксессуары",
-   "ihint_en": "Accessories"
+   "ihint_en": "Accessories",
+   "crop": "0.4,0.8"
   },
   {
    "id": "tech_smartphone",
@@ -5941,7 +6391,8 @@
    "hint_en": "A phone with a touch screen.",
    "similar": "tech_landline",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.6,0.4"
   },
   {
    "id": "tech_laptop",
@@ -5954,7 +6405,8 @@
    "hint_en": "A computer that folds shut.",
    "similar": "tech_computer",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.8,0.4"
   },
   {
    "id": "tech_computer",
@@ -5967,7 +6419,8 @@
    "hint_en": "A big monitor on a desk.",
    "similar": "tech_laptop",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.6,0.2"
   },
   {
    "id": "tech_keyboard",
@@ -5980,7 +6433,8 @@
    "hint_en": "You type letters on it.",
    "similar": "tech_computer_mouse",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.5,0.5"
   },
   {
    "id": "tech_computer_mouse",
@@ -5993,7 +6447,8 @@
    "hint_en": "Move it on the desk to move the pointer.",
    "similar": "tech_keyboard",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.2,0.6"
   },
   {
    "id": "tech_printer",
@@ -6006,7 +6461,8 @@
    "hint_en": "Prints on paper.",
    "similar": "tech_fax",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.2,0.6"
   },
   {
    "id": "tech_tv",
@@ -6019,7 +6475,8 @@
    "hint_en": "You watch films and news at home.",
    "similar": "tech_radio",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.6,0.8"
   },
   {
    "id": "tech_radio",
@@ -6032,7 +6489,8 @@
    "hint_en": "Plays music and news without pictures.",
    "similar": "tech_tv",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.4,0.8"
   },
   {
    "id": "tech_headphones",
@@ -6045,7 +6503,8 @@
    "hint_en": "You hear music; others don't.",
    "similar": "tech_speaker",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.5,0.5"
   },
   {
    "id": "tech_game_controller",
@@ -6058,7 +6517,8 @@
    "hint_en": "Held in your hands to play games.",
    "similar": "tech_joystick",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.2,0.6"
   },
   {
    "id": "tech_joystick",
@@ -6071,7 +6531,8 @@
    "hint_en": "A lever for arcade games.",
    "similar": "tech_game_controller",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.6,0.8"
   },
   {
    "id": "tech_landline",
@@ -6084,7 +6545,8 @@
    "hint_en": "An old phone with a corded handset.",
    "similar": "tech_smartphone",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.6,0.6"
   },
   {
    "id": "tech_pager",
@@ -6097,7 +6559,8 @@
    "hint_en": "An old device for short messages.",
    "similar": "tech_fax",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.4,0.4"
   },
   {
    "id": "tech_fax",
@@ -6110,7 +6573,8 @@
    "hint_en": "Sends documents over a phone line.",
    "similar": "tech_printer",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.8,0.6"
   },
   {
    "id": "tech_robot",
@@ -6123,7 +6587,8 @@
    "hint_en": "A machine that looks like a person.",
    "similar": "tech_computer",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.6,0.6"
   },
   {
    "id": "tech_microscope",
@@ -6136,7 +6601,8 @@
    "hint_en": "Shows very tiny things.",
    "similar": "tech_magnifier",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.6,0.8"
   },
   {
    "id": "tech_abacus",
@@ -6149,7 +6615,8 @@
    "hint_en": "An old bead \"calculator\".",
    "similar": "tech_computer",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.4,0.6"
   },
   {
    "id": "tech_microphone",
@@ -6162,7 +6629,8 @@
    "hint_en": "You speak into it to be louder.",
    "similar": "tech_speaker",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.5,0.5"
   },
   {
    "id": "tech_speaker",
@@ -6175,7 +6643,8 @@
    "hint_en": "Plays music loudly.",
    "similar": "tech_headphones",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.4,0.8"
   },
   {
    "id": "tech_antenna",
@@ -6188,7 +6657,8 @@
    "hint_en": "A dish that catches signals.",
    "similar": "tech_wifi",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.6,0.2"
   },
   {
    "id": "tech_projector",
@@ -6201,7 +6671,8 @@
    "hint_en": "Shows a film on a wall.",
    "similar": "tech_tv",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.4,0.4"
   },
   {
    "id": "tech_remote",
@@ -6214,7 +6685,8 @@
    "hint_en": "Buttons and knobs to control things.",
    "similar": "tech_game_controller",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.4,0.6"
   },
   {
    "id": "tech_battery",
@@ -6227,7 +6699,8 @@
    "hint_en": "Powers toys and remotes.",
    "similar": "tech_socket",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.5,0.5"
   },
   {
    "id": "tech_socket",
@@ -6240,7 +6713,8 @@
    "hint_en": "You put it into the wall socket.",
    "similar": "tech_battery",
    "ihint_ru": "Устройства",
-   "ihint_en": "Devices"
+   "ihint_en": "Devices",
+   "crop": "0.5,0.5"
   },
   {
    "id": "tech_camera",
@@ -6253,7 +6727,8 @@
    "hint_en": "You take photos with it.",
    "similar": "tech_video_camera",
    "ihint_ru": "Фото, видео и носители",
-   "ihint_en": "Pictures and media"
+   "ihint_en": "Pictures and media",
+   "crop": "0.8,0.4"
   },
   {
    "id": "tech_video_camera",
@@ -6266,7 +6741,8 @@
    "hint_en": "Records video.",
    "similar": "tech_movie_camera",
    "ihint_ru": "Фото, видео и носители",
-   "ihint_en": "Pictures and media"
+   "ihint_en": "Pictures and media",
+   "crop": "0.8,0.4"
   },
   {
    "id": "tech_movie_camera",
@@ -6279,7 +6755,8 @@
    "hint_en": "Used to shoot films.",
    "similar": "tech_video_camera",
    "ihint_ru": "Фото, видео и носители",
-   "ihint_en": "Pictures and media"
+   "ihint_en": "Pictures and media",
+   "crop": "0.8,0.6"
   },
   {
    "id": "tech_floppy",
@@ -6292,7 +6769,8 @@
    "hint_en": "An old square storage disk.",
    "similar": "tech_cd",
    "ihint_ru": "Фото, видео и носители",
-   "ihint_en": "Pictures and media"
+   "ihint_en": "Pictures and media",
+   "crop": "0.4,0.8"
   },
   {
    "id": "tech_cd",
@@ -6305,7 +6783,8 @@
    "hint_en": "A shiny disc with music or a game.",
    "similar": "tech_floppy",
    "ihint_ru": "Фото, видео и носители",
-   "ihint_en": "Pictures and media"
+   "ihint_en": "Pictures and media",
+   "crop": "0.4,0.2"
   },
   {
    "id": "tech_videotape",
@@ -6318,7 +6797,8 @@
    "hint_en": "An old cassette with a film.",
    "similar": "tech_cd",
    "ihint_ru": "Фото, видео и носители",
-   "ihint_en": "Pictures and media"
+   "ihint_en": "Pictures and media",
+   "crop": "0.8,0.4"
   },
   {
    "id": "tech_film",
@@ -6331,7 +6811,8 @@
    "hint_en": "A strip of frames for an old camera.",
    "similar": "tech_videotape",
    "ihint_ru": "Фото, видео и носители",
-   "ihint_en": "Pictures and media"
+   "ihint_en": "Pictures and media",
+   "crop": "0.2,0.6"
   },
   {
    "id": "tech_selfie",
@@ -6344,7 +6825,8 @@
    "hint_en": "A photo of yourself on a phone.",
    "similar": "tech_camera",
    "ihint_ru": "Фото, видео и носители",
-   "ihint_en": "Pictures and media"
+   "ihint_en": "Pictures and media",
+   "crop": "0.4,0.2"
   },
   {
    "id": "tech_bank_card",
@@ -6357,7 +6839,8 @@
    "hint_en": "A plastic card you pay with.",
    "similar": "tech_password",
    "ihint_ru": "Сеть и телефоны",
-   "ihint_en": "Staying connected"
+   "ihint_en": "Staying connected",
+   "crop": "0.8,0.4"
   },
   {
    "id": "tech_email",
@@ -6370,7 +6853,8 @@
    "hint_en": "Letters over the internet.",
    "similar": "tech_message",
    "ihint_ru": "Сеть и телефоны",
-   "ihint_en": "Staying connected"
+   "ihint_en": "Staying connected",
+   "crop": "0.4,0.4"
   },
   {
    "id": "tech_internet",
@@ -6383,7 +6867,8 @@
    "hint_en": "The worldwide network of websites.",
    "similar": "tech_wifi",
    "ihint_ru": "Сеть и телефоны",
-   "ihint_en": "Staying connected"
+   "ihint_en": "Staying connected",
+   "crop": "0.4,0.6"
   },
   {
    "id": "tech_wifi",
@@ -6396,7 +6881,8 @@
    "hint_en": "Bars show how well your phone picks it up.",
    "similar": "tech_internet",
    "ihint_ru": "Сеть и телефоны",
-   "ihint_en": "Staying connected"
+   "ihint_en": "Staying connected",
+   "crop": "0.6,0.6"
   },
   {
    "id": "tech_link",
@@ -6409,7 +6895,8 @@
    "hint_en": "Tap it to open a page.",
    "similar": "tech_internet",
    "ihint_ru": "Сеть и телефоны",
-   "ihint_en": "Staying connected"
+   "ihint_en": "Staying connected",
+   "crop": "0.4,0.6"
   },
   {
    "id": "tech_message",
@@ -6422,7 +6909,8 @@
    "hint_en": "A short text in a chat.",
    "similar": "tech_email",
    "ihint_ru": "Сеть и телефоны",
-   "ihint_en": "Staying connected"
+   "ihint_en": "Staying connected",
+   "crop": "0.6,0.6"
   },
   {
    "id": "tech_notification",
@@ -6435,7 +6923,8 @@
    "hint_en": "Rings when something arrives.",
    "similar": "tech_message",
    "ihint_ru": "Сеть и телефоны",
-   "ihint_en": "Staying connected"
+   "ihint_en": "Staying connected",
+   "crop": "0.6,0.6"
   },
   {
    "id": "tech_vibration",
@@ -6448,7 +6937,8 @@
    "hint_en": "The phone buzzes instead of ringing.",
    "similar": "tech_mute",
    "ihint_ru": "Сеть и телефоны",
-   "ihint_en": "Staying connected"
+   "ihint_en": "Staying connected",
+   "crop": "0.8,0.4"
   },
   {
    "id": "tech_mute",
@@ -6461,7 +6951,8 @@
    "hint_en": "The sound is off.",
    "similar": "tech_vibration",
    "ihint_ru": "Сеть и телефоны",
-   "ihint_en": "Staying connected"
+   "ihint_en": "Staying connected",
+   "crop": "0.6,0.6"
   },
   {
    "id": "tech_password",
@@ -6474,7 +6965,8 @@
    "hint_en": "A secret word to log in.",
    "similar": "tech_bank_card",
    "ihint_ru": "Сеть и телефоны",
-   "ihint_en": "Staying connected"
+   "ihint_en": "Staying connected",
+   "crop": "0.6,0.6"
   },
   {
    "id": "tech_magnifier",
@@ -6487,7 +6979,8 @@
    "hint_en": "A magnifying glass: find something.",
    "similar": "tech_folder",
    "ihint_ru": "Значки на экране",
-   "ihint_en": "Screen icons"
+   "ihint_en": "Screen icons",
+   "crop": "0.5,0.5"
   },
   {
    "id": "tech_gear",
@@ -6500,7 +6993,8 @@
    "hint_en": "The gear where you change things.",
    "similar": "tech_folder",
    "ihint_ru": "Значки на экране",
-   "ihint_en": "Screen icons"
+   "ihint_en": "Screen icons",
+   "crop": "0.4,0.4"
   },
   {
    "id": "tech_folder",
@@ -6513,7 +7007,8 @@
    "hint_en": "Holds files.",
    "similar": "tech_notes",
    "ihint_ru": "Значки на экране",
-   "ihint_en": "Screen icons"
+   "ihint_en": "Screen icons",
+   "crop": "0.4,0.4"
   },
   {
    "id": "tech_chart",
@@ -6526,7 +7021,8 @@
    "hint_en": "Bars that show numbers.",
    "similar": "tech_calendar",
    "ihint_ru": "Значки на экране",
-   "ihint_en": "Screen icons"
+   "ihint_en": "Screen icons",
+   "crop": "0.4,0.6"
   },
   {
    "id": "tech_play",
@@ -6539,7 +7035,8 @@
    "hint_en": "Starts and stops a video.",
    "similar": "tech_refresh",
    "ihint_ru": "Значки на экране",
-   "ihint_en": "Screen icons"
+   "ihint_en": "Screen icons",
+   "crop": "0.6,0.4"
   },
   {
    "id": "tech_calendar",
@@ -6552,7 +7049,8 @@
    "hint_en": "Shows days and months.",
    "similar": "tech_notes",
    "ihint_ru": "Значки на экране",
-   "ihint_en": "Screen icons"
+   "ihint_en": "Screen icons",
+   "crop": "0.6,0.4"
   },
   {
    "id": "tech_notes",
@@ -6565,7 +7063,8 @@
    "hint_en": "Where you write things down.",
    "similar": "tech_folder",
    "ihint_ru": "Значки на экране",
-   "ihint_en": "Screen icons"
+   "ihint_en": "Screen icons",
+   "crop": "0.8,0.6"
   },
   {
    "id": "tech_refresh",
@@ -6578,7 +7077,8 @@
    "hint_en": "Circular arrows: load again.",
    "similar": "tech_play",
    "ihint_ru": "Значки на экране",
-   "ihint_en": "Screen icons"
+   "ihint_en": "Screen icons",
+   "crop": "0.6,0.2"
   },
   {
    "id": "hobby_guitar",
@@ -6591,7 +7091,8 @@
    "hint_en": "Six strings, played around a campfire.",
    "similar": "hobby_banjo",
    "ihint_ru": "Музыка",
-   "ihint_en": "Melodies and instruments"
+   "ihint_en": "Melodies and instruments",
+   "crop": "0.6,0.8"
   },
   {
    "id": "hobby_piano",
@@ -6604,7 +7105,8 @@
    "hint_en": "Black and white keys.",
    "similar": "hobby_accordion",
    "ihint_ru": "Музыка",
-   "ihint_en": "Melodies and instruments"
+   "ihint_en": "Melodies and instruments",
+   "crop": "0.8,0.4"
   },
   {
    "id": "hobby_drum",
@@ -6617,7 +7119,8 @@
    "hint_en": "You hit it with sticks.",
    "similar": "hobby_djembe",
    "ihint_ru": "Музыка",
-   "ihint_en": "Melodies and instruments"
+   "ihint_en": "Melodies and instruments",
+   "crop": "0.8,0.4"
   },
   {
    "id": "hobby_trumpet",
@@ -6630,7 +7133,8 @@
    "hint_en": "A brass wind instrument.",
    "similar": "hobby_saxophone",
    "ihint_ru": "Музыка",
-   "ihint_en": "Melodies and instruments"
+   "ihint_en": "Melodies and instruments",
+   "crop": "0.8,0.4"
   },
   {
    "id": "hobby_violin",
@@ -6643,7 +7147,8 @@
    "hint_en": "Played with a bow on strings.",
    "similar": "hobby_guitar",
    "ihint_ru": "Музыка",
-   "ihint_en": "Melodies and instruments"
+   "ihint_en": "Melodies and instruments",
+   "crop": "0.4,0.8"
   },
   {
    "id": "hobby_saxophone",
@@ -6656,7 +7161,8 @@
    "hint_en": "A curved jazz instrument.",
    "similar": "hobby_trumpet",
    "ihint_ru": "Музыка",
-   "ihint_en": "Melodies and instruments"
+   "ihint_en": "Melodies and instruments",
+   "crop": "0.6,0.6"
   },
   {
    "id": "hobby_banjo",
@@ -6669,7 +7175,8 @@
    "hint_en": "A string instrument with a round body.",
    "similar": "hobby_guitar",
    "ihint_ru": "Музыка",
-   "ihint_en": "Melodies and instruments"
+   "ihint_en": "Melodies and instruments",
+   "crop": "0.4,0.8"
   },
   {
    "id": "hobby_accordion",
@@ -6682,7 +7189,8 @@
    "hint_en": "You stretch the bellows and press keys.",
    "similar": "hobby_piano",
    "ihint_ru": "Музыка",
-   "ihint_en": "Melodies and instruments"
+   "ihint_en": "Melodies and instruments",
+   "crop": "0.4,0.6"
   },
   {
    "id": "hobby_sheet_music",
@@ -6695,7 +7203,8 @@
    "hint_en": "You play a melody from them.",
    "similar": "hobby_song",
    "ihint_ru": "Музыка",
-   "ihint_en": "Melodies and instruments"
+   "ihint_en": "Melodies and instruments",
+   "crop": "0.2,0.4"
   },
   {
    "id": "hobby_song",
@@ -6708,7 +7217,8 @@
    "hint_en": "Words and a tune you sing.",
    "similar": "hobby_sheet_music",
    "ihint_ru": "Музыка",
-   "ihint_en": "Melodies and instruments"
+   "ihint_en": "Melodies and instruments",
+   "crop": "0.4,0.8"
   },
   {
    "id": "hobby_horn",
@@ -6721,7 +7231,8 @@
    "hint_en": "A brass instrument blown to give a call.",
    "similar": "hobby_trumpet",
    "ihint_ru": "Музыка",
-   "ihint_en": "Melodies and instruments"
+   "ihint_en": "Melodies and instruments",
+   "crop": "0.6,0.4"
   },
   {
    "id": "hobby_djembe",
@@ -6734,7 +7245,8 @@
    "hint_en": "An African drum played with hands.",
    "similar": "hobby_drum",
    "ihint_ru": "Музыка",
-   "ihint_en": "Melodies and instruments"
+   "ihint_en": "Melodies and instruments",
+   "crop": "0.4,0.6"
   },
   {
    "id": "hobby_dancing",
@@ -6747,7 +7259,8 @@
    "hint_en": "Moving to music.",
    "similar": "hobby_song",
    "ihint_ru": "Музыка",
-   "ihint_en": "Melodies and instruments"
+   "ihint_en": "Melodies and instruments",
+   "crop": "0.4,0.4"
   },
   {
    "id": "hobby_chess",
@@ -6760,7 +7273,8 @@
    "hint_en": "King, queen and pawns on a board.",
    "similar": "hobby_dice",
    "ihint_ru": "Игры",
-   "ihint_en": "Games"
+   "ihint_en": "Games",
+   "crop": "0.2,0.6"
   },
   {
    "id": "hobby_dice",
@@ -6773,7 +7287,8 @@
    "hint_en": "You roll it to see how far to move.",
    "similar": "hobby_cards",
    "ihint_ru": "Игры",
-   "ihint_en": "Games"
+   "ihint_en": "Games",
+   "crop": "0.8,0.6"
   },
   {
    "id": "hobby_puzzle",
@@ -6786,7 +7301,8 @@
    "hint_en": "You build a picture from pieces.",
    "similar": "hobby_chess",
    "ihint_ru": "Игры",
-   "ihint_en": "Games"
+   "ihint_en": "Games",
+   "crop": "0.4,0.4"
   },
   {
    "id": "hobby_cards",
@@ -6799,7 +7315,8 @@
    "hint_en": "A deck with aces and a joker.",
    "similar": "hobby_dice",
    "ihint_ru": "Игры",
-   "ihint_en": "Games"
+   "ihint_en": "Games",
+   "crop": "0.2,0.4"
   },
   {
    "id": "hobby_yoyo",
@@ -6812,7 +7329,8 @@
    "hint_en": "A toy on a string that goes up and down.",
    "similar": "hobby_kite",
    "ihint_ru": "Игры",
-   "ihint_en": "Games"
+   "ihint_en": "Games",
+   "crop": "0.6,0.4"
   },
   {
    "id": "hobby_kite",
@@ -6825,7 +7343,8 @@
    "hint_en": "Flown in the sky on a string.",
    "similar": "hobby_balloon",
    "ihint_ru": "Игры",
-   "ihint_en": "Games"
+   "ihint_en": "Games",
+   "crop": "0.4,0.4"
   },
   {
    "id": "hobby_mahjong",
@@ -6838,7 +7357,8 @@
    "hint_en": "A Chinese game with tiles.",
    "similar": "hobby_cards",
    "ihint_ru": "Игры",
-   "ihint_en": "Games"
+   "ihint_en": "Games",
+   "crop": "0.2,0.6"
   },
   {
    "id": "hobby_magic",
@@ -6851,7 +7371,8 @@
    "hint_en": "A magic wand and a rabbit from a hat.",
    "similar": "hobby_cards",
    "ihint_ru": "Игры",
-   "ihint_en": "Games"
+   "ihint_en": "Games",
+   "crop": "0.6,0.4"
   },
   {
    "id": "hobby_matryoshka",
@@ -6864,7 +7385,8 @@
    "hint_en": "A doll with more dolls inside.",
    "similar": "hobby_puzzle",
    "ihint_ru": "Игры",
-   "ihint_en": "Games"
+   "ihint_en": "Games",
+   "crop": "0.4,0.8"
   },
   {
    "id": "hobby_painting",
@@ -6877,7 +7399,8 @@
    "hint_en": "Paints, a brush and a canvas.",
    "similar": "hobby_crayon",
    "ihint_ru": "Творчество и канцелярия",
-   "ihint_en": "Arts, crafts and stationery"
+   "ihint_en": "Arts, crafts and stationery",
+   "crop": "0.8,0.6"
   },
   {
    "id": "hobby_knitting",
@@ -6890,7 +7413,8 @@
    "hint_en": "Making a scarf from yarn with needles.",
    "similar": "hobby_sewing",
    "ihint_ru": "Творчество и канцелярия",
-   "ihint_en": "Arts, crafts and stationery"
+   "ihint_en": "Arts, crafts and stationery",
+   "crop": "0.6,0.4"
   },
   {
    "id": "hobby_sewing",
@@ -6903,7 +7427,8 @@
    "hint_en": "A needle and thread.",
    "similar": "hobby_knitting",
    "ihint_ru": "Творчество и канцелярия",
-   "ihint_en": "Arts, crafts and stationery"
+   "ihint_en": "Arts, crafts and stationery",
+   "crop": "0.5,0.5"
   },
   {
    "id": "hobby_reading",
@@ -6916,7 +7441,8 @@
    "hint_en": "Opening a book and following the story.",
    "similar": "hobby_notebook",
    "ihint_ru": "Творчество и канцелярия",
-   "ihint_en": "Arts, crafts and stationery"
+   "ihint_en": "Arts, crafts and stationery",
+   "crop": "0.8,0.4"
   },
   {
    "id": "hobby_pencil",
@@ -6929,7 +7455,8 @@
    "hint_en": "You write and draw with it; it has an eraser.",
    "similar": "hobby_pen",
    "ihint_ru": "Творчество и канцелярия",
-   "ihint_en": "Arts, crafts and stationery"
+   "ihint_en": "Arts, crafts and stationery",
+   "crop": "0.6,0.4"
   },
   {
    "id": "hobby_brush",
@@ -6942,7 +7469,8 @@
    "hint_en": "You paint with it.",
    "similar": "hobby_crayon",
    "ihint_ru": "Творчество и канцелярия",
-   "ihint_en": "Arts, crafts and stationery"
+   "ihint_en": "Arts, crafts and stationery",
+   "crop": "0.6,0.6"
   },
   {
    "id": "hobby_crayon",
@@ -6955,7 +7483,8 @@
    "hint_en": "A coloured wax stick for kids.",
    "similar": "hobby_pencil",
    "ihint_ru": "Творчество и канцелярия",
-   "ihint_en": "Arts, crafts and stationery"
+   "ihint_en": "Arts, crafts and stationery",
+   "crop": "0.6,0.4"
   },
   {
    "id": "hobby_notebook",
@@ -6968,7 +7497,8 @@
    "hint_en": "You write in it at school.",
    "similar": "hobby_notes_pad",
    "ihint_ru": "Творчество и канцелярия",
-   "ihint_en": "Arts, crafts and stationery"
+   "ihint_en": "Arts, crafts and stationery",
+   "crop": "0.6,0.6"
   },
   {
    "id": "hobby_pen",
@@ -6981,7 +7511,8 @@
    "hint_en": "Writes with ink.",
    "similar": "hobby_pencil",
    "ihint_ru": "Творчество и канцелярия",
-   "ihint_en": "Arts, crafts and stationery"
+   "ihint_en": "Arts, crafts and stationery",
+   "crop": "0.5,0.5"
   },
   {
    "id": "hobby_fountain_pen",
@@ -6994,7 +7525,8 @@
    "hint_en": "Writes beautifully with a nib.",
    "similar": "hobby_pen",
    "ihint_ru": "Творчество и канцелярия",
-   "ihint_en": "Arts, crafts and stationery"
+   "ihint_en": "Arts, crafts and stationery",
+   "crop": "0.5,0.5"
   },
   {
    "id": "hobby_ruler",
@@ -7007,7 +7539,8 @@
    "hint_en": "Used to draw straight lines.",
    "similar": "hobby_set_square",
    "ihint_ru": "Творчество и канцелярия",
-   "ihint_en": "Arts, crafts and stationery"
+   "ihint_en": "Arts, crafts and stationery",
+   "crop": "0.5,0.5"
   },
   {
    "id": "hobby_set_square",
@@ -7020,7 +7553,8 @@
    "hint_en": "A triangular ruler.",
    "similar": "hobby_ruler",
    "ihint_ru": "Творчество и канцелярия",
-   "ihint_en": "Arts, crafts and stationery"
+   "ihint_en": "Arts, crafts and stationery",
+   "crop": "0.4,0.6"
   },
   {
    "id": "hobby_pushpin",
@@ -7033,7 +7567,8 @@
    "hint_en": "Pins paper to a board.",
    "similar": "hobby_paperclip",
    "ihint_ru": "Творчество и канцелярия",
-   "ihint_en": "Arts, crafts and stationery"
+   "ihint_en": "Arts, crafts and stationery",
+   "crop": "0.6,0.4"
   },
   {
    "id": "hobby_paperclip",
@@ -7046,7 +7581,8 @@
    "hint_en": "Holds sheets of paper together.",
    "similar": "hobby_pushpin",
    "ihint_ru": "Творчество и канцелярия",
-   "ihint_en": "Arts, crafts and stationery"
+   "ihint_en": "Arts, crafts and stationery",
+   "crop": "0.5,0.5"
   },
   {
    "id": "hobby_notes_pad",
@@ -7059,7 +7595,8 @@
    "hint_en": "A small pad for notes.",
    "similar": "hobby_notebook",
    "ihint_ru": "Творчество и канцелярия",
-   "ihint_en": "Arts, crafts and stationery"
+   "ihint_en": "Arts, crafts and stationery",
+   "crop": "0.6,0.4"
   },
   {
    "id": "hobby_fishing",
@@ -7072,7 +7609,8 @@
    "hint_en": "Sitting by a river with a rod.",
    "similar": "hobby_tent",
    "ihint_ru": "На природе",
-   "ihint_en": "Outdoors"
+   "ihint_en": "Outdoors",
+   "crop": "0.8,0.6"
   },
   {
    "id": "hobby_tent",
@@ -7085,7 +7623,8 @@
    "hint_en": "You sleep in it when camping.",
    "similar": "hobby_hiking",
    "ihint_ru": "На природе",
-   "ihint_en": "Outdoors"
+   "ihint_en": "Outdoors",
+   "crop": "0.8,0.6"
   },
   {
    "id": "hobby_hiking",
@@ -7098,7 +7637,8 @@
    "hint_en": "Walking with a backpack to the top.",
    "similar": "hobby_tent",
    "ihint_ru": "На природе",
-   "ihint_en": "Outdoors"
+   "ihint_en": "Outdoors",
+   "crop": "0.4,0.8"
   },
   {
    "id": "hobby_balloon",
@@ -7111,7 +7651,8 @@
    "hint_en": "Blown up for a party.",
    "similar": "hobby_kite",
    "ihint_ru": "Праздники",
-   "ihint_en": "Holidays"
+   "ihint_en": "Holidays",
+   "crop": "0.6,0.6"
   },
   {
    "id": "hobby_party",
@@ -7124,7 +7665,8 @@
    "hint_en": "Music, guests and poppers.",
    "similar": "hobby_birthday",
    "ihint_ru": "Праздники",
-   "ihint_en": "Holidays"
+   "ihint_en": "Holidays",
+   "crop": "0.6,0.8"
   },
   {
    "id": "hobby_gift",
@@ -7137,7 +7679,8 @@
    "hint_en": "A surprise box with a bow.",
    "similar": "hobby_birthday",
    "ihint_ru": "Праздники",
-   "ihint_en": "Holidays"
+   "ihint_en": "Holidays",
+   "crop": "0.8,0.4"
   },
   {
    "id": "hobby_birthday",
@@ -7150,7 +7693,8 @@
    "hint_en": "Cake with candles and presents.",
    "similar": "hobby_party",
    "ihint_ru": "Праздники",
-   "ihint_en": "Holidays"
+   "ihint_en": "Holidays",
+   "crop": "0.2,0.8"
   },
   {
    "id": "hobby_fireworks",
@@ -7163,7 +7707,8 @@
    "hint_en": "Bright lights in the night sky.",
    "similar": "hobby_sparkler",
    "ihint_ru": "Праздники",
-   "ihint_en": "Holidays"
+   "ihint_en": "Holidays",
+   "crop": "0.6,0.4"
   },
   {
    "id": "hobby_sparkler",
@@ -7176,7 +7721,8 @@
    "hint_en": "Sparkles in your hand on New Year's.",
    "similar": "hobby_fireworks",
    "ihint_ru": "Праздники",
-   "ihint_en": "Holidays"
+   "ihint_en": "Holidays",
+   "crop": "0.4,0.4"
   },
   {
    "id": "hobby_christmas_tree",
@@ -7189,7 +7735,8 @@
    "hint_en": "Decorated with ornaments.",
    "similar": "hobby_gift",
    "ihint_ru": "Праздники",
-   "ihint_en": "Holidays"
+   "ihint_en": "Holidays",
+   "crop": "0.6,0.6"
   },
   {
    "id": "hobby_pinata",
@@ -7202,7 +7749,8 @@
    "hint_en": "You hit it with a stick and sweets fall out.",
    "similar": "hobby_balloon",
    "ihint_ru": "Праздники",
-   "ihint_en": "Holidays"
+   "ihint_en": "Holidays",
+   "crop": "0.6,0.4"
   },
   {
    "id": "hobby_confetti",
@@ -7215,7 +7763,8 @@
    "hint_en": "Colourful paper bits at a party.",
    "similar": "hobby_party",
    "ihint_ru": "Праздники",
-   "ihint_en": "Holidays"
+   "ihint_en": "Holidays",
+   "crop": "0.5,0.5"
   },
   {
    "id": "hobby_firecracker",
@@ -7229,7 +7778,8 @@
    "similar": "hobby_fireworks",
    "ihint_ru": "Праздники",
    "ihint_en": "Holidays",
-   "nokids": true
+   "nokids": true,
+   "crop": "0.6,0.4"
   },
   {
    "id": "hobby_lantern",
@@ -7242,7 +7792,8 @@
    "hint_en": "A red lantern at a festival.",
    "similar": "hobby_sparkler",
    "ihint_ru": "Праздники",
-   "ihint_en": "Holidays"
+   "ihint_en": "Holidays",
+   "crop": "0.4,0.4"
   },
   {
    "id": "fantasy_wizard",
@@ -7255,7 +7806,8 @@
    "hint_en": "An old man with a staff and a pointy hat.",
    "similar": "fantasy_witch",
    "ihint_ru": "Магия",
-   "ihint_en": "Magic"
+   "ihint_en": "Magic",
+   "crop": "0.6,0.6"
   },
   {
    "id": "fantasy_witch",
@@ -7268,7 +7820,8 @@
    "hint_en": "Flies on a broom and brews potions.",
    "similar": "fantasy_wizard",
    "ihint_ru": "Магия",
-   "ihint_en": "Magic"
+   "ihint_en": "Magic",
+   "crop": "0.6,0.4"
   },
   {
    "id": "fantasy_fairy",
@@ -7281,7 +7834,8 @@
    "hint_en": "A tiny magical being with wings.",
    "similar": "fantasy_elf",
    "ihint_ru": "Магия",
-   "ihint_en": "Magic"
+   "ihint_en": "Magic",
+   "crop": "0.6,0.4"
   },
   {
    "id": "fantasy_genie",
@@ -7294,7 +7848,8 @@
    "hint_en": "Lives in a lamp and grants wishes.",
    "similar": "fantasy_lamp",
    "ihint_ru": "Магия",
-   "ihint_en": "Magic"
+   "ihint_en": "Magic",
+   "crop": "0.4,0.6"
   },
   {
    "id": "fantasy_crystal_ball",
@@ -7307,7 +7862,8 @@
    "hint_en": "A fortune teller sees the future in it.",
    "similar": "fantasy_potion",
    "ihint_ru": "Магия",
-   "ihint_en": "Magic"
+   "ihint_en": "Magic",
+   "crop": "0.4,0.8"
   },
   {
    "id": "fantasy_potion",
@@ -7320,7 +7876,8 @@
    "hint_en": "A magic brew in a flask.",
    "similar": "fantasy_crystal_ball",
    "ihint_ru": "Магия",
-   "ihint_en": "Magic"
+   "ihint_en": "Magic",
+   "crop": "0.6,0.8"
   },
   {
    "id": "fantasy_scroll",
@@ -7333,7 +7890,8 @@
    "hint_en": "Old paper with a spell.",
    "similar": "fantasy_old_key",
    "ihint_ru": "Магия",
-   "ihint_en": "Magic"
+   "ihint_en": "Magic",
+   "crop": "0.6,0.6"
   },
   {
    "id": "fantasy_old_key",
@@ -7346,7 +7904,8 @@
    "hint_en": "Opens the door to a secret room.",
    "similar": "fantasy_scroll",
    "ihint_ru": "Магия",
-   "ihint_en": "Magic"
+   "ihint_en": "Magic",
+   "crop": "0.6,0.4"
   },
   {
    "id": "fantasy_hourglass",
@@ -7359,7 +7918,8 @@
    "hint_en": "Sand trickles down to measure time.",
    "similar": "fantasy_scroll",
    "ihint_ru": "Магия",
-   "ihint_en": "Magic"
+   "ihint_en": "Magic",
+   "crop": "0.4,0.2"
   },
   {
    "id": "fantasy_lamp",
@@ -7372,7 +7932,8 @@
    "hint_en": "Rub it and a genie appears.",
    "similar": "fantasy_genie",
    "ihint_ru": "Магия",
-   "ihint_en": "Magic"
+   "ihint_en": "Magic",
+   "crop": "0.8,0.2"
   },
   {
    "id": "fantasy_feather",
@@ -7385,7 +7946,8 @@
    "hint_en": "Glows and brings luck.",
    "similar": "fantasy_egg",
    "ihint_ru": "Магия",
-   "ihint_en": "Magic"
+   "ihint_en": "Magic",
+   "crop": "0.4,0.8"
   },
   {
    "id": "fantasy_coin",
@@ -7398,7 +7960,8 @@
    "hint_en": "From a treasure chest.",
    "similar": "fantasy_egg",
    "ihint_ru": "Магия",
-   "ihint_en": "Magic"
+   "ihint_en": "Magic",
+   "crop": "0.2,0.6"
   },
   {
    "id": "fantasy_egg",
@@ -7411,7 +7974,8 @@
    "hint_en": "Laid by a magic hen.",
    "similar": "fantasy_coin",
    "ihint_ru": "Магия",
-   "ihint_en": "Magic"
+   "ihint_en": "Magic",
+   "crop": "0.4,0.4"
   },
   {
    "id": "fantasy_mermaid",
@@ -7424,7 +7988,8 @@
    "hint_en": "A girl with a fish tail.",
    "similar": "fantasy_fairy",
    "ihint_ru": "Сказочные существа",
-   "ihint_en": "Magical creatures"
+   "ihint_en": "Magical creatures",
+   "crop": "0.6,0.8"
   },
   {
    "id": "fantasy_vampire",
@@ -7438,7 +8003,8 @@
    "similar": "fantasy_zombie",
    "ihint_ru": "Сказочные существа",
    "ihint_en": "Magical creatures",
-   "nokids": true
+   "nokids": true,
+   "crop": "0.6,0.4"
   },
   {
    "id": "fantasy_elf",
@@ -7451,7 +8017,8 @@
    "hint_en": "A pointy-eared forest dweller with a bow.",
    "similar": "fantasy_fairy",
    "ihint_ru": "Сказочные существа",
-   "ihint_en": "Magical creatures"
+   "ihint_en": "Magical creatures",
+   "crop": "0.6,0.4"
   },
   {
    "id": "fantasy_zombie",
@@ -7465,7 +8032,8 @@
    "similar": "fantasy_vampire",
    "ihint_ru": "Сказочные существа",
    "ihint_en": "Magical creatures",
-   "nokids": true
+   "nokids": true,
+   "crop": "0.5,0.5"
   },
   {
    "id": "fantasy_troll",
@@ -7479,7 +8047,8 @@
    "similar": "fantasy_ogre",
    "ihint_ru": "Сказочные существа",
    "ihint_en": "Magical creatures",
-   "nokids": true
+   "nokids": true,
+   "crop": "0.4,0.8"
   },
   {
    "id": "fantasy_dragon",
@@ -7492,7 +8061,8 @@
    "hint_en": "A huge lizard that breathes fire.",
    "similar": "fantasy_dinosaur",
    "ihint_ru": "Сказочные существа",
-   "ihint_en": "Magical creatures"
+   "ihint_en": "Magical creatures",
+   "crop": "0.4,0.4"
   },
   {
    "id": "fantasy_unicorn",
@@ -7505,7 +8075,8 @@
    "hint_en": "A white horse with a horn.",
    "similar": "fantasy_dragon",
    "ihint_ru": "Сказочные существа",
-   "ihint_en": "Magical creatures"
+   "ihint_en": "Magical creatures",
+   "crop": "0.4,0.4"
   },
   {
    "id": "fantasy_ghost",
@@ -7518,7 +8089,8 @@
    "hint_en": "See-through and scares people at night.",
    "similar": "fantasy_skeleton",
    "ihint_ru": "Сказочные существа",
-   "ihint_en": "Magical creatures"
+   "ihint_en": "Magical creatures",
+   "crop": "0.4,0.4"
   },
   {
    "id": "fantasy_skeleton",
@@ -7532,7 +8104,8 @@
    "similar": "fantasy_ghost",
    "ihint_ru": "Сказочные существа",
    "ihint_en": "Magical creatures",
-   "nokids": true
+   "nokids": true,
+   "crop": "0.6,0.2"
   },
   {
    "id": "fantasy_ogre",
@@ -7546,7 +8119,8 @@
    "similar": "fantasy_troll",
    "ihint_ru": "Сказочные существа",
    "ihint_en": "Magical creatures",
-   "nokids": true
+   "nokids": true,
+   "crop": "0.6,0.8"
   },
   {
    "id": "fantasy_angel",
@@ -7559,7 +8133,8 @@
    "hint_en": "Kind, with wings and a halo.",
    "similar": "fantasy_devil",
    "ihint_ru": "Сказочные существа",
-   "ihint_en": "Magical creatures"
+   "ihint_en": "Magical creatures",
+   "crop": "0.6,0.2"
   },
   {
    "id": "fantasy_devil",
@@ -7573,7 +8148,8 @@
    "similar": "fantasy_angel",
    "ihint_ru": "Сказочные существа",
    "ihint_en": "Magical creatures",
-   "nokids": true
+   "nokids": true,
+   "crop": "0.6,0.6"
   },
   {
    "id": "fantasy_alien",
@@ -7586,7 +8162,8 @@
    "hint_en": "A green visitor from another planet.",
    "similar": "fantasy_monster",
    "ihint_ru": "Сказочные существа",
-   "ihint_en": "Magical creatures"
+   "ihint_en": "Magical creatures",
+   "crop": "0.6,0.6"
   },
   {
    "id": "fantasy_monster",
@@ -7599,7 +8176,8 @@
    "hint_en": "A pixel creature from a game.",
    "similar": "fantasy_alien",
    "ihint_ru": "Сказочные существа",
-   "ihint_en": "Magical creatures"
+   "ihint_en": "Magical creatures",
+   "crop": "0.4,0.4"
   },
   {
    "id": "fantasy_dinosaur",
@@ -7612,7 +8190,8 @@
    "hint_en": "An ancient lizard from millions of years ago.",
    "similar": "fantasy_dragon",
    "ihint_ru": "Сказочные существа",
-   "ihint_en": "Magical creatures"
+   "ihint_en": "Magical creatures",
+   "crop": "0.6,0.4"
   },
   {
    "id": "fantasy_superhero",
@@ -7625,7 +8204,8 @@
    "hint_en": "Saves the world and wears a cape.",
    "similar": "fantasy_villain",
    "ihint_ru": "Герои и злодеи",
-   "ihint_en": "Heroes and villains"
+   "ihint_en": "Heroes and villains",
+   "crop": "0.6,0.2"
   },
   {
    "id": "fantasy_villain",
@@ -7639,7 +8219,8 @@
    "similar": "fantasy_superhero",
    "ihint_ru": "Герои и злодеи",
    "ihint_en": "Heroes and villains",
-   "nokids": true
+   "nokids": true,
+   "crop": "0.4,0.4"
   },
   {
    "id": "fantasy_princess",
@@ -7652,7 +8233,8 @@
    "hint_en": "The king's daughter wearing a crown.",
    "similar": "fantasy_prince",
    "ihint_ru": "Герои и злодеи",
-   "ihint_en": "Heroes and villains"
+   "ihint_en": "Heroes and villains",
+   "crop": "0.6,0.2"
   },
   {
    "id": "fantasy_prince",
@@ -7665,7 +8247,8 @@
    "hint_en": "The king's son who rescues the princess.",
    "similar": "fantasy_princess",
    "ihint_ru": "Герои и злодеи",
-   "ihint_en": "Heroes and villains"
+   "ihint_en": "Heroes and villains",
+   "crop": "0.6,0.2"
   },
   {
    "id": "fantasy_santa",
@@ -7678,7 +8261,8 @@
    "hint_en": "Brings presents at New Year.",
    "similar": "fantasy_prince",
    "ihint_ru": "Герои и злодеи",
-   "ihint_en": "Heroes and villains"
+   "ihint_en": "Heroes and villains",
+   "crop": "0.6,0.4"
   },
   {
    "id": "fantasy_pirate",
@@ -7691,7 +8275,8 @@
    "hint_en": "Hunts treasure under a black flag.",
    "similar": "fantasy_ninja",
    "ihint_ru": "Герои и злодеи",
-   "ihint_en": "Heroes and villains"
+   "ihint_en": "Heroes and villains",
+   "crop": "0.4,0.6"
   },
   {
    "id": "fantasy_ninja",
@@ -7704,7 +8289,8 @@
    "hint_en": "A silent warrior in black.",
    "similar": "fantasy_pirate",
    "ihint_ru": "Герои и злодеи",
-   "ihint_en": "Heroes and villains"
+   "ihint_en": "Heroes and villains",
+   "crop": "0.5,0.5"
   },
   {
    "id": "fantasy_cowboy",
@@ -7717,7 +8303,8 @@
    "hint_en": "A hat, a lasso and a horse.",
    "similar": "fantasy_pirate",
    "ihint_ru": "Герои и злодеи",
-   "ihint_en": "Heroes and villains"
+   "ihint_en": "Heroes and villains",
+   "crop": "0.8,0.4"
   },
   {
    "id": "fantasy_cupid",
@@ -7730,7 +8317,8 @@
    "hint_en": "Shoots arrows of love.",
    "similar": "fantasy_angel",
    "ihint_ru": "Герои и злодеи",
-   "ihint_en": "Heroes and villains"
+   "ihint_en": "Heroes and villains",
+   "crop": "0.6,0.6"
   },
   {
    "id": "fantasy_dagger",
@@ -7744,7 +8332,8 @@
    "similar": "fantasy_swords",
    "ihint_ru": "Приключения",
    "ihint_en": "Adventure",
-   "nokids": true
+   "nokids": true,
+   "crop": "0.6,0.4"
   },
   {
    "id": "fantasy_swords",
@@ -7758,7 +8347,8 @@
    "similar": "fantasy_shield",
    "ihint_ru": "Приключения",
    "ihint_en": "Adventure",
-   "nokids": true
+   "nokids": true,
+   "crop": "0.6,0.6"
   },
   {
    "id": "fantasy_shield",
@@ -7771,7 +8361,8 @@
    "hint_en": "Protects a warrior from blows.",
    "similar": "fantasy_swords",
    "ihint_ru": "Приключения",
-   "ihint_en": "Adventure"
+   "ihint_en": "Adventure",
+   "crop": "0.2,0.4"
   },
   {
    "id": "fantasy_trident",
@@ -7784,7 +8375,8 @@
    "hint_en": "The sea king's three-pronged spear.",
    "similar": "fantasy_swords",
    "ihint_ru": "Приключения",
-   "ihint_en": "Adventure"
+   "ihint_en": "Adventure",
+   "crop": "0.5,0.5"
   },
   {
    "id": "fantasy_axe",
@@ -7798,7 +8390,8 @@
    "similar": "fantasy_dagger",
    "ihint_ru": "Приключения",
    "ihint_en": "Adventure",
-   "nokids": true
+   "nokids": true,
+   "crop": "0.6,0.4"
   },
   {
    "id": "fantasy_footprints",
@@ -7811,7 +8404,8 @@
    "hint_en": "Foot marks on the ground.",
    "similar": "fantasy_web",
    "ihint_ru": "Приключения",
-   "ihint_en": "Adventure"
+   "ihint_en": "Adventure",
+   "crop": "0.5,0.5"
   },
   {
    "id": "fantasy_web",
@@ -7824,7 +8418,8 @@
    "hint_en": "A net a spider weaves.",
    "similar": "fantasy_spider",
    "ihint_ru": "Приключения",
-   "ihint_en": "Adventure"
+   "ihint_en": "Adventure",
+   "crop": "0.5,0.5"
   },
   {
    "id": "fantasy_bat",
@@ -7837,7 +8432,8 @@
    "hint_en": "Flies at night and sleeps upside down.",
    "similar": "fantasy_spider",
    "ihint_ru": "Приключения",
-   "ihint_en": "Adventure"
+   "ihint_en": "Adventure",
+   "crop": "0.4,0.6"
   },
   {
    "id": "fantasy_spider",
@@ -7850,7 +8446,8 @@
    "hint_en": "It has eight legs.",
    "similar": "fantasy_bat",
    "ihint_ru": "Приключения",
-   "ihint_en": "Adventure"
+   "ihint_en": "Adventure",
+   "crop": "0.6,0.6"
   },
   {
    "id": "fantasy_full_moon",
@@ -7863,7 +8460,8 @@
    "hint_en": "A round moon, werewolf time.",
    "similar": "fantasy_bat",
    "ihint_ru": "Приключения",
-   "ihint_en": "Adventure"
+   "ihint_en": "Adventure",
+   "crop": "0.8,0.4"
   },
   {
    "id": "fantasy_pumpkin",
@@ -7876,7 +8474,8 @@
    "hint_en": "A carved pumpkin with a candle.",
    "similar": "fantasy_full_moon",
    "ihint_ru": "Приключения",
-   "ihint_en": "Adventure"
+   "ihint_en": "Adventure",
+   "crop": "0.8,0.6"
   },
   {
    "id": "fantasy_popcorn",
@@ -7889,7 +8488,8 @@
    "hint_en": "Eaten at the movies.",
    "similar": "fantasy_pumpkin",
    "ihint_ru": "Приключения",
-   "ihint_en": "Adventure"
+   "ihint_en": "Adventure",
+   "crop": "0.6,0.4"
   },
   {
    "id": "fantasy_wilted_rose",
@@ -7902,7 +8502,8 @@
    "hint_en": "The enchanted rose from a beast's tale.",
    "similar": "fantasy_pumpkin",
    "ihint_ru": "Приключения",
-   "ihint_en": "Adventure"
+   "ihint_en": "Adventure",
+   "crop": "0.5,0.5"
   }
  ]
 }
