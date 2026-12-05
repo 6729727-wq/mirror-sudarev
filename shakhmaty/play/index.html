@@ -6,14 +6,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0b0d14">
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-title" content="Шахматы by Sudarev">
+  <meta name="apple-mobile-web-app-title" content="Шахматы с форой">
   <meta name="robots" content="noindex">
   <meta name="author" content="Daniil Sudarev">
   <meta name="copyright" content="© 2026 Daniil Sudarev. All rights reserved. https://sudarev.app">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="manifest" href="manifest.json">
-  <title>Шахматы by Sudarev — Sudarev</title>
+  <title>Шахматы с форой — Sudarev</title>
   <style>
     html, body { margin: 0; height: 100%; background: #0b0d14; overscroll-behavior: none; }
     #splash { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px;
@@ -25,7 +25,7 @@
   </style>
 </head>
 <body>
-  <div id="splash"><img src="icons/Icon-192.png" alt=""><div>Шахматы by Sudarev</div><div class="bar"><i></i></div></div>
+  <div id="splash"><img src="icons/Icon-192.png" alt=""><div>Шахматы с форой</div><div class="bar"><i></i></div></div>
   <!-- Вход по ключу доступа (пакет passkeys из sudarev_account) в web-версии выключен: без этой заглушки игра не стартует. -->
   <script>window.PasskeyAuthenticator = window.PasskeyAuthenticator || { init: function () {}, hasPasskeySupport: function () { return false; },
     isUserVerifyingPlatformAuthenticatorAvailable: function () { return Promise.resolve(false); }, isConditionalMediationAvailable: function () { return Promise.resolve(false); },

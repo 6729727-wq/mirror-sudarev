@@ -5,6 +5,7 @@
       "id": "capital",
       "ru": "Столичный край",
       "en": "Capital Reach",
+      "idn": "Tanah Ibu Kota",
       "color": "#7a5c9e",
       "minPlayers": 2
     },
@@ -12,6 +13,7 @@
       "id": "black",
       "ru": "Чёрный край",
       "en": "Black Reach",
+      "idn": "Tanah Hitam",
       "color": "#6b4a2b",
       "minPlayers": 2
     },
@@ -19,6 +21,7 @@
       "id": "river",
       "ru": "Речной край",
       "en": "Riverlands",
+      "idn": "Tanah Sungai",
       "color": "#9b3b2e",
       "minPlayers": 2
     },
@@ -26,6 +29,7 @@
       "id": "hills",
       "ru": "Северные холмы",
       "en": "Northern Hills",
+      "idn": "Bukit Utara",
       "color": "#3b5f8f",
       "minPlayers": 3
     },
@@ -33,6 +37,7 @@
       "id": "lakes",
       "ru": "Озёрный край",
       "en": "Lakeland",
+      "idn": "Tanah Danau",
       "color": "#2f8f84",
       "minPlayers": 4
     }
@@ -410,6 +415,7 @@
       "id": "farm_north",
       "ru": "Северная ферма",
       "en": "North Farm",
+      "idn": "Ladang Utara",
       "x": 25,
       "y": 33.6,
       "slots": [
@@ -422,6 +428,7 @@
       "id": "farm_south",
       "ru": "Южная ферма",
       "en": "South Farm",
+      "idn": "Ladang Selatan",
       "x": 49.7,
       "y": 95.9,
       "slots": [

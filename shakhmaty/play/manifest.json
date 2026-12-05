@@ -1,6 +1,6 @@
 {
- "name": "Шахматы by Sudarev",
- "short_name": "Шахматы by Sudarev",
+ "name": "Шахматы с форой",
+ "short_name": "Шахматы с форой",
  "start_url": ".",
  "display": "standalone",
  "background_color": "#0b0d14",

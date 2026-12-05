@@ -1,6 +1,6 @@
 {
- "name": "Игры для компании by Sudarev",
- "short_name": "Игры для компании by Sudarev",
+ "name": "Игры для компании",
+ "short_name": "Игры для компании",
  "start_url": ".",
  "display": "standalone",
  "background_color": "#0f0a15",

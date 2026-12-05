@@ -2,11 +2,13 @@
   "id": "steam",
   "name": {
     "ru": "Паровой век",
-    "en": "Steam Age"
+    "en": "Steam Age",
+    "idn": "Zaman Uap"
   },
   "world": {
     "ru": "Карбония",
-    "en": "Carbonia"
+    "en": "Carbonia",
+    "idn": "Karbonia"
   },
   "period": {
     "ru": "1770–1870",
@@ -15,22 +17,26 @@
   "currency": {
     "symbol": "₮",
     "ru": "талер",
-    "en": "thaler"
+    "en": "thaler",
+    "idn": "taler"
   },
   "eras": {
     "era_1": {
       "ru": "Эра каналов",
-      "en": "Canal Era"
+      "en": "Canal Era",
+      "idn": "Era Kanal"
     },
     "era_2": {
       "ru": "Эра рельсов",
-      "en": "Rail Era"
+      "en": "Rail Era",
+      "idn": "Era Rel"
     }
   },
   "links": {
     "link_1": {
       "ru": "канал",
       "en": "canal",
+      "idn": "kanal",
       "plural_ru": "каналы",
       "vehicle_ru": "баржа",
       "vehicle_en": "barge"
@@ -38,6 +44,7 @@
     "link_2": {
       "ru": "железная дорога",
       "en": "railway",
+      "idn": "rel",
       "plural_ru": "железные дороги",
       "vehicle_ru": "паровоз",
       "vehicle_en": "locomotive"
@@ -46,70 +53,85 @@
   "industries": {
     "industry_a": {
       "ru": "Прядильня",
-      "en": "Spinning Mill"
+      "en": "Spinning Mill",
+      "idn": "Pabrik Pintal"
     },
     "industry_b": {
       "ru": "Мастерская",
-      "en": "Workshop"
+      "en": "Workshop",
+      "idn": "Bengkel"
     },
     "industry_c": {
       "ru": "Гончарня",
-      "en": "Pottery"
+      "en": "Pottery",
+      "idn": "Tembikar"
     },
     "industry_d": {
       "ru": "Шахта",
-      "en": "Coal Mine"
+      "en": "Coal Mine",
+      "idn": "Tambang Batu Bara"
     },
     "industry_e": {
       "ru": "Литейная",
-      "en": "Foundry"
+      "en": "Foundry",
+      "idn": "Pengecoran"
     },
     "industry_f": {
       "ru": "Пивоварня",
-      "en": "Brewery"
+      "en": "Brewery",
+      "idn": "Pabrik Bir"
     }
   },
   "resources": {
     "res_1": {
       "ru": "уголь",
       "en": "coal",
+      "idn": "batu bara",
       "gen_ru": "угля"
     },
     "res_2": {
       "ru": "железо",
       "en": "iron",
+      "idn": "besi",
       "gen_ru": "железа"
     },
     "res_3": {
       "ru": "пиво",
       "en": "beer",
+      "idn": "bir",
       "gen_ru": "пива"
     }
   },
   "merchant": {
     "ru": "купец",
     "en": "merchant",
+    "idn": "pedagang",
     "any": {
       "ru": "любой товар",
-      "en": "any goods"
+      "en": "any goods",
+      "idn": "barang apa saja"
     },
     "empty": {
       "ru": "пусто",
-      "en": "empty"
+      "en": "empty",
+      "idn": "kosong"
     },
     "place": {
       "ru": "порт",
-      "en": "port"
+      "en": "port",
+      "idn": "pelabuhan"
     }
   },
   "wildCards": {
     "city": {
       "ru": "любой город",
-      "en": "any city"
+      "en": "any city",
+      "idn": "kota apa saja"
     },
     "industry": {
       "ru": "любая отрасль",
-      "en": "any industry"
+      "en": "any industry",
+      "idn": "industri apa saja"
     }
   },
   "playerColors": [
