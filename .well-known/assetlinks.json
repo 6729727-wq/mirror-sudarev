@@ -98,5 +98,17 @@
         "86:81:A7:1C:A9:6A:98:EE:E8:08:95:3C:DB:3B:47:EB:44:2E:D4:CA:3F:08:EB:A8:B9:50:FB:44:38:FF:E6:5A"
       ]
     }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.sudarev.nightvote",
+      "sha256_cert_fingerprints": [
+        "5A:07:4D:FA:0A:6A:82:05:D6:4B:A3:FC:7C:E1:C4:3A:D4:9F:58:76:9E:89:89:7A:A4:4E:37:B2:DC:0A:C5:B6"
+      ]
+    }
   }
 ]

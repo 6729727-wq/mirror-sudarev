@@ -55,6 +55,17 @@
             "comment": "Rowzy: приглашение друга в дуэль"
           }
         ]
+      },
+      {
+        "appIDs": [
+          "GQ452FHM9L.app.sudarev.nightvote"
+        ],
+        "components": [
+          {
+            "/": "/mafia/join*",
+            "comment": "Nightvote (Мафия): приглашение в комнату по QR"
+          }
+        ]
       }
     ]
   },
