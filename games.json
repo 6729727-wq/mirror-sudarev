@@ -6,7 +6,7 @@
   "ru": "https://sudarev.app/games/ru/"
  },
  "test": "https://sudarev.app/test/",
- "count": 87,
+ "count": 95,
  "games": [
   {
    "slug": "blastmaze",
@@ -2284,6 +2284,285 @@
    "accent": "#e8c478"
   },
   {
+   "slug": "tidelamp",
+   "kind": "game",
+   "genre": "idle",
+   "status": "soon",
+   "name": {
+    "en": "Tidelamp",
+    "ru": "Tidelamp"
+   },
+   "tagline": {
+    "en": "A cozy idle game: light the lighthouse, call the boats and read letters from your island.",
+    "ru": "Уютная idle-игра: зажги маяк, позови лодки и читай письма жителей острова."
+   },
+   "icon": "https://sudarev.app/apps/icons/tidelamp.png",
+   "page": {
+    "en": "https://sudarev.app/tidelamp/",
+    "ru": "https://sudarev.app/tidelamp/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#e8c478"
+  },
+  {
+   "slug": "hedgehog-road",
+   "kind": "game",
+   "genre": "rpg",
+   "status": "soon",
+   "name": {
+    "en": "Hedgehog Road",
+    "ru": "Hedgehog Road"
+   },
+   "tagline": {
+    "en": "Parry, curl up and strike: a hedgehog's forest battle adventure.",
+    "ru": "Отбивай, сворачивайся в клубок и бей: лесные бои отважного ёжика."
+   },
+   "icon": "https://sudarev.app/apps/icons/hedgehog-road.png",
+   "page": {
+    "en": "https://sudarev.app/hedgehog-road/",
+    "ru": "https://sudarev.app/hedgehog-road/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#e8c478"
+  },
+  {
+   "slug": "smaltway",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "soon",
+   "name": {
+    "en": "Smaltway",
+    "ru": "Smaltway"
+   },
+   "tagline": {
+    "en": "Tap carts on a ring, lay tiles and build a mosaic. Free, no ads, no energy.",
+    "ru": "Жми тележки на кольце, клади плитки, собирай мозаику. Бесплатно, без рекламы."
+   },
+   "icon": "https://sudarev.app/apps/icons/smaltway.png",
+   "page": {
+    "en": "https://sudarev.app/smaltway/",
+    "ru": "https://sudarev.app/smaltway/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#e8c478"
+  },
+  {
+   "slug": "dacha-merge",
+   "kind": "game",
+   "genre": "casual",
+   "status": "soon",
+   "name": {
+    "en": "Dacha Merge",
+    "ru": "Dacha Merge"
+   },
+   "tagline": {
+    "en": "A merge game set at a country dacha: combine matching items to make new ones.",
+    "ru": "Игра-слияние на даче: соединяйте одинаковые предметы и получайте новые."
+   },
+   "icon": "https://sudarev.app/apps/icons/dacha-merge.png",
+   "page": {
+    "en": "https://sudarev.app/dacha-merge/",
+    "ru": "https://sudarev.app/dacha-merge/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#e8c478"
+  },
+  {
+   "slug": "pillow-fort-smash",
+   "kind": "game",
+   "genre": "action",
+   "status": "soon",
+   "name": {
+    "en": "Lilim Clash",
+    "ru": "Lilim Clash"
+   },
+   "tagline": {
+    "en": "3D anime fighting game: demon girls duel 1v1 online. Combos, ranks, outfits.",
+    "ru": "Аниме файтинг 3D: девушки-демоницы бьются 1 на 1 онлайн. Комбо, ранги, наряды."
+   },
+   "icon": "https://sudarev.app/apps/icons/pillow-fort-smash.png",
+   "page": {
+    "en": "https://sudarev.app/pillow-fort-smash/",
+    "ru": "https://sudarev.app/pillow-fort-smash/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "mac",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#e8c478"
+  },
+  {
+   "slug": "courtyard-cats",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "soon",
+   "name": {
+    "en": "Courtyard Cats",
+    "ru": "Коты во дворе"
+   },
+   "tagline": {
+    "en": "Find 36 hidden cats in a watercolor courtyard by day, night and rain. No ads.",
+    "ru": "Найди 36 котов в акварельном дворе днём, ночью и в дождь. Без рекламы."
+   },
+   "icon": "https://sudarev.app/apps/icons/courtyard_cats.png",
+   "page": {
+    "en": "https://sudarev.app/courtyard-cats/",
+    "ru": "https://sudarev.app/courtyard-cats/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#e8c478"
+  },
+  {
+   "slug": "crowdsays",
+   "kind": "game",
+   "genre": "party",
+   "status": "soon",
+   "name": {
+    "en": "Crowd Says",
+    "ru": "Народ говорит"
+   },
+   "tagline": {
+    "en": "Guess what the crowd said! Survey quiz with friends, online rooms and bots.",
+    "ru": "Угадай, что ответил народ! Викторина с друзьями, онлайн-комнаты и боты."
+   },
+   "icon": "https://sudarev.app/apps/icons/crowdsays.png",
+   "page": {
+    "en": "https://sudarev.app/crowdsays/",
+    "ru": "https://sudarev.app/crowdsays/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#e8c478"
+  },
+  {
    "slug": "imposter",
    "kind": "game",
    "genre": "party",
@@ -3360,6 +3639,43 @@
     }
    ],
    "accent": "#d3904e"
+  },
+  {
+   "slug": "garland",
+   "kind": "game",
+   "genre": "puzzle",
+   "status": "soon",
+   "name": {
+    "en": "Garland Untangle",
+    "ru": "Garland Untangle"
+   },
+   "tagline": {
+    "en": "Untangle the lights, light up the festival",
+    "ru": "Распутай гирлянду и зажги праздник"
+   },
+   "icon": "https://sudarev.app/garland/icon.png",
+   "page": {
+    "en": "https://sudarev.app/garland/",
+    "ru": "https://sudarev.app/garland/ru/"
+   },
+   "play": null,
+   "test": {
+    "en": null,
+    "ru": null
+   },
+   "stores": [
+    {
+     "kind": "ios",
+     "state": "soon",
+     "url": null
+    },
+    {
+     "kind": "android",
+     "state": "soon",
+     "url": null
+    }
+   ],
+   "accent": "#ffc857"
   },
   {
    "slug": "pixelnono",

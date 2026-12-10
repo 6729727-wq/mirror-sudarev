@@ -183,9 +183,9 @@
    "ru": "Почта на телефоне, те же возможности"
   }
  ],
- "filewick": [
+ "foldery": [
   {
-   "src": "/office/shots/filewick/en-1.webp",
+   "src": "/office/shots/foldery/en-1.webp",
    "lang": "en",
    "device": "mac",
    "w": 1600,
@@ -194,7 +194,7 @@
    "ru": "Две панели: файлы, облака и архивы рядом"
   },
   {
-   "src": "/office/shots/filewick/ru-1.webp",
+   "src": "/office/shots/foldery/ru-1.webp",
    "lang": "ru",
    "device": "mac",
    "w": 1600,
@@ -203,7 +203,7 @@
    "ru": "Две панели: файлы, облака и архивы рядом"
   },
   {
-   "src": "/office/shots/filewick/en-2.webp",
+   "src": "/office/shots/foldery/en-2.webp",
    "lang": "en",
    "device": "mac",
    "w": 1600,
@@ -212,7 +212,7 @@
    "ru": "Пакетное переименование с предпросмотром"
   },
   {
-   "src": "/office/shots/filewick/ru-2.webp",
+   "src": "/office/shots/foldery/ru-2.webp",
    "lang": "ru",
    "device": "mac",
    "w": 1600,
@@ -221,7 +221,7 @@
    "ru": "Пакетное переименование с предпросмотром"
   },
   {
-   "src": "/office/shots/filewick/en-3.webp",
+   "src": "/office/shots/foldery/en-3.webp",
    "lang": "en",
    "device": "mac",
    "w": 1600,
@@ -230,7 +230,7 @@
    "ru": "Понятный выбор, если файл уже есть"
   },
   {
-   "src": "/office/shots/filewick/ru-3.webp",
+   "src": "/office/shots/foldery/ru-3.webp",
    "lang": "ru",
    "device": "mac",
    "w": 1600,
@@ -239,7 +239,7 @@
    "ru": "Понятный выбор, если файл уже есть"
   },
   {
-   "src": "/office/shots/filewick/en-4.webp",
+   "src": "/office/shots/foldery/en-4.webp",
    "lang": "en",
    "device": "mac",
    "w": 1600,
@@ -248,7 +248,7 @@
    "ru": "Поиск дубликатов и освобождение места"
   },
   {
-   "src": "/office/shots/filewick/ru-4.webp",
+   "src": "/office/shots/foldery/ru-4.webp",
    "lang": "ru",
    "device": "mac",
    "w": 1600,
@@ -257,7 +257,7 @@
    "ru": "Поиск дубликатов и освобождение места"
   },
   {
-   "src": "/office/shots/filewick/en-5.webp",
+   "src": "/office/shots/foldery/en-5.webp",
    "lang": "en",
    "device": "mac",
    "w": 1600,
@@ -266,7 +266,7 @@
    "ru": "Сравнение двух папок"
   },
   {
-   "src": "/office/shots/filewick/ru-5.webp",
+   "src": "/office/shots/foldery/ru-5.webp",
    "lang": "ru",
    "device": "mac",
    "w": 1600,

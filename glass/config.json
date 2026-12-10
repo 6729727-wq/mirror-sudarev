@@ -196,9 +196,9 @@
     ]
    },
    {
-    "id": "filewick",
-    "slug": "filewick",
-    "en": "Filewick",
+    "id": "foldery",
+    "slug": "foldery",
+    "en": "Foldery",
     "ru": "Файлы",
     "icon": "folder",
     "taglineEn": "Two-pane files, clouds and converter",
